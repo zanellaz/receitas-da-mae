@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+receitas.pdf
+*:Zone.Identifier
+.vercel/
+amostra/
+.claude/
+.agents/
+skills-lock.json

@@ -1,0 +1,171 @@
+/* Receitas da Moni: caderno de cozinha moderno. Mude as cores, fontes e espaços aqui. */
+:root {
+  color-scheme: light;
+
+  --fundo: #FEFCF9;
+  --cartao: #FFFFFF;
+  --texto: #2E241F;
+  --texto-suave: #5F5048;
+  --destaque: #9E4526;         /* única cor: filtro ativo e foco */
+  --linha: #F0E9DE;
+
+  --fonte-titulo: var(--nunito), ui-rounded, system-ui, sans-serif;
+  --fonte-texto: var(--inter), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --e1: .5rem;
+  --e2: 1rem;
+  --e3: 1.5rem;
+  --e4: 2.5rem;
+  --e5: 4rem;
+
+  --raio: 1rem;
+  --sombra: 0 1px 2px rgb(46 36 31 / .05), 0 4px 16px rgb(46 36 31 / .06);
+  --sombra-alta: 0 2px 4px rgb(46 36 31 / .08), 0 10px 26px rgb(46 36 31 / .12);
+  --toque: 2.75rem;            /* 44px */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--texto);
+  font: 400 1.125rem/1.6 var(--fonte-texto);
+  overflow-wrap: anywhere;
+}
+main {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: var(--e3) max(var(--e2), env(safe-area-inset-right)) var(--e5) max(var(--e2), env(safe-area-inset-left));
+}
+h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: 800; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); margin: 0; letter-spacing: -.015em; }
+h2 { font-size: 1.5rem; margin: 0 0 var(--e2); }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+input, button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--destaque); outline-offset: 3px; }
+
+/* ---------- Início ---------- */
+.topo { text-align: center; padding: var(--e3) 0; }
+.busca {
+  display: block;
+  width: 100%;
+  max-width: 44rem;
+  min-height: 3.5rem;
+  margin: var(--e3) auto 0;
+  padding: 0 var(--e3);
+  font-size: 1.2rem;
+  background: var(--cartao);
+  border: 2px solid var(--linha);
+  border-radius: 99rem;
+  box-shadow: var(--sombra);
+}
+.busca::placeholder { color: var(--texto-suave); }
+.filtros { display: flex; gap: var(--e1); margin-top: var(--e2); padding: 4px; overflow-x: auto; scrollbar-width: none; }
+.filtros button { flex: none; }
+@media (min-width: 40rem) { .filtros { flex-wrap: wrap; justify-content: center; } }
+.filtros button {
+  min-height: var(--toque);
+  padding: 0 var(--e2);
+  font-size: 1rem;
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: 99rem;
+  cursor: pointer;
+}
+.filtros button:hover { border-color: var(--texto-suave); }
+.filtros button[aria-pressed="true"] { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+
+.indice { max-width: 56rem; margin: var(--e3) auto 0; }
+.grupo { margin-top: var(--e3); }
+.grupo[hidden], .lista li[hidden] { display: none; }
+.grupo h2 { margin: 0 0 var(--e1) .25rem; color: var(--texto); }
+.lista { list-style: none; margin: 0; padding: 0; overflow: hidden; background: var(--cartao); border: 1px solid var(--linha); border-radius: var(--raio); box-shadow: var(--sombra); }
+.lista li { border-bottom: 1px solid var(--linha); margin-bottom: -1px; }
+.lista a { display: flex; align-items: center; min-height: 3.5rem; height: 100%; padding: var(--e1) var(--e3); color: inherit; font-weight: 500; line-height: 1.35; text-decoration: none; }
+.lista a:hover { background: var(--fundo); color: var(--texto); }
+.lista a:focus-visible { outline-offset: -3px; }
+@media (min-width: 52rem) { .lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.etiqueta {
+  display: inline-block;
+  padding: .15rem .75rem;
+  border: 1px solid var(--linha);
+  color: var(--texto-suave);
+  border-radius: 99rem;
+  font-size: .9rem;
+  font-weight: 500;
+}
+
+/* ---------- Receita ---------- */
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--toque);
+  padding: 0 var(--e2);
+  margin-bottom: var(--e3);
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: 99rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.voltar:hover { border-color: var(--texto-suave); }
+.cabecalho { margin-bottom: var(--e4); }
+.cabecalho .etiqueta { margin-top: var(--e2); }
+
+.colunas { display: grid; gap: var(--e4); align-items: start; }
+@media (min-width: 52rem) { .colunas { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
+
+.ingredientes { padding: var(--e3); background: var(--cartao); border: 1px solid var(--linha); border-radius: var(--raio); box-shadow: var(--sombra); }
+.ingredientes ul { list-style: none; margin: 0; padding: 0; }
+.ingredientes li { padding: .6rem 0; border-bottom: 1px solid var(--linha); }
+.ingredientes li:last-child { border-bottom: 0; }
+.ingredientes li.parte, .passos li.parte { font: 800 1.15rem var(--fonte-titulo); color: var(--texto); padding-top: var(--e3); }
+
+.passos { list-style: none; margin: 0; padding: 0; counter-reset: passo; }
+.passos li:not(.parte) { counter-increment: passo; display: grid; grid-template-columns: 2.25rem 1fr; gap: var(--e2); margin-bottom: var(--e3); }
+.passos li:not(.parte)::before {
+  content: counter(passo);
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 2px solid var(--linha);
+  border-radius: 50%;
+  color: var(--texto);
+  font: 600 1.1rem var(--fonte-titulo);
+}
+
+.original { margin: var(--e5) auto 0; max-width: 44rem; }
+.original img { width: 100%; border: 1px solid var(--linha); border-radius: var(--raio); box-shadow: var(--sombra); }
+
+.contagem { margin: var(--e2) 0 0; color: var(--texto-suave); font-size: 1rem; }
+.vazio { padding: var(--e4) 0; text-align: center; }
+.botao { min-height: var(--toque); padding: 0 var(--e3); background: var(--texto); color: #fff; border: 0; border-radius: 99rem; cursor: pointer; }
+.notas { margin-top: var(--e3); padding-left: var(--e2); border-left: 3px solid var(--linha); color: var(--texto-suave); }
+
+
+/* ---------- Foto em tela cheia ---------- */
+.original a { display: block; cursor: zoom-in; }
+.visor { width: 100%; height: 100%; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #1c1917; }
+.visor[open] { display: flex; flex-direction: column; }
+.area { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; touch-action: none; user-select: none; cursor: grab; }
+.area img { max-width: 100%; max-height: 100%; width: auto; height: auto; -webkit-user-drag: none; -webkit-touch-callout: none; }
+.controles { display: flex; justify-content: center; gap: var(--e2); padding: var(--e2) var(--e2) max(var(--e2), env(safe-area-inset-bottom)); }
+.controles button { min-width: 3.5rem; min-height: 3rem; padding: 0 var(--e3); background: #fff; color: var(--texto); border: 0; border-radius: 99rem; font-weight: 600; cursor: pointer; }
+html:has(.visor[open]) { overflow: hidden; }
+
+/* ---------- Impressão: só a receita ---------- */
+@media print {
+  @page { margin: 1.5cm; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  main { max-width: none; padding: 0; }
+  .voltar, .original, .etiqueta, .topo, .indice { display: none; }
+  .cabecalho { margin-bottom: 1rem; }
+  .colunas { display: block; }
+  .ingredientes { padding: 0; border: 0; box-shadow: none; margin-bottom: 1.5rem; }
+  h2 { break-after: avoid; }
+  li { break-inside: avoid; }
+}

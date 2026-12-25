@@ -1,0 +1,220 @@
+{
+  "p74-140": {
+    "titulo": "Bolacha de mel",
+    "ingredientes": [
+      "1 Kg e 250g farinha de trigo",
+      "1 copo e meio de mel.",
+      "250g açúcar cristal",
+      "75g manteiga",
+      "1 c/s nós-moscada",
+      "1 c/s canela moida",
+      "1 c/s cravo",
+      "2 ovos",
+      "1 c/s sal-amoniaco",
+      "100 ml de leite."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  "p93-140": {
+    "titulo": "Biscoito três farinhas milho",
+    "ingredientes": [
+      "1 Kg açúcar",
+      "1 dúzia de ovos",
+      "1 Kg manteiga",
+      "1 lata de royal pequena",
+      "1 Kg farinha milho",
+      "1 Kg polvilho doce"
+    ],
+    "preparo": [
+      "Completar com farinha de trigo ate o ponto de passar na maquina"
+    ],
+    "notas": []
+  },
+  "p130-100": {
+    "titulo": "Bolinho de Polenta",
+    "ingredientes": [
+      "1 xicara grande de água (não muito cheia)",
+      "Meia xícara grande de farinha de milho",
+      "2 colheres de açúcar bem cheia",
+      "1 colherinha de café de sal, e o azeite +- 3 colheres",
+      "1 xicara grande de polvilho",
+      "2 ovos",
+      "10 colheres de azeite",
+      "1 xicara grande de água fria",
+      "polvilho azedo até o ponto"
+    ],
+    "preparo": [
+      "* fazer uma polenta",
+      "Ainda quente acrecentar 1 xicara grande de polvilho, depois: 2 ovos, 10 colheres de azeite, 1 xicara grande de água fria, mexer tudo e completar com polvilho azedo até o ponto",
+      "- Colocar na forma em forma de bolinhas."
+    ],
+    "notas": []
+  },
+  "p4-90": {
+    "titulo": "Bolinho de Queijo (mãe)",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de óleo",
+      "1 xícara de leite",
+      "4 xícaras de goma",
+      "1 pitada de sal",
+      "fundo de prato de queijo ralado"
+    ],
+    "preparo": [
+      "Bater no liquidificador colocar em forminhas ou fazer bolinhas e assar."
+    ],
+    "notas": []
+  },
+  "p4-1285": {
+    "titulo": "Bolo de cenoura (mãe)",
+    "ingredientes": [
+      "3 cenouras raladas",
+      "4 ovos",
+      "1 xícara de azeite",
+      "1 xícara e meia de açúcar",
+      "1 colher de fermento, trigo ao ponto,"
+    ],
+    "preparo": [
+      "bater a cenoura, os ovos e o açúcar no liquidificador."
+    ],
+    "notas": []
+  },
+  "p3-90": {
+    "titulo": "Cuca de azeite (Bia)",
+    "ingredientes": [
+      "3 ovos",
+      "3 xícaras de açúcar",
+      "2 xícaras de leite",
+      "3 xícaras de trigo",
+      "5 colheres azeite",
+      "2 colheres de sopa de fermento",
+      "1 pitada de sal."
+    ],
+    "preparo": [
+      "Farofa → 1 gema, margarina, açúcar, trigo, nescau, coco."
+    ],
+    "notas": []
+  },
+  "p5-80": {
+    "titulo": "Pão de massa mole (mãe)",
+    "ingredientes": [
+      "2 ovos",
+      "1 xícara de açúcar",
+      "2 xícaras de leite",
+      "1 colherinha de sal",
+      "2 colheres de azeite ou 1 de manteiga",
+      "1 colher de fermento de pão bem cheia",
+      "farinha até o ponto de deixar crescer."
+    ],
+    "preparo": [
+      "Colocar na forma e esperar crecer."
+    ],
+    "notas": []
+  },
+  "p3-1170": {
+    "titulo": "Pão de fermento (mãe)",
+    "ingredientes": [
+      "2 ovos",
+      "1 copo de leite morno",
+      "1 colher de gordura",
+      "3 colheres de açúcar",
+      "1 pitada de sal",
+      "2 colheres de fermento de padaria.",
+      "- farinha até o ponto de deixar crescer."
+    ],
+    "preparo": [
+      "Amassar e assar"
+    ],
+    "notas": []
+  },
+  "p53-40": {
+    "titulo": "Sorvete (Ana Maria)",
+    "ingredientes": [
+      "1 litro leite",
+      "2 colheres sopa maizena",
+      "1½ xícara de chá açúcar",
+      "½ xícara de chá coco ralado",
+      "200 ml leite coco",
+      "6 colheres sopa leite pó",
+      "2 colheres creme leite",
+      "1 colher sobremesa liga neutra",
+      "1 colher de chá emustab"
+    ],
+    "preparo": [],
+    "notas": [
+      "Na margem, junto aos primeiros ingredientes: cozinhar esfriar"
+    ]
+  },
+  "p45-90": {
+    "titulo": "Empadão de frango com palmito",
+    "ingredientes": [
+      "massa: 4 xícaras de trigo",
+      "1 colherinha de fermento",
+      "250g margarina",
+      "3 ovos",
+      "1 colher de sal",
+      "1 xícara pequena de leite",
+      "Recheio:",
+      "7 colheres óleo",
+      "6 alho",
+      "2 cebola",
+      "½ peito de frango picado",
+      "Sal e pimenta",
+      "4 tomates",
+      "1 tablete de caldo de galinha",
+      "1 vidro de palmito picado",
+      "cheiro verde e 1 ovo para pincelar."
+    ],
+    "preparo": [
+      "Untar a forma colocar massa o recheio e o resto da massa por último pincelar com o ovo."
+    ],
+    "notas": []
+  },
+  "p40-850": {
+    "titulo": "Bolo Angeloni (vó)",
+    "ingredientes": [
+      "1 copo e meio de leite",
+      "2 copo de açúcar",
+      "1 copo de maisena",
+      "3 copo trigo",
+      "2 colheres de manteiga",
+      "1 colher fermento",
+      "1 pitada de sal",
+      "1 colher de banha de sorvete",
+      "4 ovos"
+    ],
+    "preparo": [
+      "Bater 7 minutos"
+    ],
+    "notas": [
+      "A última linha está cortada no pé da página digitalizada."
+    ]
+  },
+  "p68-738": {
+    "titulo": "Bolo chocolate branco",
+    "ingredientes": [
+      "Massa:",
+      "150g farinha de trigo",
+      "50g amido milho",
+      "175g açúcar",
+      "15g fermento",
+      "100 ml agua",
+      "1 colher de sopa baunilha",
+      "6 ovos",
+      "30g emustab",
+      "Calda: leite condensado, água, e rum.",
+      "Recheio: 1 lata leite condensado",
+      "150g chocolate branco",
+      "¾ xicara de creme de leite",
+      "Cobertura: 300g chocolate branco",
+      "1 lata de creme de leite"
+    ],
+    "preparo": [
+      "- bater tudo junto na batedeira ate dobrar de volume. 180º 40 minutos forno",
+      "- Recheio - 1 lata leite condensado cozido até o ponto de brigadeiro mole. (deixar esfriar) 150g chocolate branco derretido em banho maria e misturar com ¾ xicara de creme de leite. (deixar esfriar e misturar com o leite condensado",
+      "- Cobertura - 300g chocolate branco (derretido) 1 lata de creme de leite. deixar esfriar cobrir, rala chocolate branco e largar por cima."
+    ],
+    "notas": []
+  }
+}

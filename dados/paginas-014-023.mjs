@@ -1,0 +1,26 @@
+import { r } from './util.mjs';
+export const paginasLidas = [14, 15, 16, 17, 18, 19, 20, 21, 22, 23];
+export default [
+  r('Caju (D. Julmira)', [[14, 80, 730]], '1 prato de chocolate|1 prato de açúcar|1 prato de amendoim torrado e moido (fogo baixo)|2 gemas.', 'Misturar tudo levar ao fogo até desprender da panela passar no açúcar cristal.'),
+  r('Beijinhos de côco', [[14, 740, 1360]], '1 lata de leite condensado|1 colher de manteiga|4 colheres de coco ralado', 'Levar o leite cond. a manteiga ao fogo até desprender da panela coloque o côco passar p/ um prato untado e enrolar. (fogo baixo)'),
+  r('Docinho de Abacaxi', [[15, 110, 490]], '1 lata de leite condensado|1 xícara de suco de abacaxi|1 colher de manteiga|2 gemas. (fogo baixo).'),
+  r('Nega Maluca (Vera)', [[15, 495, 1300]], '3 ovos (clara em neve)|3 xícaras de trigo|1 xícara de açúcar|1 xícara de nescau|1 xícara de azeite|1 xícara de água fervendo|1 colher de fermento', 'Cobertura: 2 copos de água 1 de nescau, 2 colheres de margarina. Levar ao fogo até engrosar.'),
+  r('Cuca de côco', [[16, 100, 790]], '3 ovos|1½ xícara de açúcar|3 xícaras de trigo|1 xícara de côco|1 pitada de sal|3 colheres de manteiga|1 colher fermento|Farofa → ½ xícara de açúcar|½ xícara trigo|2 colheres de margarina'),
+  r('Bolo de laranja', [[16, 795, 1290]], '5 ovos (clara em neve)|2 xícaras de caldo de laranja|2 xícaras de açúcar|2 colheres de manteiga|1 colher de fermento|trigo ao ponto.'),
+  r('Pão-de-ló', [[17, 180, 770]], '4 ovos (clara em neve)|1 copo de água|2 copos e meio de trigo|2 copos de açúcar|1 colher de fermento', '- Bater as gemas com a água, colocar o resto das ingredientes'),
+  r('Cobertura p/ Torta', [[17, 780, 1180]], '500g gordura vegetal.|1 copo de leite|300g de açúcar|200g de margarina.'),
+  r('Caju (Nega)', [[18, 110, 920]], '1 K de amendoim moido|1 lata de leite moça (condens.)|4 gemas|½ colher de margarina|Um pouco de nescau ou chocolate.', '- Misturar o leite condensado, as gemas e o nescau bater bém, depois acrecentar no amendoim e colocar a margarina.'),
+  r('Massa de pastel', [[18, 925, 1380]], '1 xícara e meia de trigo|1 colher de óleo.|água com sal|1 colher de fermento|2 colheres de cachaça.', 'Amasse.'),
+  r('Massa p/ canudinho', [[19, 110, 390]], '2 ovos, ½ K de trigo, um pouco de salmora, 100g de manteiga.'),
+  r('Cuca', [[19, 400, 870]], '5 ovos|4 colheres de manteiga|4 xícaras de açúcar|8 xícaras de trigo|2 xícaras leite|fermento Royal.'),
+  r('Bolo', [[19, 875, 1420]], '5 ovos|3 xícaras de açúcar|3 xícaras trigo|1 xícara maizena|1 xícara leite|2 colheres de manteiga|1 colher fermento'),
+  r('Empada 1 (Nega)', [[20, 80, 990]], '500g maionese|1 colherinha de sal|trigo até a massa ficar bem dura|1 gema p/ dourar.', '- por um pouquinho da massa na forminha, apertar para os lados com o dedo por o recheio a gosto (galinha, camarão, palmito) fazer outra folinha amassar na mão e colocar como se fosse uma tampa cortando as beiradas.', '(média 30 empadas)'),
+  r('Empada 2 ou empadão', [[20, 995, 1470]], '250g margarina, 250g banha|1 xícara leite, 1 colherinha fermento|1 gema.', '- Empadão coloca-se a massa puchando p/ os lados, o recheio e depois a tampa. Um pouco de farofa salgada por cima. Levar ao forno', '(média 45 empadas)'),
+  r('Pizza (Nega)', [[21, 140, 640]], '1 copo de leite (grande)|½ copo de óleo (pequeno)|2 ovos, 4 colheres de maizena|1 colherinha fermento|Trigo ao ponto (bem macia)|Recheio: a gosto'),
+  r('Molho branco (lazanha)', [[21, 645, 930]], 'Cebola, alho, pimenta, sal...|leite de côco, um pouquinho de maizena.'),
+  r('Cobertura Nega Maluca (Nega)', [[21, 935, 1400]], '1 lata creme de leite (agitada)|4 colheres de nescau|1 colher de açúcar', '- levar no fogo até ficar duro'),
+  r('Pizza (Marga)', [[22, 120, 510]], '2 x. trigo|¾ xic. leite|1 colherinha sal|1 colherinha fermento royal'),
+  r('Pãezinhos Rapidos (cadelinhas)', [[22, 515, 1100]], '2 xic. farinha de trigo|2/3 xic. leite|1 colherinha fermento|1/3 margarina|1 ovo|1 colher de chá de sal.|opcional o queijo.'),
+  r('Bolo Condensado (tia Ita)', [[23, 100, 790]], '3 xícaras de açúcar|2 xícaras trigo|1 xícara manteiga|4 ovos (clara em neve)|½ pacote maizena (pequeno)|2 colheres fermento|1 copo leite|3 colheres chocolate'),
+  r('Rosquinha (tia Ita)', [[23, 800, 1450]], '3 ovos|3 xícaras de açúcar|1 xícara água|2 colheres margarina|1 colher sal-amoniaco|trigo ao ponto.', 'cobertura: 1 clara em neve 3 colheres de açúcar passar por cima.'),
+];

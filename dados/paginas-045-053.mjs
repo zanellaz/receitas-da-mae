@@ -1,0 +1,18 @@
+import { r } from './util.mjs';
+export const paginasLidas = [45, 46, 47, 48, 49, 50, 51, 52, 53];
+export default [
+  r('Empadão de frango com palmito', [[45, 90, 1475]], 'massa: 4 xic. de trigo|1 colherinha de fermento|250g margarina|3 ovos|1 colher de sal|1 xic [ilegível]|Recheio:|7 colheres óleo|6 alho|2 cebola|½ peito de frango picado|Sal e pimenta|4 tomates|1 tablete de caldo de galinha|1 vidro de palmito picado|cheiro verde e 1 ovo p. pincelar.', 'Untar a forma colocar massa o recheio e o resto da massa por último pincelar com o ovo.'),
+  r('Bolo de milho', [[46, 90, 720]], '3 ovos|1 x. açúcar|3 c/s f. Milho|1 lata de milho|½ x. azeite|1 colher de fermento|1 pitada de sal|trigo até o ponto', '(Liquidificador)'),
+  r('Bolo de cenoura', [[46, 730, 1380]], '2 ovos|1 x. açúcar|½ x. azeite|2 cenouras|1 colher de fermento|1 pitada de sal|trigo até o ponto.', '(Liquidificador)'),
+  r('Croquete de milho com frango', [[47, 150, 1220]], '100g margarina|1 cebola|1 tablete de caldo de galinha|500g de peito de frango cozido e triturado|½ litro de leite|½ litro água que foi cozido o frango|1 lata de milho batido com a água|1 xic. chá de f. de milho|3 e ½ xic. chá de trigo|½ xic. chá cheiro verde|Sal a gosto.', '(Empanar)'),
+  r('Torta Marta Rocha', [[48, 90, 1475], [49, 130, 1350]], 'Massa:|7 ovos|1 xic. chá açúcar|1 xic. chá trigo|3 colheres rasa de chocolate|Creme de ovos|½ xic. leite|1 xic. água|1 xic. trigo|1 xic. açúcar|2 colheres maizena|6 gemas|1 colher de sopa de manteiga|Crocante|1 xic. chá açúcar|1 xic. chá nozes picada|Suspiro|2 xic. açúcar|3 claras', 'bater as claras bem firme colocar as gemas e o restante|Misturar tudo e levar ao fogo, por a manteiga no final|Caramelizar o açúcar por as nozes deixar esfriar e passar no processador|Suspiro: (15 min forno) claras (bater 10 min)|Montagem.|Cortar a massa em 3 partes (Massa), creme (massa) creme crocante, suspiro, creme, massa, cobrir com chantili e fios de ovos'),
+  r('Pão de banana', [[50, 130, 730]], '½ x de margarina|½ x de açúcar|2 ovos|6 bananas amassadas|1½ x. de f. trigo|1 colher fermento', 'Bater tudo junto e leva-se ao forno'),
+  r('Pão da vovó', [[50, 750, 1475]], '2 tab. fermento ou 2 colheres|5 colheres açúcar|1 copo leite morno|1 colher chá sal|½ copo de óleo|3 ovos|1 K trigo|Calda:|1 x açúcar|½ x água|½ x coco'),
+  r('Catchup', [[51, 140, 495]], '1 lata de extrato tomate|1 lata de açúcar|1 lata de vinagre tinto|1 colherinha de sal'),
+  r('Ricota', [[51, 520, 750]], '1 Litro leite|½ copo vinagre', '(ferver o leite colocar o vinagre)'),
+  r('Requeijão', [[51, 760, 1180]], '1 copo ricota|1 copo leite fervendo|1 colher de manteiga|sal'),
+  r('Croquete de milho', [[52, 90, 730]], '1 lata de milho escorrida|1 lata de Leite|3 colheres sopa de trigo|1 colher sopa de margarina|2 colheres sopa queijo ralado|sal', '- bater tudo no liquidificador'),
+  r('Sobremesa Maria Mole', [[52, 735, 1475]], '2 caixa maria mole|2 x. agua quente|1 vidro leite coco|1 Leite condensado|1 creme de leite.|1 x de açúcar', 'Colocar na geladeira|fazer uma calda com 1 x de açúcar por caramelizar e colocar um pouco de agua e por em cima'),
+  r('Sorvete (Ana Maria)', [[53, 40, 730]], '1 litro leite|2 colheres sopa maizena|1½ x. chá açúcar|½ x chá coco ralado|200 ml leite coco|6 colheres sopa leite pó|2 colheres creme leite|1 colher sobremesa liga neutra|1 colher chá emustab', '', 'Na margem, junto aos primeiros ingredientes: cozinhar [ilegível]'),
+  r('Pastel Doce', [[53, 735, 1475]], '1½ x trigo|1 colher chá fermento|2 colheres sopa manteiga|2 colheres cachaça|8 colheres água gelada|1 pitada sal.', 'Recheio maça (banana), canela, açúcar caldo de limão, água, maizena no final para engrosar. (cozinhar bem 40 minutos)'),
+];

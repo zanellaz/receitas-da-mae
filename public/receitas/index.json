@@ -1,0 +1,5504 @@
+[
+  {
+    "id": "001-panquecas-1",
+    "chave": "p1-90",
+    "titulo": "Panquecas (1)",
+    "tituloBase": "Panquecas",
+    "paginas": [
+      1
+    ],
+    "largura": 1545,
+    "altura": 1190,
+    "pasta": "receitas/001-panquecas-1",
+    "imagem": "/receitas/001-panquecas-1/imagem.jpg",
+    "ingredientes": [
+      "1 copo de leite",
+      "1 copo de trigo",
+      "2 ovos",
+      "1 pitada de sal."
+    ],
+    "preparo": [
+      "- Colocar no liquidificador e bater. Untar uma frigideira com óleo, colocar a massa aos poucos.",
+      "Recheio → Carne moída, galinha, palmito..."
+    ],
+    "notas": []
+  },
+  {
+    "id": "002-cavaquinho-seco-nona",
+    "chave": "p1-1275",
+    "titulo": "Cavaquinho Seco (Nona)",
+    "tituloBase": "Cavaquinho Seco (Nona)",
+    "paginas": [
+      1
+    ],
+    "largura": 1545,
+    "altura": 725,
+    "pasta": "receitas/002-cavaquinho-seco-nona",
+    "imagem": "/receitas/002-cavaquinho-seco-nona/imagem.jpg",
+    "ingredientes": [
+      "6 ovos",
+      "6 colheres ralas de açúcar",
+      "3 colheres de cachaça",
+      "1 colher de chá de fermento",
+      "Farinha até o ponto de esticar."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "003-massa-para-pizza",
+    "chave": "p2-100",
+    "titulo": "Massa para Pizza",
+    "tituloBase": "Massa para Pizza",
+    "paginas": [
+      2
+    ],
+    "largura": 1485,
+    "altura": 775,
+    "pasta": "receitas/003-massa-para-pizza",
+    "imagem": "/receitas/003-massa-para-pizza/imagem.jpg",
+    "ingredientes": [
+      "1 copo de leite",
+      "1 copo de trigo",
+      "4 colheres de óleo",
+      "2 ovos",
+      "1 pitada de sal",
+      "1 pitada de fermento"
+    ],
+    "preparo": [],
+    "notas": [
+      "Há uma palavra riscada no título, entre \"para\" e \"Pizza\"."
+    ]
+  },
+  {
+    "id": "004-bolinhos-frito",
+    "chave": "p2-905",
+    "titulo": "Bolinhos frito",
+    "tituloBase": "Bolinhos frito",
+    "paginas": [
+      2
+    ],
+    "largura": 1485,
+    "altura": 885,
+    "pasta": "receitas/004-bolinhos-frito",
+    "imagem": "/receitas/004-bolinhos-frito/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 xícara de açúcar",
+      "2 xícaras de leite",
+      "1 pitada de sal",
+      "1 colherinha de fermento",
+      "Farinha até o ponto de fazer bolinhas; para fritar."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "005-cuca-de-azeite-bia",
+    "chave": "p3-90",
+    "titulo": "Cuca de azeite (Bia)",
+    "tituloBase": "Cuca de azeite (Bia)",
+    "paginas": [
+      3
+    ],
+    "largura": 1535,
+    "altura": 1085,
+    "pasta": "receitas/005-cuca-de-azeite-bia",
+    "imagem": "/receitas/005-cuca-de-azeite-bia/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "3 xícaras de açúcar",
+      "2 xícaras de leite",
+      "3 xícaras de trigo",
+      "5 colheres de azeite",
+      "2 colheres de sopa de fermento",
+      "1 pitada de sal."
+    ],
+    "preparo": [
+      "Farofa → 1 gema, margarina, açúcar, trigo, nescau, coco."
+    ],
+    "notas": []
+  },
+  {
+    "id": "006-pao-de-fermento-mae",
+    "chave": "p3-1170",
+    "titulo": "Pão de fermento (mãe)",
+    "tituloBase": "Pão de fermento (mãe)",
+    "paginas": [
+      3
+    ],
+    "largura": 1535,
+    "altura": 960,
+    "pasta": "receitas/006-pao-de-fermento-mae",
+    "imagem": "/receitas/006-pao-de-fermento-mae/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 copo de leite morno",
+      "1 colher de gordura",
+      "3 colheres de açúcar",
+      "1 pitada de sal",
+      "2 colheres de fermento de padaria.",
+      "- farinha até o ponto de deixar crescer."
+    ],
+    "preparo": [
+      "Amassar e assar"
+    ],
+    "notas": []
+  },
+  {
+    "id": "007-bolinho-de-queijo-mae",
+    "chave": "p4-90",
+    "titulo": "Bolinho de Queijo (mãe)",
+    "tituloBase": "Bolinho de Queijo (mãe)",
+    "paginas": [
+      4
+    ],
+    "largura": 1425,
+    "altura": 1190,
+    "pasta": "receitas/007-bolinho-de-queijo-mae",
+    "imagem": "/receitas/007-bolinho-de-queijo-mae/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de óleo",
+      "1 xícara de leite",
+      "4 xícaras de goma",
+      "1 pitada de sal",
+      "Fundo de prato de queijo ralado"
+    ],
+    "preparo": [
+      "Bater no liquidificador colocar em forminhas ou fazer bolinhas e assar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "008-bolo-de-cenoura-mae",
+    "chave": "p4-1285",
+    "titulo": "Bolo de cenoura (mãe)",
+    "tituloBase": "Bolo de cenoura (mãe)",
+    "paginas": [
+      4
+    ],
+    "largura": 1425,
+    "altura": 915,
+    "pasta": "receitas/008-bolo-de-cenoura-mae",
+    "imagem": "/receitas/008-bolo-de-cenoura-mae/imagem.jpg",
+    "ingredientes": [
+      "3 cenouras raladas",
+      "4 ovos",
+      "1 xícara de azeite",
+      "1 xícara e meia de açúcar",
+      "1 colher de fermento, trigo ao ponto,"
+    ],
+    "preparo": [
+      "Bater a cenoura, os ovos e o açúcar no liquidificador."
+    ],
+    "notas": []
+  },
+  {
+    "id": "009-pao-de-massa-mole-mae",
+    "chave": "p5-80",
+    "titulo": "Pão de massa mole (mãe)",
+    "tituloBase": "Pão de massa mole (mãe)",
+    "paginas": [
+      5
+    ],
+    "largura": 1535,
+    "altura": 1280,
+    "pasta": "receitas/009-pao-de-massa-mole-mae",
+    "imagem": "/receitas/009-pao-de-massa-mole-mae/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 xícara de açúcar",
+      "2 xícaras de leite",
+      "1 colherinha de sal",
+      "2 colheres de azeite ou 1 de manteiga",
+      "1 colher de fermento de pão bem cheia",
+      "Farinha até o ponto de deixar crescer."
+    ],
+    "preparo": [
+      "Colocar na forma e esperar crescer."
+    ],
+    "notas": []
+  },
+  {
+    "id": "010-bolo-para-torta-irene",
+    "chave": "p5-1365",
+    "titulo": "Bolo para torta (Irene)",
+    "tituloBase": "Bolo para torta (Irene)",
+    "paginas": [
+      5
+    ],
+    "largura": 1535,
+    "altura": 695,
+    "pasta": "receitas/010-bolo-para-torta-irene",
+    "imagem": "/receitas/010-bolo-para-torta-irene/imagem.jpg",
+    "ingredientes": [
+      "8 ovos (clara em neve)",
+      "4 xícaras de açúcar",
+      "2 xícaras de água",
+      "4 xícaras de trigo",
+      "1 colher de fermento royal."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "011-rosquinha-de-goma-mae",
+    "chave": "p6-60",
+    "titulo": "Rosquinha de goma (mãe)",
+    "tituloBase": "Rosquinha de goma (mãe)",
+    "paginas": [
+      6
+    ],
+    "largura": 1653,
+    "altura": 661,
+    "pasta": "receitas/011-rosquinha-de-goma-mae",
+    "imagem": "/receitas/011-rosquinha-de-goma-mae/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "1 xícara de açúcar",
+      "1 colher de fermento",
+      "Goma até o ponto."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "012-rosquinha-de-polenta-mae",
+    "chave": "p6-505",
+    "titulo": "Rosquinha de polenta (mãe)",
+    "tituloBase": "Rosquinha de polenta (mãe)",
+    "paginas": [
+      6
+    ],
+    "largura": 1653,
+    "altura": 398,
+    "pasta": "receitas/012-rosquinha-de-polenta-mae",
+    "imagem": "/receitas/012-rosquinha-de-polenta-mae/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "1 xícara de açúcar.",
+      "4 colheres de polenta."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "013-pao-de-lo-de-leite",
+    "chave": "p6-775",
+    "titulo": "Pão-de-ló de leite",
+    "tituloBase": "Pão-de-ló de leite",
+    "paginas": [
+      6
+    ],
+    "largura": 1653,
+    "altura": 713,
+    "pasta": "receitas/013-pao-de-lo-de-leite",
+    "imagem": "/receitas/013-pao-de-lo-de-leite/imagem.jpg",
+    "ingredientes": [
+      "4 ovos (clara em neve)",
+      "1 copo de leite",
+      "2 xícaras de açúcar",
+      "2½ de trigo xícaras",
+      "1 colher de fermento."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "014-bolo-de-laranja-tia-ita",
+    "chave": "p7-60",
+    "titulo": "Bolo de laranja (tia Ita)",
+    "tituloBase": "Bolo de laranja (tia Ita)",
+    "paginas": [
+      7
+    ],
+    "largura": 1653,
+    "altura": 1195,
+    "pasta": "receitas/014-bolo-de-laranja-tia-ita",
+    "imagem": "/receitas/014-bolo-de-laranja-tia-ita/imagem.jpg",
+    "ingredientes": [
+      "1 laranja sem casca.",
+      "4 ovos",
+      "1 xícara de azeite",
+      "2 xícaras de açúcar",
+      "2 xícaras de trigo",
+      "1 pitada de sal.",
+      "1 colher de fermento."
+    ],
+    "preparo": [
+      "Bater todos os ingredientes no liquidificador, exceto o trigo (40 minutos no forno)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "015-broinha-mae",
+    "chave": "p7-860",
+    "titulo": "Broinha (mãe)",
+    "tituloBase": "Broinha (mãe)",
+    "paginas": [
+      7
+    ],
+    "largura": 1653,
+    "altura": 812,
+    "pasta": "receitas/015-broinha-mae",
+    "imagem": "/receitas/015-broinha-mae/imagem.jpg",
+    "ingredientes": [
+      "½ colher de fermento",
+      "4 ovos",
+      "3 xícaras de açúcar",
+      "3 colheres de manteiga.",
+      "½ colher de sal-amoníaco",
+      "Goma até o ponto."
+    ],
+    "preparo": [
+      "Amassa até o ponto, cortar e assar"
+    ],
+    "notas": []
+  },
+  {
+    "id": "016-rocambole",
+    "chave": "p8-90",
+    "titulo": "Rocambole",
+    "tituloBase": "Rocambole",
+    "paginas": [
+      8
+    ],
+    "largura": 1653,
+    "altura": 707,
+    "pasta": "receitas/016-rocambole",
+    "imagem": "/receitas/016-rocambole/imagem.jpg",
+    "ingredientes": [
+      "8 ovos (clara em neve)",
+      "9 colheres de açúcar",
+      "1 copo de água",
+      "1 colher de pó royal",
+      "Farinha até o ponto."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "017-pao-de-lo-d-agua-c-mae",
+    "chave": "p8-565",
+    "titulo": "Pão de ló d'água (c) (mãe)",
+    "tituloBase": "Pão de ló d'água (c) (mãe)",
+    "paginas": [
+      8
+    ],
+    "largura": 1653,
+    "altura": 864,
+    "pasta": "receitas/017-pao-de-lo-d-agua-c-mae",
+    "imagem": "/receitas/017-pao-de-lo-d-agua-c-mae/imagem.jpg",
+    "ingredientes": [
+      "6 ovos (clara em neve)",
+      "2 xícaras de açúcar",
+      "10 colheres de água",
+      "1 colherinha de fermento",
+      "2 xícaras de trigo."
+    ],
+    "preparo": [
+      "- bater as gemas e a água depois o açúcar..."
+    ],
+    "notas": []
+  },
+  {
+    "id": "018-salgadinhos-bia",
+    "chave": "p9-80",
+    "titulo": "Salgadinhos (Bia)",
+    "tituloBase": "Salgadinhos (Bia)",
+    "paginas": [
+      9
+    ],
+    "largura": 1653,
+    "altura": 1345,
+    "pasta": "receitas/018-salgadinhos-bia",
+    "imagem": "/receitas/018-salgadinhos-bia/imagem.jpg",
+    "ingredientes": [
+      "3 ovos, 4 colheres de azeite",
+      "1 colher de manteiga,",
+      "1 colherinha de fermento",
+      "2 a 3 gotas de vinagre",
+      "2 copos de Leite,",
+      "1 pitada de sal, trigo ao ponto."
+    ],
+    "preparo": [
+      "- Amassa-se como cavaquinho, cortar em quadrinhos e fritar, se quiser pôr um pouquinho de sal por cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "019-rosquinha-de-vinagre-mae",
+    "chave": "p9-978",
+    "titulo": "Rosquinha de vinagre (mãe)",
+    "tituloBase": "Rosquinha de vinagre (mãe)",
+    "paginas": [
+      9
+    ],
+    "largura": 1653,
+    "altura": 596,
+    "pasta": "receitas/019-rosquinha-de-vinagre-mae",
+    "imagem": "/receitas/019-rosquinha-de-vinagre-mae/imagem.jpg",
+    "ingredientes": [
+      "4 ovos, 9 colheres de açúcar",
+      "3 colheres de vinagre",
+      "3 colheres de água. trigo ao ponto",
+      "1 colher de fermento, 1 pitada de sal."
+    ],
+    "preparo": [
+      "- Amassar e fazer rosquinha"
+    ],
+    "notas": []
+  },
+  {
+    "id": "020-risoles-mae",
+    "chave": "p10-80",
+    "titulo": "Risoles (mãe)",
+    "tituloBase": "Risoles (mãe)",
+    "paginas": [
+      10
+    ],
+    "largura": 1653,
+    "altura": 947,
+    "pasta": "receitas/020-risoles-mae",
+    "imagem": "/receitas/020-risoles-mae/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite.",
+      "1 colher de sal.",
+      "¼ de fermento, trigo."
+    ],
+    "preparo": [
+      "Colocar o leite ferver e pôr os outros ingredientes, tipo uma polentinha. Colocar na mesa amassar e fazer pasteizinhos",
+      "Recheio: a gosto."
+    ],
+    "notas": []
+  },
+  {
+    "id": "021-nega-maluca-moni",
+    "chave": "p10-715",
+    "titulo": "Nega Maluca (Moni)",
+    "tituloBase": "Nega Maluca (Moni)",
+    "paginas": [
+      10
+    ],
+    "largura": 1653,
+    "altura": 1105,
+    "pasta": "receitas/021-nega-maluca-moni",
+    "imagem": "/receitas/021-nega-maluca-moni/imagem.jpg",
+    "ingredientes": [
+      "4 ovos (clara em neve)",
+      "2 xícaras de açúcar",
+      "1 xícara de azeite",
+      "2 xícaras de água quente",
+      "1 colher de fermento",
+      "2 xícaras de nescau",
+      "Farinha até o ponto."
+    ],
+    "preparo": [
+      "Recheio: 2 copos de água, 1 copo de nescau, 2 colheres de margarina"
+    ],
+    "notas": []
+  },
+  {
+    "id": "022-nega-maluca-bia",
+    "chave": "p11-90",
+    "titulo": "Nega Maluca (Bia)",
+    "tituloBase": "Nega Maluca (Bia)",
+    "paginas": [
+      11
+    ],
+    "largura": 1653,
+    "altura": 1000,
+    "pasta": "receitas/022-nega-maluca-bia",
+    "imagem": "/receitas/022-nega-maluca-bia/imagem.jpg",
+    "ingredientes": [
+      "4 ovos, 2 xícaras de açúcar",
+      "2 xícaras de nescau",
+      "2 xícaras de azeite",
+      "4 xícaras de trigo",
+      "1 colher de fermento",
+      "1 xícara de água fervendo."
+    ],
+    "preparo": [
+      "Recheio → ½ lata de creme de leite 3 colheres de margarina, 6 de nescau"
+    ],
+    "notas": []
+  },
+  {
+    "id": "023-bolacha-tia-ita",
+    "chave": "p11-760",
+    "titulo": "Bolacha (Tia Ita)",
+    "tituloBase": "Bolacha (Tia Ita)",
+    "paginas": [
+      11
+    ],
+    "largura": 1653,
+    "altura": 962,
+    "pasta": "receitas/023-bolacha-tia-ita",
+    "imagem": "/receitas/023-bolacha-tia-ita/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "3 xícaras de açúcar",
+      "1 xícara de banha",
+      "1 xícara de manteiga",
+      "1 xícara de leite, (farinha até o ponto)",
+      "1 colher de sal-amoníaco",
+      "1 colher de pó royal."
+    ],
+    "preparo": [
+      "Amassar como cavava, só um pouco mais macia."
+    ],
+    "notas": []
+  },
+  {
+    "id": "024-bolo-ja-ja-silvia",
+    "chave": "p12-60",
+    "titulo": "Bolo já-já (Silvia)",
+    "tituloBase": "Bolo já-já (Silvia)",
+    "paginas": [
+      12
+    ],
+    "largura": 1653,
+    "altura": 887,
+    "pasta": "receitas/024-bolo-ja-ja-silvia",
+    "imagem": "/receitas/024-bolo-ja-ja-silvia/imagem.jpg",
+    "ingredientes": [
+      "5 ovos (clara em neve)",
+      "3 xícaras de açúcar",
+      "1 xícara de leite",
+      "3 xícaras de trigo",
+      "1 xícara de maisena",
+      "2 colheres de manteiga",
+      "1 colher de fermento."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "025-cuca-1",
+    "chave": "p12-660",
+    "titulo": "Cuca (1)",
+    "tituloBase": "Cuca",
+    "paginas": [
+      12
+    ],
+    "largura": 1653,
+    "altura": 992,
+    "pasta": "receitas/025-cuca-1",
+    "imagem": "/receitas/025-cuca-1/imagem.jpg",
+    "ingredientes": [
+      "5 ovos",
+      "4 colheres de manteiga",
+      "4 xícaras de açúcar",
+      "2 xícaras de leite",
+      "1 colher de fermento",
+      "Trigo ao ponto."
+    ],
+    "preparo": [
+      "Farofa: 1 Gema, margarina açúcar, trigo, nescau."
+    ],
+    "notas": []
+  },
+  {
+    "id": "026-bolo-simples-mae",
+    "chave": "p13-120",
+    "titulo": "Bolo Simples (mãe)",
+    "tituloBase": "Bolo Simples (mãe)",
+    "paginas": [
+      13
+    ],
+    "largura": 1653,
+    "altura": 774,
+    "pasta": "receitas/026-bolo-simples-mae",
+    "imagem": "/receitas/026-bolo-simples-mae/imagem.jpg",
+    "ingredientes": [
+      "4 ovos (clara em neve).",
+      "3 xícaras de açúcar",
+      "4 xícaras de leite.",
+      "1 colher bem cheia de fermento",
+      "2 colheres de margarina",
+      "Trigo até o ponto."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "027-olho-de-sogra",
+    "chave": "p13-645",
+    "titulo": "Olho de Sogra",
+    "tituloBase": "Olho de Sogra",
+    "paginas": [
+      13
+    ],
+    "largura": 1653,
+    "altura": 1075,
+    "pasta": "receitas/027-olho-de-sogra",
+    "imagem": "/receitas/027-olho-de-sogra/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 pacote de coco",
+      "3 gemas.",
+      "1 colher de manteiga",
+      "½ Kg de ameixas secas."
+    ],
+    "preparo": [
+      "Levar ao fogo todos os ingredientes, mexendo sempre (menos as ameixas), fazer bolinhas e colocar dentro da ameixa. (fogo baixo)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "028-caju-dona-julmira",
+    "chave": "p14-80",
+    "titulo": "Caju (Dona Julmira)",
+    "tituloBase": "Caju (Dona Julmira)",
+    "paginas": [
+      14
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/028-caju-dona-julmira",
+    "imagem": "/receitas/028-caju-dona-julmira/imagem.jpg",
+    "ingredientes": [
+      "1 prato de chocolate",
+      "1 prato de açúcar",
+      "1 prato de amendoim torrado e moído (fogo baixo)",
+      "2 gemas."
+    ],
+    "preparo": [
+      "Misturar tudo levar ao fogo até desprender da panela passar no açúcar cristal."
+    ],
+    "notas": []
+  },
+  {
+    "id": "029-beijinhos-de-coco",
+    "chave": "p14-740",
+    "titulo": "Beijinhos de coco",
+    "tituloBase": "Beijinhos de coco",
+    "paginas": [
+      14
+    ],
+    "largura": 1653,
+    "altura": 932,
+    "pasta": "receitas/029-beijinhos-de-coco",
+    "imagem": "/receitas/029-beijinhos-de-coco/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 colher de manteiga",
+      "4 colheres de coco ralado"
+    ],
+    "preparo": [
+      "Levar o leite condensado a manteiga ao fogo até desprender da panela coloque o coco passar para um prato untado e enrolar. (fogo baixo)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "030-docinho-de-abacaxi",
+    "chave": "p15-110",
+    "titulo": "Docinho de Abacaxi",
+    "tituloBase": "Docinho de Abacaxi",
+    "paginas": [
+      15
+    ],
+    "largura": 1653,
+    "altura": 571,
+    "pasta": "receitas/030-docinho-de-abacaxi",
+    "imagem": "/receitas/030-docinho-de-abacaxi/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 xícara de suco de abacaxi",
+      "1 colher de manteiga",
+      "2 gemas. (fogo baixo)."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "031-nega-maluca-vera",
+    "chave": "p15-495",
+    "titulo": "Nega Maluca (Vera)",
+    "tituloBase": "Nega Maluca (Vera)",
+    "paginas": [
+      15
+    ],
+    "largura": 1653,
+    "altura": 1210,
+    "pasta": "receitas/031-nega-maluca-vera",
+    "imagem": "/receitas/031-nega-maluca-vera/imagem.jpg",
+    "ingredientes": [
+      "3 ovos (clara em neve)",
+      "3 xícaras de trigo",
+      "1 xícara de açúcar",
+      "1 xícara de nescau",
+      "1 xícara de azeite",
+      "1 xícara de água fervendo",
+      "1 colher de fermento"
+    ],
+    "preparo": [
+      "Cobertura: 2 copos de água 1 de nescau, 2 colheres de margarina. Levar ao fogo até engrossar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "032-cuca-de-coco",
+    "chave": "p16-100",
+    "titulo": "Cuca de coco",
+    "tituloBase": "Cuca de coco",
+    "paginas": [
+      16
+    ],
+    "largura": 1653,
+    "altura": 1037,
+    "pasta": "receitas/032-cuca-de-coco",
+    "imagem": "/receitas/032-cuca-de-coco/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1½ xícara de açúcar",
+      "3 xícaras de trigo",
+      "1 xícara de coco",
+      "1 pitada de sal",
+      "3 colheres de manteiga",
+      "1 colher de fermento",
+      "Farofa → ½ xícara de açúcar",
+      "½ xícara de trigo",
+      "2 colheres de margarina"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "033-bolo-de-laranja",
+    "chave": "p16-795",
+    "titulo": "Bolo de laranja",
+    "tituloBase": "Bolo de laranja",
+    "paginas": [
+      16
+    ],
+    "largura": 1653,
+    "altura": 744,
+    "pasta": "receitas/033-bolo-de-laranja",
+    "imagem": "/receitas/033-bolo-de-laranja/imagem.jpg",
+    "ingredientes": [
+      "5 ovos (clara em neve)",
+      "2 xícaras de caldo de laranja",
+      "2 xícaras de açúcar",
+      "2 colheres de manteiga",
+      "1 colher de fermento",
+      "Trigo ao ponto."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "034-pao-de-lo",
+    "chave": "p17-180",
+    "titulo": "Pão-de-ló",
+    "tituloBase": "Pão-de-ló",
+    "paginas": [
+      17
+    ],
+    "largura": 1653,
+    "altura": 887,
+    "pasta": "receitas/034-pao-de-lo",
+    "imagem": "/receitas/034-pao-de-lo/imagem.jpg",
+    "ingredientes": [
+      "4 ovos (clara em neve)",
+      "1 copo de água",
+      "2 copos e meio de trigo",
+      "2 copos de açúcar",
+      "1 colher de fermento"
+    ],
+    "preparo": [
+      "- Bater as gemas com a água, colocar o resto dos ingredientes"
+    ],
+    "notas": []
+  },
+  {
+    "id": "035-cobertura-para-torta",
+    "chave": "p17-780",
+    "titulo": "Cobertura para Torta",
+    "tituloBase": "Cobertura para Torta",
+    "paginas": [
+      17
+    ],
+    "largura": 1653,
+    "altura": 601,
+    "pasta": "receitas/035-cobertura-para-torta",
+    "imagem": "/receitas/035-cobertura-para-torta/imagem.jpg",
+    "ingredientes": [
+      "500g de gordura vegetal.",
+      "1 copo de leite",
+      "300g de açúcar",
+      "200g de margarina."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "036-caju-nega",
+    "chave": "p18-110",
+    "titulo": "Caju (Nega)",
+    "tituloBase": "Caju (Nega)",
+    "paginas": [
+      18
+    ],
+    "largura": 1653,
+    "altura": 1218,
+    "pasta": "receitas/036-caju-nega",
+    "imagem": "/receitas/036-caju-nega/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de amendoim moído",
+      "1 lata de leite moça (condensado)",
+      "4 gemas",
+      "½ colher de margarina",
+      "Um pouco de nescau ou chocolate."
+    ],
+    "preparo": [
+      "- Misturar o leite condensado, as gemas e o nescau bater bem, depois acrescentar no amendoim e colocar a margarina."
+    ],
+    "notas": []
+  },
+  {
+    "id": "037-massa-de-pastel",
+    "chave": "p18-925",
+    "titulo": "Massa de pastel",
+    "tituloBase": "Massa de pastel",
+    "paginas": [
+      18
+    ],
+    "largura": 1653,
+    "altura": 684,
+    "pasta": "receitas/037-massa-de-pastel",
+    "imagem": "/receitas/037-massa-de-pastel/imagem.jpg",
+    "ingredientes": [
+      "1 xícara e meia de trigo",
+      "1 colher de óleo.",
+      "Água com sal",
+      "1 colher de fermento",
+      "2 colheres de cachaça."
+    ],
+    "preparo": [
+      "Amasse."
+    ],
+    "notas": []
+  },
+  {
+    "id": "038-massa-para-canudinho",
+    "chave": "p19-110",
+    "titulo": "Massa para canudinho",
+    "tituloBase": "Massa para canudinho",
+    "paginas": [
+      19
+    ],
+    "largura": 1653,
+    "altura": 421,
+    "pasta": "receitas/038-massa-para-canudinho",
+    "imagem": "/receitas/038-massa-para-canudinho/imagem.jpg",
+    "ingredientes": [
+      "2 ovos, ½ Kg de trigo, um pouco de salmoura, 100g de manteiga."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "039-cuca-2",
+    "chave": "p19-400",
+    "titulo": "Cuca (2)",
+    "tituloBase": "Cuca",
+    "paginas": [
+      19
+    ],
+    "largura": 1653,
+    "altura": 706,
+    "pasta": "receitas/039-cuca-2",
+    "imagem": "/receitas/039-cuca-2/imagem.jpg",
+    "ingredientes": [
+      "5 ovos",
+      "4 colheres de manteiga",
+      "4 xícaras de açúcar",
+      "8 xícaras de trigo",
+      "2 xícaras de leite",
+      "Fermento Royal."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "040-bolo",
+    "chave": "p19-875",
+    "titulo": "Bolo",
+    "tituloBase": "Bolo",
+    "paginas": [
+      19
+    ],
+    "largura": 1653,
+    "altura": 819,
+    "pasta": "receitas/040-bolo",
+    "imagem": "/receitas/040-bolo/imagem.jpg",
+    "ingredientes": [
+      "5 ovos",
+      "3 xícaras de açúcar",
+      "3 xícaras de trigo",
+      "1 xícara de maisena",
+      "1 xícara de leite",
+      "2 colheres de manteiga",
+      "1 colher de fermento"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "041-empada-1-nega",
+    "chave": "p20-80",
+    "titulo": "Empada 1 (Nega)",
+    "tituloBase": "Empada 1 (Nega)",
+    "paginas": [
+      20
+    ],
+    "largura": 1653,
+    "altura": 1368,
+    "pasta": "receitas/041-empada-1-nega",
+    "imagem": "/receitas/041-empada-1-nega/imagem.jpg",
+    "ingredientes": [
+      "500g de maionese",
+      "1 colherinha de sal",
+      "Trigo até a massa ficar bem dura",
+      "1 gema para dourar."
+    ],
+    "preparo": [
+      "- pôr um pouquinho da massa na forminha, apertar para os lados com o dedo pôr o recheio a gosto (galinha, camarão, palmito) fazer outra folinha amassar na mão e colocar como se fosse uma tampa cortando as beiradas."
+    ],
+    "notas": [
+      "(média 30 empadas)"
+    ]
+  },
+  {
+    "id": "042-empada-2-ou-empadao",
+    "chave": "p20-995",
+    "titulo": "Empada 2 ou empadão",
+    "tituloBase": "Empada 2 ou empadão",
+    "paginas": [
+      20
+    ],
+    "largura": 1653,
+    "altura": 714,
+    "pasta": "receitas/042-empada-2-ou-empadao",
+    "imagem": "/receitas/042-empada-2-ou-empadao/imagem.jpg",
+    "ingredientes": [
+      "250g de margarina, 250g de banha",
+      "1 xícara de leite, 1 colherinha de fermento",
+      "1 gema."
+    ],
+    "preparo": [
+      "- Empadão coloca-se a massa puxando para os lados, o recheio e depois a tampa. Um pouco de farofa salgada por cima. Levar ao forno"
+    ],
+    "notas": [
+      "(média 45 empadas)"
+    ]
+  },
+  {
+    "id": "043-pizza-nega",
+    "chave": "p21-140",
+    "titulo": "Pizza (Nega)",
+    "tituloBase": "Pizza (Nega)",
+    "paginas": [
+      21
+    ],
+    "largura": 1653,
+    "altura": 752,
+    "pasta": "receitas/043-pizza-nega",
+    "imagem": "/receitas/043-pizza-nega/imagem.jpg",
+    "ingredientes": [
+      "1 copo de leite (grande)",
+      "½ copo de óleo (pequeno)",
+      "2 ovos, 4 colheres de maisena",
+      "1 colherinha de fermento",
+      "Trigo ao ponto (bem macia)",
+      "Recheio: a gosto"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "044-molho-branco-lasanha",
+    "chave": "p21-645",
+    "titulo": "Molho branco (lasanha)",
+    "tituloBase": "Molho branco (lasanha)",
+    "paginas": [
+      21
+    ],
+    "largura": 1653,
+    "altura": 429,
+    "pasta": "receitas/044-molho-branco-lasanha",
+    "imagem": "/receitas/044-molho-branco-lasanha/imagem.jpg",
+    "ingredientes": [
+      "Cebola, alho, pimenta, sal...",
+      "Leite de coco, um pouquinho de maisena."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "045-cobertura-nega-maluca-nega",
+    "chave": "p21-935",
+    "titulo": "Cobertura Nega Maluca (Nega)",
+    "tituloBase": "Cobertura Nega Maluca (Nega)",
+    "paginas": [
+      21
+    ],
+    "largura": 1653,
+    "altura": 699,
+    "pasta": "receitas/045-cobertura-nega-maluca-nega",
+    "imagem": "/receitas/045-cobertura-nega-maluca-nega/imagem.jpg",
+    "ingredientes": [
+      "1 lata de creme de leite (agitada)",
+      "4 colheres de nescau",
+      "1 colher de açúcar"
+    ],
+    "preparo": [
+      "- levar no fogo até ficar duro"
+    ],
+    "notas": []
+  },
+  {
+    "id": "046-pizza-marga",
+    "chave": "p22-120",
+    "titulo": "Pizza (Marga)",
+    "tituloBase": "Pizza (Marga)",
+    "paginas": [
+      22
+    ],
+    "largura": 1653,
+    "altura": 586,
+    "pasta": "receitas/046-pizza-marga",
+    "imagem": "/receitas/046-pizza-marga/imagem.jpg",
+    "ingredientes": [
+      "2 xícaras de trigo",
+      "¾ xícara de leite",
+      "1 colherinha de sal",
+      "1 colherinha de fermento royal"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "047-paezinhos-rapidos-cadelinhas",
+    "chave": "p22-515",
+    "titulo": "Pãezinhos Rápidos (cadelinhas)",
+    "tituloBase": "Pãezinhos Rápidos (cadelinhas)",
+    "paginas": [
+      22
+    ],
+    "largura": 1653,
+    "altura": 879,
+    "pasta": "receitas/047-paezinhos-rapidos-cadelinhas",
+    "imagem": "/receitas/047-paezinhos-rapidos-cadelinhas/imagem.jpg",
+    "ingredientes": [
+      "2 xícaras de farinha de trigo",
+      "2/3 xícara de leite",
+      "1 colherinha de fermento",
+      "1/3 margarina",
+      "1 ovo",
+      "1 colher de chá de sal.",
+      "Opcional o queijo."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "048-bolo-condensado-tia-ita",
+    "chave": "p23-100",
+    "titulo": "Bolo Condensado (tia Ita)",
+    "tituloBase": "Bolo Condensado (tia Ita)",
+    "paginas": [
+      23
+    ],
+    "largura": 1653,
+    "altura": 1037,
+    "pasta": "receitas/048-bolo-condensado-tia-ita",
+    "imagem": "/receitas/048-bolo-condensado-tia-ita/imagem.jpg",
+    "ingredientes": [
+      "3 xícaras de açúcar",
+      "2 xícaras de trigo",
+      "1 xícara de manteiga",
+      "4 ovos (clara em neve)",
+      "½ pacote de maisena (pequeno)",
+      "2 colheres de fermento",
+      "1 copo de leite",
+      "3 colheres de chocolate"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "049-rosquinha-tia-ita",
+    "chave": "p23-800",
+    "titulo": "Rosquinha (tia Ita)",
+    "tituloBase": "Rosquinha (tia Ita)",
+    "paginas": [
+      23
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/049-rosquinha-tia-ita",
+    "imagem": "/receitas/049-rosquinha-tia-ita/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "3 xícaras de açúcar",
+      "1 xícara de água",
+      "2 colheres de margarina",
+      "1 colher de sal-amoníaco",
+      "Trigo ao ponto."
+    ],
+    "preparo": [
+      "Cobertura: 1 clara em neve 3 colheres de açúcar passar por cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "050-rosca-coruja-dona-judit",
+    "chave": "p24-130",
+    "titulo": "Rosca (coruja) (Dona Judit)",
+    "tituloBase": "Rosca (coruja) (Dona Judit)",
+    "paginas": [
+      24
+    ],
+    "largura": 1653,
+    "altura": 1308,
+    "pasta": "receitas/050-rosca-coruja-dona-judit",
+    "imagem": "/receitas/050-rosca-coruja-dona-judit/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de polvilho",
+      "4 colheres de açúcar",
+      "1 pitada de sal.",
+      "2 ovos",
+      "10 colheres de azeite",
+      "Mais ou menos 1 copo de água fervendo"
+    ],
+    "preparo": [
+      "Metade do polvilho colocar os ovos, sal, açúcar, azeite e a outra metade escaldar com água quente. enrolar e levar ao forno quente direto na grade"
+    ],
+    "notas": [
+      "(média 5 a 6)"
+    ]
+  },
+  {
+    "id": "051-glace-real-enfeitar",
+    "chave": "p25-140",
+    "titulo": "Glacê real (enfeitar)",
+    "tituloBase": "Glacê real (enfeitar)",
+    "paginas": [
+      25
+    ],
+    "largura": 1653,
+    "altura": 541,
+    "pasta": "receitas/051-glace-real-enfeitar",
+    "imagem": "/receitas/051-glace-real-enfeitar/imagem.jpg",
+    "ingredientes": [
+      "1 clara",
+      "½ colher de suco de limão",
+      "2 copos de açúcar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "052-glace-marmore",
+    "chave": "p25-505",
+    "titulo": "Glacê Mármore",
+    "tituloBase": "Glacê Mármore",
+    "paginas": [
+      25
+    ],
+    "largura": 1653,
+    "altura": 488,
+    "pasta": "receitas/052-glace-marmore",
+    "imagem": "/receitas/052-glace-marmore/imagem.jpg",
+    "ingredientes": [
+      "1 clara",
+      "1 colher de água",
+      "2 colheres de limão",
+      "1 Kg de açúcar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "053-torta-de-sobras",
+    "chave": "p25-835",
+    "titulo": "Torta de sobras",
+    "tituloBase": "Torta de sobras",
+    "paginas": [
+      25
+    ],
+    "largura": 1653,
+    "altura": 939,
+    "pasta": "receitas/053-torta-de-sobras",
+    "imagem": "/receitas/053-torta-de-sobras/imagem.jpg",
+    "ingredientes": [
+      "Massa:",
+      "12 colheres de trigo",
+      "1 colher de fermento",
+      "3 colheres de queijo",
+      "½ xícara de óleo",
+      "2 xícaras de leite",
+      "3 ovos",
+      "Sal a gosto",
+      "Recheio: sobras de frango, legumes carnes"
+    ],
+    "preparo": [
+      "Misturar tudo, bater no liquidificador Colocar um pouco da massa, recheio e massa"
+    ],
+    "notas": []
+  },
+  {
+    "id": "054-creme-de-chocolate-iogurte",
+    "chave": "p26-90",
+    "titulo": "Creme de chocolate (iogurte)",
+    "tituloBase": "Creme de chocolate (iogurte)",
+    "paginas": [
+      26
+    ],
+    "largura": 1653,
+    "altura": 1278,
+    "pasta": "receitas/054-creme-de-chocolate-iogurte",
+    "imagem": "/receitas/054-creme-de-chocolate-iogurte/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite",
+      "1 lata de leite condensado",
+      "1 lata de creme de leite sem soro",
+      "2 pacotes de pó para pudim de chocolate."
+    ],
+    "preparo": [
+      "Fazer o pudim com o leite condensado deixar esfriar e colocar o creme de leite. Levar à geladeira e servir."
+    ],
+    "notas": []
+  },
+  {
+    "id": "055-pudim",
+    "chave": "p26-955",
+    "titulo": "Pudim",
+    "tituloBase": "Pudim",
+    "paginas": [
+      26
+    ],
+    "largura": 1653,
+    "altura": 782,
+    "pasta": "receitas/055-pudim",
+    "imagem": "/receitas/055-pudim/imagem.jpg",
+    "ingredientes": [
+      "1 copo de leite",
+      "5 ovos, coco",
+      "3 colheres de açúcar ou leite condensado",
+      "1 colher de maisena."
+    ],
+    "preparo": [
+      "Fazer calda de caramelo e banho maria."
+    ],
+    "notas": []
+  },
+  {
+    "id": "056-cuca-alema",
+    "chave": "p27-150",
+    "titulo": "Cuca (Alemã)",
+    "tituloBase": "Cuca (Alemã)",
+    "paginas": [
+      27
+    ],
+    "largura": 1653,
+    "altura": 1338,
+    "pasta": "receitas/056-cuca-alema",
+    "imagem": "/receitas/056-cuca-alema/imagem.jpg",
+    "ingredientes": [
+      "Massa: 3 xícaras de trigo",
+      "2 xícaras de açúcar",
+      "1 xícara de manteiga",
+      "1 xícara de leite",
+      "3 ovos (neve)",
+      "2 colheres de sopa de fermento",
+      "½ colher de sopa de sal",
+      "Raspa de 1 limão",
+      "Farofa → 3 colheres de manteiga derretida",
+      "1 xícara de açúcar",
+      "1 e ½ xícara de trigo",
+      "3 colheres de açúcar baunilha"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "057-cavaco-mae",
+    "chave": "p28-140",
+    "titulo": "Cavaco (mãe)",
+    "tituloBase": "Cavaco (mãe)",
+    "paginas": [
+      28
+    ],
+    "largura": 1653,
+    "altura": 669,
+    "pasta": "receitas/057-cavaco-mae",
+    "imagem": "/receitas/057-cavaco-mae/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 xícara de açúcar",
+      "1 pitada de sal",
+      "1 xícara de leite",
+      "1 colher de fermento",
+      "Farinha."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "058-massa-macarrao",
+    "chave": "p28-590",
+    "titulo": "Massa macarrão",
+    "tituloBase": "Massa macarrão",
+    "paginas": [
+      28
+    ],
+    "largura": 1653,
+    "altura": 526,
+    "pasta": "receitas/058-massa-macarrao",
+    "imagem": "/receitas/058-massa-macarrao/imagem.jpg",
+    "ingredientes": [
+      "½ Kg trigo",
+      "5 ovos"
+    ],
+    "preparo": [
+      "Amassar, esticar bem fino e cortar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "059-torta-de-bombom",
+    "chave": "p29-130",
+    "titulo": "Torta de Bombom",
+    "tituloBase": "Torta de Bombom",
+    "paginas": [
+      29
+    ],
+    "largura": 1653,
+    "altura": 1713,
+    "pasta": "receitas/059-torta-de-bombom",
+    "imagem": "/receitas/059-torta-de-bombom/imagem.jpg",
+    "ingredientes": [
+      "2 latas de leite condensado",
+      "1 lata de leite",
+      "1 colher de sopa de maisena",
+      "4 gemas",
+      "4 claras",
+      "1 colher de sopa de açúcar baunilha",
+      "3 colheres de sopa de açúcar",
+      "1 lata de creme de leite sem soro",
+      "10 bombons picados"
+    ],
+    "preparo": [
+      "- Bater no liquidificador os 4 primeiros ingredientes levar ao fogo mexendo sempre colocar em uma tigela. Colocar os bombons",
+      "Bater as claras colocar o açúcar e o creme de leite e pôr em cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "060-bombons",
+    "chave": "p30-140",
+    "titulo": "Bombons",
+    "tituloBase": "Bombons",
+    "paginas": [
+      30
+    ],
+    "largura": 1653,
+    "altura": 1398,
+    "pasta": "receitas/060-bombons",
+    "imagem": "/receitas/060-bombons/imagem.jpg",
+    "ingredientes": [
+      "25 grãos de uva",
+      "1 lata de leite condensado",
+      "1 colher de manteiga",
+      "300g de chocolate meio amargo"
+    ],
+    "preparo": [
+      "Derreter a manteiga e pôr o leite condensado até endurecer, deixar esfriar, fazer bolinhas e pôr sobre as uvas",
+      "Derreter o chocolate em banho maria mergulhar as bolinhas, deixar esfriar e levar à geladeira."
+    ],
+    "notas": []
+  },
+  {
+    "id": "061-musse-de-manga",
+    "chave": "p30-1075",
+    "titulo": "Musse de manga",
+    "tituloBase": "Musse de manga",
+    "paginas": [
+      30
+    ],
+    "largura": 1653,
+    "altura": 594,
+    "pasta": "receitas/061-musse-de-manga",
+    "imagem": "/receitas/061-musse-de-manga/imagem.jpg",
+    "ingredientes": [
+      "2 mangas, 1 copo de leite",
+      "1 lata de leite condensado",
+      "1 lata de creme de leite sem soro"
+    ],
+    "preparo": [
+      "Bater no liquidificador e levar ao congelador."
+    ],
+    "notas": []
+  },
+  {
+    "id": "062-palitinhos-de-chocolate",
+    "chave": "p31-120",
+    "titulo": "Palitinhos de chocolate",
+    "tituloBase": "Palitinhos de chocolate",
+    "paginas": [
+      31
+    ],
+    "largura": 1653,
+    "altura": 707,
+    "pasta": "receitas/062-palitinhos-de-chocolate",
+    "imagem": "/receitas/062-palitinhos-de-chocolate/imagem.jpg",
+    "ingredientes": [
+      "1 xícara de açúcar",
+      "5 colheres de chocolate",
+      "5 colheres de água",
+      "1 colher de margarina",
+      "2 colheres de óleo",
+      "1 pacote de biscoito palito."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "063-pao-de-lo-jane",
+    "chave": "p31-595",
+    "titulo": "Pão de ló (Jane)",
+    "tituloBase": "Pão de ló (Jane)",
+    "paginas": [
+      31
+    ],
+    "largura": 1653,
+    "altura": 699,
+    "pasta": "receitas/063-pao-de-lo-jane",
+    "imagem": "/receitas/063-pao-de-lo-jane/imagem.jpg",
+    "ingredientes": [
+      "2 xícaras de açúcar",
+      "4 ovos (clara em neve)",
+      "15 colheres de água",
+      "2 xícaras de trigo",
+      "1 colherinha de fermento."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "064-sorvete-1",
+    "chave": "p32-130",
+    "titulo": "Sorvete (1)",
+    "tituloBase": "Sorvete",
+    "paginas": [
+      32
+    ],
+    "largura": 1653,
+    "altura": 1518,
+    "pasta": "receitas/064-sorvete-1",
+    "imagem": "/receitas/064-sorvete-1/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite",
+      "2 xícaras de açúcar",
+      "1 colher de sopa de pó neutro.",
+      "Uma colher de emustab",
+      "1 colher de sopa de sabor."
+    ],
+    "preparo": [
+      "Misturar tudo pôr para congelar",
+      "Picar e colocar uma colher de emustab 1 colher de sopa de sabor. Colocar na batedeira até ficar bem cremoso",
+      "Vai ao congelador ou freezer."
+    ],
+    "notas": []
+  },
+  {
+    "id": "065-biscoito-lene",
+    "chave": "p33-100",
+    "titulo": "Biscoito (Lene)",
+    "tituloBase": "Biscoito (Lene)",
+    "paginas": [
+      33
+    ],
+    "largura": 1653,
+    "altura": 834,
+    "pasta": "receitas/065-biscoito-lene",
+    "imagem": "/receitas/065-biscoito-lene/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "6 colheres de açúcar",
+      "12 colheres de trigo",
+      "1 colher de Royal",
+      "2 colheres de manteiga"
+    ],
+    "preparo": [
+      "- Fazer bolinhas, passar no coco ralado e assar"
+    ],
+    "notas": [
+      "Média (1 prato)"
+    ]
+  },
+  {
+    "id": "066-salpicao-titi",
+    "chave": "p33-660",
+    "titulo": "Salpicão (Titi)",
+    "tituloBase": "Salpicão (Titi)",
+    "paginas": [
+      33
+    ],
+    "largura": 1653,
+    "altura": 1142,
+    "pasta": "receitas/066-salpicao-titi",
+    "imagem": "/receitas/066-salpicao-titi/imagem.jpg",
+    "ingredientes": [
+      "2 latas de milho",
+      "1 lata ervilha",
+      "2 vidros de palmito",
+      "1 vidro pepino",
+      "3 cenouras grandes",
+      "1 pimentão vermelho",
+      "2 maçãs",
+      "1 prato de vagem",
+      "2 peitos de frango",
+      "Maionese → 4 ovos."
+    ],
+    "preparo": [],
+    "notas": [
+      "(só metade)"
+    ]
+  },
+  {
+    "id": "067-pudim-cleusa",
+    "chave": "p34-110",
+    "titulo": "Pudim (Cleusa)",
+    "tituloBase": "Pudim (Cleusa)",
+    "paginas": [
+      34
+    ],
+    "largura": 1653,
+    "altura": 699,
+    "pasta": "receitas/067-pudim-cleusa",
+    "imagem": "/receitas/067-pudim-cleusa/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "1 lata de leite condensado",
+      "1½ lata de leite",
+      "Coco ralado"
+    ],
+    "preparo": [
+      "Cozinhar em banho maria."
+    ],
+    "notas": []
+  },
+  {
+    "id": "068-lasanha-com-massa-de-panqueca",
+    "chave": "p34-600",
+    "titulo": "Lasanha com massa de panqueca",
+    "tituloBase": "Lasanha com massa de panqueca",
+    "paginas": [
+      34
+    ],
+    "largura": 1653,
+    "altura": 1299,
+    "pasta": "receitas/068-lasanha-com-massa-de-panqueca",
+    "imagem": "/receitas/068-lasanha-com-massa-de-panqueca/imagem.jpg",
+    "ingredientes": [
+      "Massa: 2 xícaras de trigo",
+      "2 xícaras de leite",
+      "4 ovos, 1 pitada de sal",
+      "Recheio: Carne moída, presunto, galinha, etc...",
+      "Molho branco:",
+      "½ litro de leite",
+      "1 colher e meia de trigo",
+      "½ cebola picada",
+      "Sal, óleo."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "069-chantili-sirlange",
+    "chave": "p35-130",
+    "titulo": "Chantili (Sirlange)",
+    "tituloBase": "Chantili (Sirlange)",
+    "paginas": [
+      35
+    ],
+    "largura": 1653,
+    "altura": 1112,
+    "pasta": "receitas/069-chantili-sirlange",
+    "imagem": "/receitas/069-chantili-sirlange/imagem.jpg",
+    "ingredientes": [
+      "500g de nata (ou creme de leite",
+      "2 colheres de baunilha",
+      "6 colheres de açúcar",
+      "Mais ou menos 1 copo de leite bem gelado"
+    ],
+    "preparo": [
+      "- bater até o ponto em que fique crespo antes da manteiga.",
+      "Observação: se for creme de leite não se usa o leite."
+    ],
+    "notas": []
+  },
+  {
+    "id": "070-suspirao-de-morango",
+    "chave": "p35-875",
+    "titulo": "Suspirão de morango",
+    "tituloBase": "Suspirão de morango",
+    "paginas": [
+      35,
+      36
+    ],
+    "largura": 1653,
+    "altura": 2202,
+    "pasta": "receitas/070-suspirao-de-morango",
+    "imagem": "/receitas/070-suspirao-de-morango/imagem.jpg",
+    "ingredientes": [
+      "4 claras em neve",
+      "2 colheres de açúcar",
+      "1 litro de leite",
+      "1 lata de leite condensado",
+      "3 gemas",
+      "3 colheres de maisena",
+      "1 camada de morangos",
+      "3 claras",
+      "6 colheres de açúcar",
+      "Uma lata de creme de leite sem soro."
+    ],
+    "preparo": [
+      "Bater 4 claras em neve com 2 colheres de açúcar",
+      "Colocar num pirex oval colocar em fogo baixo até dourar.",
+      "Fazer um creme com um litro de leite, 1 lata de leite condensado, 3 gemas, 3 colheres de maisena. coar antes de levar ao fogo, depois de frio colocar por cima dos suspiros também frio.",
+      "Por cima do creme 1 camada de morangos",
+      "Em cima bater 3 claras em neve com 6 colheres de açúcar, juntar uma lata de creme de leite sem soro. ; levar à geladeira"
+    ],
+    "notas": []
+  },
+  {
+    "id": "071-torta-umida",
+    "chave": "p37-130",
+    "titulo": "Torta Úmida",
+    "tituloBase": "Torta Úmida",
+    "paginas": [
+      37
+    ],
+    "largura": 1653,
+    "altura": 1834,
+    "pasta": "receitas/071-torta-umida",
+    "imagem": "/receitas/071-torta-umida/imagem.jpg",
+    "ingredientes": [
+      "Massa: 4 ovos",
+      "2 xícaras de açúcar",
+      "2 xícaras de trigo",
+      "12 colheres de água",
+      "1 pitadinha de fermento",
+      "Recheio: 1 lata de abacaxi",
+      "1 lata de creme de leite",
+      "1 lata de leite condensado",
+      "1 pacote de coco."
+    ],
+    "preparo": [
+      "Modo de fazer: Assar o bolo, deixar esfriar, molhar com a calda do abacaxi",
+      "1º leite condensado",
+      "2º abacaxi picado",
+      "3º creme de leite",
+      "4º coco ralado",
+      "Colocar na geladeira"
+    ],
+    "notas": []
+  },
+  {
+    "id": "072-mocoto-caseiro",
+    "chave": "p38-43",
+    "titulo": "Mocotó Caseiro",
+    "tituloBase": "Mocotó Caseiro",
+    "paginas": [
+      38
+    ],
+    "largura": 1067,
+    "altura": 2143,
+    "pasta": "receitas/072-mocoto-caseiro",
+    "imagem": "/receitas/072-mocoto-caseiro/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de mondongo cozido",
+      "250g de feijão branco cozido com 1 colher de sopa de azeite",
+      "1 cebola picada, 2 tomates sem pele picado, ½ pimentão picado 5 dentes de alho, 4 colheres de sopa de azeite, 4 colheres de massa de tomate, 1 colher de chá de açúcar",
+      "1 ou 2 linguiças fritas (reserve)",
+      "Tempero verde picado e 2 ovos cozidos picados"
+    ],
+    "preparo": [
+      "Cozinhar tudo separado e reservar.",
+      "Refogar e reservar.",
+      "Escorrer o mondongo lave em água fria e pique, volte para a panela o mondongo picado o feijão com caldo, água e sal, acrescente o tempero frito a linguiça o tempero verde picado, cozinhar um pouco colocar água para não grudar e mexer pois ele vai engrossar",
+      "Quando pronto pôr os ovos."
+    ],
+    "notas": []
+  },
+  {
+    "id": "073-torta-de-figos",
+    "chave": "p38-734",
+    "titulo": "Torta de figos",
+    "tituloBase": "Torta de figos",
+    "paginas": [
+      38
+    ],
+    "largura": 1029,
+    "altura": 793,
+    "pasta": "receitas/073-torta-de-figos",
+    "imagem": "/receitas/073-torta-de-figos/imagem.jpg",
+    "ingredientes": [],
+    "preparo": [],
+    "notas": [
+      "No caderno há apenas o título; não há texto de receita."
+    ]
+  },
+  {
+    "id": "074-sorvete-2",
+    "chave": "p39-140",
+    "titulo": "Sorvete (2)",
+    "tituloBase": "Sorvete",
+    "paginas": [
+      39
+    ],
+    "largura": 1653,
+    "altura": 1894,
+    "pasta": "receitas/074-sorvete-2",
+    "imagem": "/receitas/074-sorvete-2/imagem.jpg",
+    "ingredientes": [
+      "3 ovos inteiros,",
+      "5 colheres de leite em pó,",
+      "1 xícara de açúcar cristal",
+      "1/3 gordura vegetal hidrogenada",
+      "2 xícaras de leite morno,",
+      "1 xícara de chocolate, nescau, Quik."
+    ],
+    "preparo": [
+      "Obs: quando for suco (maracujá, manga, abacaxi...) aumentar para 8 colheres de leite em pó.",
+      "Modo de fazer: No liquidificador desmanchar a gordura com o leite morno, acrescentar o açúcar, os ovos, o leite em pó e o chocolate, Quik ou suco. e bater bem (10 minutos)",
+      "Levar ao freezer até o dia seguinte (mais ou menos 10 horas) No dia seguinte bater até dobrar de volume na batedeira. (mais ou menos 20 minutos)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "075-glace-sirlange",
+    "chave": "p40-90",
+    "titulo": "Glacê (Sirlange)",
+    "tituloBase": "Glacê (Sirlange)",
+    "paginas": [
+      40
+    ],
+    "largura": 1653,
+    "altura": 1180,
+    "pasta": "receitas/075-glace-sirlange",
+    "imagem": "/receitas/075-glace-sirlange/imagem.jpg",
+    "ingredientes": [
+      "3 claras em neve",
+      "Uma calda feita com",
+      "3 xícaras de açúcar e 1 de água"
+    ],
+    "preparo": [
+      "Derreter o açúcar sem água depois colocar a água até desempedrar colocar nas claras em neve deixar bater até ficar bem duro mais ou menos 20 minutos",
+      "Se quiser por gordura vegetal é só colocar 1 pacote e deixar bater"
+    ],
+    "notas": []
+  },
+  {
+    "id": "076-bolo-angeloni-vo",
+    "chave": "p40-850",
+    "titulo": "Bolo Angeloni (vó)",
+    "tituloBase": "Bolo Angeloni (vó)",
+    "paginas": [
+      40
+    ],
+    "largura": 1653,
+    "altura": 940,
+    "pasta": "receitas/076-bolo-angeloni-vo",
+    "imagem": "/receitas/076-bolo-angeloni-vo/imagem.jpg",
+    "ingredientes": [
+      "1 copo e meio de leite",
+      "2 copos de açúcar",
+      "1 copo de maisena",
+      "3 copos de trigo",
+      "2 colheres de manteiga",
+      "1 colher de fermento",
+      "1 pitada de sal",
+      "1 colher de banha de sorvete",
+      "4 ovos"
+    ],
+    "preparo": [
+      "Bater 7 minutos"
+    ],
+    "notas": [
+      "A última linha está cortada no pé da página digitalizada."
+    ]
+  },
+  {
+    "id": "077-glace",
+    "chave": "p41-120",
+    "titulo": "Glacê",
+    "tituloBase": "Glacê",
+    "paginas": [
+      41
+    ],
+    "largura": 1653,
+    "altura": 677,
+    "pasta": "receitas/077-glace",
+    "imagem": "/receitas/077-glace/imagem.jpg",
+    "ingredientes": [
+      "5 claras",
+      "2 copos de açúcar",
+      "1 colher de sopa de Emustab"
+    ],
+    "preparo": [
+      "Bater tudo junto."
+    ],
+    "notas": []
+  },
+  {
+    "id": "078-coxinha",
+    "chave": "p41-575",
+    "titulo": "Coxinha",
+    "tituloBase": "Coxinha",
+    "paginas": [
+      41
+    ],
+    "largura": 1653,
+    "altura": 1300,
+    "pasta": "receitas/078-coxinha",
+    "imagem": "/receitas/078-coxinha/imagem.jpg",
+    "ingredientes": [
+      "1 peito de galinha",
+      "2 copos de água",
+      "1 copo de leite",
+      "1 tablete de caldo de galinha",
+      "3 colheres de sopa de margarina",
+      "2 batatas médias cozidas e amassadas",
+      "3 copos de trigo",
+      "Empanar- 1 copo de leite, 1 colher de sopa de maisena, farinha de Rosca"
+    ],
+    "preparo": [
+      "Cozinhar 1 peito de galinha em 2 copos de água tirar o peito e colocar os demais ingredientes. 3 copos de trigo quando ferver fazer a polenta, colocar na pia e amassar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "079-risoles",
+    "chave": "p42-80",
+    "titulo": "Risoles",
+    "tituloBase": "Risoles",
+    "paginas": [
+      42
+    ],
+    "largura": 1653,
+    "altura": 631,
+    "pasta": "receitas/079-risoles",
+    "imagem": "/receitas/079-risoles/imagem.jpg",
+    "ingredientes": [
+      "4 copos de leite",
+      "4 copos e meio de trigo",
+      "2 colheres de margarina"
+    ],
+    "preparo": [
+      "Fazer a polenta e amassar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "080-pao-caseiro-moni-sonho",
+    "chave": "p42-505",
+    "titulo": "Pão Caseiro (Moni) (Sonho)",
+    "tituloBase": "Pão Caseiro (Moni) (Sonho)",
+    "paginas": [
+      42
+    ],
+    "largura": 1653,
+    "altura": 1044,
+    "pasta": "receitas/080-pao-caseiro-moni-sonho",
+    "imagem": "/receitas/080-pao-caseiro-moni-sonho/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 copo Leite morno",
+      "1 envelope de fermento",
+      "1 pitada de sal",
+      "1 colher de margarina",
+      "3 colheres de azeite",
+      "7 colheres de açúcar",
+      "Trigo até o ponto de amassar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "081-panetone",
+    "chave": "p43-150",
+    "titulo": "Panetone",
+    "tituloBase": "Panetone",
+    "paginas": [
+      43,
+      44
+    ],
+    "largura": 1653,
+    "altura": 3367,
+    "pasta": "receitas/081-panetone",
+    "imagem": "/receitas/081-panetone/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de farinha de trigo",
+      "(100) 100g de fermento de pão",
+      "1 copo de água morna",
+      "200g marg ou manteiga",
+      "1 pitada de sal",
+      "8 gemas (10 colheres de sopa de açúcar)",
+      "1 pitada de essência de Panetone ou raspa de 2 laranjas",
+      "350g de uvas passas embebida no rum de um dia para outro",
+      "250g de frutas cristalizadas",
+      "4 colheres de chá de manteiga sem sal para colocar em cima"
+    ],
+    "preparo": [
+      "Fazer um buraco na farinha e misturar um pouco de farinha com o fermento e água esperar uns 20 minutos para ver se o fermento é bom",
+      "Colocar as gemas, essência o açúcar, manteiga e sal misturar tudo e colocar o resto da farinha e água. Misturar as frutas e amassar bem",
+      "Cortar em 4 pedaços e fazer bolas, deixar crescer 30 minutos e embolar novamente",
+      "Colocar na forma (de 500g) cortar em cruz (+) puxar as pontas, colocar uma colherinha de manteiga no meio de cada um forno quente (mais ou menos) 40 minutos"
+    ],
+    "notas": []
+  },
+  {
+    "id": "082-empadao-de-frango-com-palmito",
+    "chave": "p45-90",
+    "titulo": "Empadão de frango com palmito",
+    "tituloBase": "Empadão de frango com palmito",
+    "paginas": [
+      45
+    ],
+    "largura": 1653,
+    "altura": 2082,
+    "pasta": "receitas/082-empadao-de-frango-com-palmito",
+    "imagem": "/receitas/082-empadao-de-frango-com-palmito/imagem.jpg",
+    "ingredientes": [
+      "Massa: 4 xícaras de trigo",
+      "1 colherinha de fermento",
+      "250g de margarina",
+      "3 ovos",
+      "1 colher de sal",
+      "1 xícara pequena de leite",
+      "Recheio:",
+      "7 colheres de óleo",
+      "6 alho",
+      "2 cebolas",
+      "½ peito de frango picado",
+      "Sal e pimenta",
+      "4 tomates",
+      "1 tablete de caldo de galinha",
+      "1 vidro de palmito picado",
+      "Cheiro verde e 1 ovo para pincelar."
+    ],
+    "preparo": [
+      "Untar a forma colocar massa o recheio e o resto da massa por último pincelar com o ovo."
+    ],
+    "notas": []
+  },
+  {
+    "id": "083-bolo-de-milho-1",
+    "chave": "p46-90",
+    "titulo": "Bolo de milho (1)",
+    "tituloBase": "Bolo de milho",
+    "paginas": [
+      46
+    ],
+    "largura": 1653,
+    "altura": 947,
+    "pasta": "receitas/083-bolo-de-milho-1",
+    "imagem": "/receitas/083-bolo-de-milho-1/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de açúcar",
+      "3 colheres de sopa de farinha de Milho",
+      "1 lata de milho",
+      "½ xícara de azeite",
+      "1 colher de fermento",
+      "1 pitada de sal",
+      "Trigo até o ponto"
+    ],
+    "preparo": [
+      "(Liquidificador)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "084-bolo-de-cenoura",
+    "chave": "p46-730",
+    "titulo": "Bolo de cenoura",
+    "tituloBase": "Bolo de cenoura",
+    "paginas": [
+      46
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/084-bolo-de-cenoura",
+    "imagem": "/receitas/084-bolo-de-cenoura/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 xícara de açúcar",
+      "½ xícara de azeite",
+      "2 cenouras",
+      "1 colher de fermento",
+      "1 pitada de sal",
+      "Trigo até o ponto."
+    ],
+    "preparo": [
+      "(Liquidificador)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "085-croquete-de-milho-com-frango",
+    "chave": "p47-150",
+    "titulo": "Croquete de milho com frango",
+    "tituloBase": "Croquete de milho com frango",
+    "paginas": [
+      47
+    ],
+    "largura": 1653,
+    "altura": 1608,
+    "pasta": "receitas/085-croquete-de-milho-com-frango",
+    "imagem": "/receitas/085-croquete-de-milho-com-frango/imagem.jpg",
+    "ingredientes": [
+      "100g de margarina",
+      "1 cebola",
+      "1 tablete de caldo de galinha",
+      "500g de peito de frango cozido e triturado",
+      "½ litro de leite",
+      "½ litro de água que foi cozido o frango",
+      "1 lata de milho batido com a água",
+      "1 xícara de chá de farinha de milho",
+      "3 e ½ xícaras de chá de trigo",
+      "½ xícara de chá cheiro verde",
+      "Sal a gosto."
+    ],
+    "preparo": [
+      "(Empanar)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "086-torta-marta-rocha",
+    "chave": "p48-90",
+    "titulo": "Torta Marta Rocha",
+    "tituloBase": "Torta Marta Rocha",
+    "paginas": [
+      48,
+      49
+    ],
+    "largura": 1653,
+    "altura": 3916,
+    "pasta": "receitas/086-torta-marta-rocha",
+    "imagem": "/receitas/086-torta-marta-rocha/imagem.jpg",
+    "ingredientes": [
+      "Massa:",
+      "7 ovos",
+      "1 xícara de chá de açúcar",
+      "1 xícara de chá de trigo",
+      "3 colheres rasa de chocolate",
+      "Creme de ovos",
+      "½ xícara de leite",
+      "1 xícara de água",
+      "1 xícara de trigo",
+      "1 xícara de açúcar",
+      "2 colheres de maisena",
+      "6 gemas",
+      "1 colher de sopa de manteiga",
+      "Crocante",
+      "1 xícara de chá de açúcar",
+      "1 xícara de chá de nozes picada",
+      "Suspiro",
+      "2 xícaras de açúcar",
+      "3 claras"
+    ],
+    "preparo": [
+      "Bater as claras bem firme colocar as gemas e o restante",
+      "Misturar tudo e levar ao fogo, pôr a manteiga no final",
+      "Caramelizar o açúcar pôr as nozes deixar esfriar e passar no processador",
+      "Suspiro: (15 minutos forno) claras (bater 10 minutos)",
+      "Montagem.",
+      "Cortar a massa em 3 partes (Massa), creme (massa) creme crocante, suspiro, creme, massa, cobrir com chantili e fios de ovos"
+    ],
+    "notas": []
+  },
+  {
+    "id": "087-pao-de-banana",
+    "chave": "p50-130",
+    "titulo": "Pão de banana",
+    "tituloBase": "Pão de banana",
+    "paginas": [
+      50
+    ],
+    "largura": 1653,
+    "altura": 902,
+    "pasta": "receitas/087-pao-de-banana",
+    "imagem": "/receitas/087-pao-de-banana/imagem.jpg",
+    "ingredientes": [
+      "½ xícara de margarina",
+      "½ xícara de açúcar",
+      "2 ovos",
+      "6 bananas amassadas",
+      "1½ xícara de farinha de trigo",
+      "1 colher de fermento"
+    ],
+    "preparo": [
+      "Bater tudo junto e leva-se ao forno"
+    ],
+    "notas": []
+  },
+  {
+    "id": "088-pao-da-vovo",
+    "chave": "p50-750",
+    "titulo": "Pão da vovó",
+    "tituloBase": "Pão da vovó",
+    "paginas": [
+      50
+    ],
+    "largura": 1653,
+    "altura": 1090,
+    "pasta": "receitas/088-pao-da-vovo",
+    "imagem": "/receitas/088-pao-da-vovo/imagem.jpg",
+    "ingredientes": [
+      "2 tabletes de fermento ou 2 colheres",
+      "5 colheres de açúcar",
+      "1 copo de leite morno",
+      "1 colher de chá de sal",
+      "½ copo de óleo",
+      "3 ovos",
+      "1 Kg de trigo",
+      "Calda:",
+      "1 xícara de açúcar",
+      "½ xícara de água",
+      "½ xícara de coco"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "089-catchup",
+    "chave": "p51-140",
+    "titulo": "Catchup",
+    "tituloBase": "Catchup",
+    "paginas": [
+      51
+    ],
+    "largura": 1653,
+    "altura": 534,
+    "pasta": "receitas/089-catchup",
+    "imagem": "/receitas/089-catchup/imagem.jpg",
+    "ingredientes": [
+      "1 lata de extrato de tomate",
+      "1 lata de açúcar",
+      "1 lata de vinagre tinto",
+      "1 colherinha de sal"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "090-ricota",
+    "chave": "p51-520",
+    "titulo": "Ricota",
+    "tituloBase": "Ricota",
+    "paginas": [
+      51
+    ],
+    "largura": 1653,
+    "altura": 346,
+    "pasta": "receitas/090-ricota",
+    "imagem": "/receitas/090-ricota/imagem.jpg",
+    "ingredientes": [
+      "1 Litro leite",
+      "½ copo de vinagre"
+    ],
+    "preparo": [
+      "(ferver o leite colocar o vinagre)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "091-requeijao",
+    "chave": "p51-760",
+    "titulo": "Requeijão",
+    "tituloBase": "Requeijão",
+    "paginas": [
+      51
+    ],
+    "largura": 1653,
+    "altura": 631,
+    "pasta": "receitas/091-requeijao",
+    "imagem": "/receitas/091-requeijao/imagem.jpg",
+    "ingredientes": [
+      "1 copo ricota",
+      "1 copo de leite fervendo",
+      "1 colher de manteiga",
+      "Sal"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "092-croquete-de-milho",
+    "chave": "p52-90",
+    "titulo": "Croquete de milho",
+    "tituloBase": "Croquete de milho",
+    "paginas": [
+      52
+    ],
+    "largura": 1653,
+    "altura": 962,
+    "pasta": "receitas/092-croquete-de-milho",
+    "imagem": "/receitas/092-croquete-de-milho/imagem.jpg",
+    "ingredientes": [
+      "1 lata de milho escorrida",
+      "1 lata de Leite",
+      "3 colheres de sopa de trigo",
+      "1 colher de sopa de margarina",
+      "2 colheres de sopa de queijo ralado",
+      "Sal"
+    ],
+    "preparo": [
+      "- bater tudo no liquidificador"
+    ],
+    "notas": []
+  },
+  {
+    "id": "093-sobremesa-maria-mole",
+    "chave": "p52-735",
+    "titulo": "Sobremesa Maria Mole",
+    "tituloBase": "Sobremesa Maria Mole",
+    "paginas": [
+      52
+    ],
+    "largura": 1653,
+    "altura": 1112,
+    "pasta": "receitas/093-sobremesa-maria-mole",
+    "imagem": "/receitas/093-sobremesa-maria-mole/imagem.jpg",
+    "ingredientes": [
+      "2 caixas maria mole",
+      "2 xícaras de água quente",
+      "1 vidro de leite de coco",
+      "1 Leite condensado",
+      "1 creme de leite.",
+      "1 xícara de açúcar"
+    ],
+    "preparo": [
+      "Colocar na geladeira",
+      "Fazer uma calda com 1 xícara de açúcar para caramelizar e colocar um pouco de água e pôr em cima"
+    ],
+    "notas": []
+  },
+  {
+    "id": "094-sorvete-ana-maria",
+    "chave": "p53-40",
+    "titulo": "Sorvete (Ana Maria)",
+    "tituloBase": "Sorvete (Ana Maria)",
+    "paginas": [
+      53
+    ],
+    "largura": 1653,
+    "altura": 1037,
+    "pasta": "receitas/094-sorvete-ana-maria",
+    "imagem": "/receitas/094-sorvete-ana-maria/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite",
+      "2 colheres de sopa de maisena",
+      "1½ xícara de chá de açúcar",
+      "½ xícara de chá de coco ralado",
+      "200 ml de leite de coco",
+      "6 colheres de sopa de leite em pó",
+      "2 colheres de creme de leite",
+      "1 colher de sobremesa de liga neutra",
+      "1 colher de chá de emustab"
+    ],
+    "preparo": [],
+    "notas": [
+      "Na margem, junto aos primeiros ingredientes: cozinhar esfriar"
+    ]
+  },
+  {
+    "id": "095-pastel-doce",
+    "chave": "p53-735",
+    "titulo": "Pastel Doce",
+    "tituloBase": "Pastel Doce",
+    "paginas": [
+      53
+    ],
+    "largura": 1653,
+    "altura": 1112,
+    "pasta": "receitas/095-pastel-doce",
+    "imagem": "/receitas/095-pastel-doce/imagem.jpg",
+    "ingredientes": [
+      "1½ xícara de trigo",
+      "1 colher de chá de fermento",
+      "2 colheres de sopa de manteiga",
+      "2 colheres de cachaça",
+      "8 colheres de água gelada",
+      "1 pitada de sal."
+    ],
+    "preparo": [
+      "Recheio maçã (banana), canela, açúcar caldo de limão, água, maisena no final para engrossar. (cozinhar bem 40 minutos)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "096-bolo-aipim",
+    "chave": "p54-160",
+    "titulo": "Bolo Aipim",
+    "tituloBase": "Bolo Aipim",
+    "paginas": [
+      54
+    ],
+    "largura": 1653,
+    "altura": 902,
+    "pasta": "receitas/096-bolo-aipim",
+    "imagem": "/receitas/096-bolo-aipim/imagem.jpg",
+    "ingredientes": [
+      "600g de aipim cru e ralado",
+      "3 ovos",
+      "2 xícaras de açúcar",
+      "1 xícara de leite de coco",
+      "3 colheres de sopa de margarina",
+      "1 colher de sopa de pó royal"
+    ],
+    "preparo": [
+      "Bater no liquidificador e levar ao forno."
+    ],
+    "notas": []
+  },
+  {
+    "id": "097-musse-de-maracuja",
+    "chave": "p54-815",
+    "titulo": "Musse de maracujá",
+    "tituloBase": "Musse de maracujá",
+    "paginas": [
+      54
+    ],
+    "largura": 1653,
+    "altura": 879,
+    "pasta": "receitas/097-musse-de-maracuja",
+    "imagem": "/receitas/097-musse-de-maracuja/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 lata de creme de leite",
+      "1 copo de suco de maracujá",
+      "(2 ou 3 frutos de maracujá)."
+    ],
+    "preparo": [
+      "(bater no liquidificador o maracujá passar na peneira) Depois juntar tudo e bater no liquidificador por 3 a 5 minutos sem o soro do creme de leite"
+    ],
+    "notas": []
+  },
+  {
+    "id": "098-esfirras",
+    "chave": "p55-100",
+    "titulo": "Esfirras",
+    "tituloBase": "Esfirras",
+    "paginas": [
+      55
+    ],
+    "largura": 1653,
+    "altura": 827,
+    "pasta": "receitas/098-esfirras",
+    "imagem": "/receitas/098-esfirras/imagem.jpg",
+    "ingredientes": [
+      "500g de trigo",
+      "20g de fermento",
+      "2 colheres de sopa de açúcar",
+      "2 colheres de sopa de óleo",
+      "1 colher de sopa rasa de sal",
+      "1 copo de água",
+      "1 ovo."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "099-cappuccino",
+    "chave": "p55-670",
+    "titulo": "Cappuccino",
+    "tituloBase": "Cappuccino",
+    "paginas": [
+      55
+    ],
+    "largura": 1653,
+    "altura": 886,
+    "pasta": "receitas/099-cappuccino",
+    "imagem": "/receitas/099-cappuccino/imagem.jpg",
+    "ingredientes": [
+      "5 colheres de leite em pó",
+      "4 colheres de açúcar",
+      "2 colheres de café solúvel",
+      "3 colheres de chocolate em pó",
+      "1 colher de café de bicarbonato de sódio",
+      "1 colher (café) de canela (pó)"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "100-sonho",
+    "chave": "p56-110",
+    "titulo": "Sonho",
+    "tituloBase": "Sonho",
+    "paginas": [
+      56
+    ],
+    "largura": 1653,
+    "altura": 1165,
+    "pasta": "receitas/100-sonho",
+    "imagem": "/receitas/100-sonho/imagem.jpg",
+    "ingredientes": [
+      "40g de fermento (3 colheres)",
+      "2 colheres de sopa de açúcar",
+      "½ c leite morno",
+      "3 ovos",
+      "1 colher de sopa de manteiga",
+      "2 gemas",
+      "½ xícara de chá de açúcar de baunilha ou essência",
+      "1 pitada de sal",
+      "1 pitada de raspa de laranja",
+      "½ Kg trigo"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "101-creme",
+    "chave": "p56-890",
+    "titulo": "Creme",
+    "tituloBase": "Creme",
+    "paginas": [
+      56
+    ],
+    "largura": 1653,
+    "altura": 797,
+    "pasta": "receitas/101-creme",
+    "imagem": "/receitas/101-creme/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite",
+      "20g de maisena (5 colheres de sopa)",
+      "1 lata de leite condensado",
+      "½ xícara de chá de açúcar",
+      "6 gemas na peneira",
+      "2 colheres de sopa de rum",
+      "1 colher de sopa de açúcar baunilha ou essência"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "102-colomba-pascoal",
+    "chave": "p57-90",
+    "titulo": "Colomba Pascoal",
+    "tituloBase": "Colomba Pascoal",
+    "paginas": [
+      57
+    ],
+    "largura": 1653,
+    "altura": 2082,
+    "pasta": "receitas/102-colomba-pascoal",
+    "imagem": "/receitas/102-colomba-pascoal/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de trigo",
+      "100g de fermento",
+      "200g de açúcar",
+      "200g de manteiga",
+      "1 pitada de sal",
+      "300g de frutas cristalizadas",
+      "100g de uvas passa (de molho no rum de um dia para outro)",
+      "200g de chocolate",
+      "8 gemas",
+      "1 pitada de essência de laranja",
+      "300 ml de água",
+      "Farofa: 200g de farinha de rosca",
+      "200g de açúcar de confeiteiro",
+      "6 claras",
+      "1 pitada de essência de amêndoa"
+    ],
+    "preparo": [
+      "(pôr em cima e polvilhar com açúcar"
+    ],
+    "notas": []
+  },
+  {
+    "id": "103-cobertura",
+    "chave": "p58-130",
+    "titulo": "Cobertura",
+    "tituloBase": "Cobertura",
+    "paginas": [
+      58
+    ],
+    "largura": 1653,
+    "altura": 541,
+    "pasta": "receitas/103-cobertura",
+    "imagem": "/receitas/103-cobertura/imagem.jpg",
+    "ingredientes": [
+      "½ Kg gordura vegetal",
+      "1 lata de leite condensado",
+      "1 vidro de leite de coco"
+    ],
+    "preparo": [
+      "Bater 20 minutos."
+    ],
+    "notas": []
+  },
+  {
+    "id": "104-quindim",
+    "chave": "p58-495",
+    "titulo": "Quindim",
+    "tituloBase": "Quindim",
+    "paginas": [
+      58
+    ],
+    "largura": 1653,
+    "altura": 1164,
+    "pasta": "receitas/104-quindim",
+    "imagem": "/receitas/104-quindim/imagem.jpg",
+    "ingredientes": [
+      "325g de coco fresco (3 xícaras de chá)",
+      "½ Kg açúcar",
+      "60g de manteiga sem sal derretida.",
+      "18 gemas passadas na peneira."
+    ],
+    "preparo": [
+      "- Misturar o coco e o açúcar mexer bem, deixar descansar e misturar o resto",
+      "- Untar as forminhas, passar, depois, açúcar por tudo"
+    ],
+    "notas": []
+  },
+  {
+    "id": "105-bicho-de-pe",
+    "chave": "p59-140",
+    "titulo": "Bicho de pé",
+    "tituloBase": "Bicho de pé",
+    "paginas": [
+      59
+    ],
+    "largura": 1653,
+    "altura": 1563,
+    "pasta": "receitas/105-bicho-de-pe",
+    "imagem": "/receitas/105-bicho-de-pe/imagem.jpg",
+    "ingredientes": [
+      "3 folhas de gelatina vermelha.",
+      "1 lata de leite condensado.",
+      "1 colher de sobremesa de margarina"
+    ],
+    "preparo": [
+      "Colocar na água até amolecer, colocar a gelatina na panela para derreter.",
+      "Colocar 1 lata de leite condensado. 1 colher de sobremesa de margarina",
+      "Cozinhar um pouco menos do brigadeiro, deixar esfriar pegar com uma colher e passar no açúcar"
+    ],
+    "notas": []
+  },
+  {
+    "id": "106-pudim-gelado",
+    "chave": "p60-150",
+    "titulo": "Pudim Gelado",
+    "tituloBase": "Pudim Gelado",
+    "paginas": [
+      60
+    ],
+    "largura": 1653,
+    "altura": 1390,
+    "pasta": "receitas/106-pudim-gelado",
+    "imagem": "/receitas/106-pudim-gelado/imagem.jpg",
+    "ingredientes": [
+      "Calda- 5 colheres de nescau",
+      "5 colheres de água",
+      "1 lata de leite condensado",
+      "2 latas de leite",
+      "3 gemas",
+      "1 colher de açúcar baunilha",
+      "3 claras",
+      "4 colheres de açúcar",
+      "1 lata de creme de leite"
+    ],
+    "preparo": [
+      "- Calda- 5 colheres de nescau 5 colheres de água (colocar para gelar)",
+      "Cozinhar: 1 lata de leite condensado 2 latas de leite 3 gemas 1 colher de açúcar baunilha",
+      "Deixar esfriar.",
+      "Bater 3 claras com 4 colheres de açúcar, 1 lata de creme de leite",
+      "Bater tudo pôr em cima da calda, pôr para gelar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "107-goma",
+    "chave": "p60-1080",
+    "titulo": "Goma",
+    "tituloBase": "Goma",
+    "paginas": [
+      60,
+      61
+    ],
+    "largura": 1653,
+    "altura": 1263,
+    "pasta": "receitas/107-goma",
+    "imagem": "/receitas/107-goma/imagem.jpg",
+    "ingredientes": [
+      "250g de açúcar",
+      "500 ml de água",
+      "1 colher de sopa de agar-agar",
+      "1 colher de sopa de essência",
+      "Corante comestível."
+    ],
+    "preparo": [
+      "Deixar ferver 15 minutos tirar do fogo e colocar: * 1 colher de sopa de essência Corante comestível."
+    ],
+    "notas": []
+  },
+  {
+    "id": "108-pirulito",
+    "chave": "p61-560",
+    "titulo": "Pirulito",
+    "tituloBase": "Pirulito",
+    "paginas": [
+      61
+    ],
+    "largura": 1653,
+    "altura": 1000,
+    "pasta": "receitas/108-pirulito",
+    "imagem": "/receitas/108-pirulito/imagem.jpg",
+    "ingredientes": [
+      "350 ml de água",
+      "1 xícara de chá de açúcar cristal",
+      "1 colher de sopa de agar-agar",
+      "1 colher de sopa de glicose de milho.",
+      "1 colher de sopa de essência",
+      "Corante comestível."
+    ],
+    "preparo": [
+      "Ferver até ponto de fio e colocar *.",
+      "* 1 colher de sopa de essência Corante comestível."
+    ],
+    "notas": [
+      "O \"*\" remete à essência e ao corante da receita \"Goma\", logo acima."
+    ]
+  },
+  {
+    "id": "109-bolo-de-cha-mate",
+    "chave": "p61-965",
+    "titulo": "Bolo de chá mate",
+    "tituloBase": "Bolo de chá mate",
+    "paginas": [
+      61
+    ],
+    "largura": 1653,
+    "altura": 767,
+    "pasta": "receitas/109-bolo-de-cha-mate",
+    "imagem": "/receitas/109-bolo-de-cha-mate/imagem.jpg",
+    "ingredientes": [
+      "1 xícara de chá de goiabada",
+      "3 xícaras de chá de trigo",
+      "2 xícaras de açúcar",
+      "¾ xícara de chá de óleo",
+      "1/½ xícara de chá mate",
+      "4 ovos, 1 colher de sopa de fermento"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "110-bolo-floresta-negra",
+    "chave": "p62-100",
+    "titulo": "Bolo Floresta Negra",
+    "tituloBase": "Bolo Floresta Negra",
+    "paginas": [
+      62
+    ],
+    "largura": 1653,
+    "altura": 1984,
+    "pasta": "receitas/110-bolo-floresta-negra",
+    "imagem": "/receitas/110-bolo-floresta-negra/imagem.jpg",
+    "ingredientes": [
+      "8 ovos",
+      "8 colheres de sopa de açúcar",
+      "6 colheres de sopa de trigo",
+      "3 colheres de sopa de chocolate",
+      "1 colher de sobremesa de fermento",
+      "Cerejas",
+      "Chantili",
+      "Chocolate meio amargo",
+      "Chocolate ralado",
+      "Açúcar de confeiteiro"
+    ],
+    "preparo": [
+      "*(Bater bem os ovos e o açúcar até ficar branco)",
+      "- Untar a forma, colocar papel manteiga assar 35 minutos forno 180º. Cortar em 3 fatias.",
+      "- Cortar as cerejas usar a calda para molhar o bolo colocar:",
+      "- Bolo, chantili, cerejas chocolate meio amargo, bolo, chantili, cerejas, chocolate.",
+      "Cobrir com chantili chocolate ralado, polvilhar açúcar de confeiteiro"
+    ],
+    "notas": []
+  },
+  {
+    "id": "111-bauru-carioca",
+    "chave": "p63-110",
+    "titulo": "Bauru Carioca",
+    "tituloBase": "Bauru Carioca",
+    "paginas": [
+      63
+    ],
+    "largura": 1653,
+    "altura": 1653,
+    "pasta": "receitas/111-bauru-carioca",
+    "imagem": "/receitas/111-bauru-carioca/imagem.jpg",
+    "ingredientes": [
+      "500g de trigo",
+      "50g de fermento (Pão)",
+      "100g de açúcar",
+      "100g de margarina",
+      "2 ovos",
+      "1 pitada de sal",
+      "1 copo de água (mais ou menos)"
+    ],
+    "preparo": [
+      "- fazer bolinhas deixar crescer, esticar com o rolo, colocar uma fatia de queijo (prato), uma presunto, e uma fatia de tomate.",
+      "Enrolar pincelar com ovo e por queijo ralado (Parmesão) em cima. Levar ao forno (mais ou menos) 15 minutos"
+    ],
+    "notas": [
+      "(25 baurus)"
+    ]
+  },
+  {
+    "id": "112-argolas-crocantes",
+    "chave": "p64-110",
+    "titulo": "Argolas crocantes",
+    "tituloBase": "Argolas crocantes",
+    "paginas": [
+      64
+    ],
+    "largura": 1653,
+    "altura": 1278,
+    "pasta": "receitas/112-argolas-crocantes",
+    "imagem": "/receitas/112-argolas-crocantes/imagem.jpg",
+    "ingredientes": [
+      "1 ovo",
+      "1 copo de água morna",
+      "1 tablete de fermento",
+      "2 colheres de sopa de açúcar",
+      "1 colherinha de sal",
+      "3 colheres de sopa de margarina",
+      "1 colher de sopa de leite em pó",
+      "Farinha até o ponto"
+    ],
+    "preparo": [
+      "- Enrolar fazer argolas fritar e passar no açúcar"
+    ],
+    "notas": []
+  },
+  {
+    "id": "113-pao-de-queijo-da-tia-do-tiradentes",
+    "chave": "p64-970",
+    "titulo": "Pão de queijo da tia do Tiradentes",
+    "tituloBase": "Pão de queijo da tia do Tiradentes",
+    "paginas": [
+      64,
+      65
+    ],
+    "largura": 1653,
+    "altura": 1909,
+    "pasta": "receitas/113-pao-de-queijo-da-tia-do-tiradentes",
+    "imagem": "/receitas/113-pao-de-queijo-da-tia-do-tiradentes/imagem.jpg",
+    "ingredientes": [
+      "1 prato fundo de queijo meia cura",
+      "1 prato fundo de polvilho doce.",
+      "⅔ de prato de óleo completando com leite (mais ou menos ½ xícara de chá de óleo o resto leite) Quente",
+      "(mais ou menos) 4 ovos",
+      "1 pitadinha de sal."
+    ],
+    "preparo": [
+      "- Misturar o óleo, e leite quente no polvilho, mexer até ficar uma farofa.",
+      "Acrescentar o queijo e aos poucos os ovos.",
+      "Deixar descansar +15 minutos até a massa esfriar e fazer bolinhas"
+    ],
+    "notas": []
+  },
+  {
+    "id": "114-pao-de-fuba-com-erva-doce",
+    "chave": "p65-960",
+    "titulo": "Pão de fubá com erva-doce",
+    "tituloBase": "Pão de fubá com erva-doce",
+    "paginas": [
+      65,
+      66
+    ],
+    "largura": 1653,
+    "altura": 1112,
+    "pasta": "receitas/114-pao-de-fuba-com-erva-doce",
+    "imagem": "/receitas/114-pao-de-fuba-com-erva-doce/imagem.jpg",
+    "ingredientes": [
+      "½ Kg farinha de trigo",
+      "½ Kg fubá",
+      "60g de fermento de pão",
+      "150g de açúcar",
+      "150g de margarina",
+      "1 pitada de sal",
+      "1 colher de sopa de erva-doce",
+      "½ litro de água",
+      "3 ovos."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "115-brevidade",
+    "chave": "p66-400",
+    "titulo": "Brevidade",
+    "tituloBase": "Brevidade",
+    "paginas": [
+      66
+    ],
+    "largura": 1653,
+    "altura": 1187,
+    "pasta": "receitas/115-brevidade",
+    "imagem": "/receitas/115-brevidade/imagem.jpg",
+    "ingredientes": [
+      "3 xícaras de polvilho doce",
+      "1 xícara de açúcar",
+      "1 colher de sopa de margarina",
+      "3 ovos. 1 pitada de sal."
+    ],
+    "preparo": [
+      "- Bater as claras em neve acrescentar as gemas, o açúcar, a margarina. Acrescentar o polvilho e mexer sem bater. Colocar em forminhas (mais ou menos) 15 minutos no forno quente."
+    ],
+    "notas": []
+  },
+  {
+    "id": "116-pe-de-moleque",
+    "chave": "p66-1195",
+    "titulo": "Pé de moleque",
+    "tituloBase": "Pé de moleque",
+    "paginas": [
+      66
+    ],
+    "largura": 1653,
+    "altura": 421,
+    "pasta": "receitas/116-pe-de-moleque",
+    "imagem": "/receitas/116-pe-de-moleque/imagem.jpg",
+    "ingredientes": [
+      "1 pacote de amendoim, 1 lata de leite condensado 3 xícaras de açúcar",
+      "½ xícara de água, 1 colher de bicarbonato"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "117-muffins-bolo-com-chocolate",
+    "chave": "p67-80",
+    "titulo": "Muffins (Bolo com chocolate)",
+    "tituloBase": "Muffins (Bolo com chocolate)",
+    "paginas": [
+      67
+    ],
+    "largura": 1653,
+    "altura": 1736,
+    "pasta": "receitas/117-muffins-bolo-com-chocolate",
+    "imagem": "/receitas/117-muffins-bolo-com-chocolate/imagem.jpg",
+    "ingredientes": [
+      "1º: 2 xícaras de chá de trigo",
+      "1 xícara de chá de açúcar",
+      "2 colheres de chá de fermento",
+      "3 colheres de chá de canela",
+      "2º: 1 pote de 200g de iogurte natural",
+      "¼ xícara de chá de manteiga derretida",
+      "1 ovo ligeiramente batido",
+      "1 pitada de sal"
+    ],
+    "preparo": [
+      "- Misturar os ingredientes separados (1º) (2º) depois misturar os 2. Colocar um pouco da massa, depois pedaços de chocolate meio amargo depois o resto da massa (forno quente 20 minutos",
+      "Polvilhar com açúcar e canela."
+    ],
+    "notas": [
+      "(com forminhas redondas de furo.)"
+    ]
+  },
+  {
+    "id": "118-musse-de-mel",
+    "chave": "p68-90",
+    "titulo": "Musse de mel",
+    "tituloBase": "Musse de mel",
+    "paginas": [
+      68
+    ],
+    "largura": 1653,
+    "altura": 1067,
+    "pasta": "receitas/118-musse-de-mel",
+    "imagem": "/receitas/118-musse-de-mel/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 lata de creme de leite",
+      "1 gelatina sem sabor",
+      "4 colheres de mel",
+      "3 claras"
+    ],
+    "preparo": [
+      "- Bater as claras em neve misturar os outros ingredientes e pôr na geladeira"
+    ],
+    "notas": []
+  },
+  {
+    "id": "119-bolo-chocolate-branco",
+    "chave": "p68-738",
+    "titulo": "Bolo chocolate branco",
+    "tituloBase": "Bolo chocolate branco",
+    "paginas": [
+      68,
+      69
+    ],
+    "largura": 1653,
+    "altura": 2844,
+    "pasta": "receitas/119-bolo-chocolate-branco",
+    "imagem": "/receitas/119-bolo-chocolate-branco/imagem.jpg",
+    "ingredientes": [
+      "Massa:",
+      "150g de farinha de trigo",
+      "50g de amido de milho",
+      "175g de açúcar",
+      "15g de fermento",
+      "100 ml de água",
+      "1 colher de sopa de baunilha",
+      "6 ovos",
+      "30g de emustab",
+      "Calda: leite condensado, água, e rum.",
+      "Recheio: 1 lata de leite condensado",
+      "150g de chocolate branco",
+      "¾ xícara de creme de leite",
+      "Cobertura: 300g de chocolate branco",
+      "1 lata de creme de leite"
+    ],
+    "preparo": [
+      "- bater tudo junto na batedeira até dobrar de volume. 180º 40 minutos forno",
+      "- Recheio - 1 lata de leite condensado cozido até o ponto de brigadeiro mole. (deixar esfriar) 150g de chocolate branco derretido em banho maria e misturar com ¾ xícara de creme de leite. (deixar esfriar e misturar com o leite condensado",
+      "- Cobertura - 300g de chocolate branco (derretido) 1 lata de creme de leite. deixar esfriar cobrir, rala chocolate branco e largar por cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "120-chocolate-creme",
+    "chave": "p70-90",
+    "titulo": "Chocolate (creme)",
+    "tituloBase": "Chocolate (creme)",
+    "paginas": [
+      70
+    ],
+    "largura": 1653,
+    "altura": 1052,
+    "pasta": "receitas/120-chocolate-creme",
+    "imagem": "/receitas/120-chocolate-creme/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite",
+      "5 colheres de sopa de chocolate",
+      "5 colheres de sopa de amido de milho",
+      "1 lata de leite condensado",
+      "1 lata de creme de leite"
+    ],
+    "preparo": [
+      "Cozinhar todos os ingredientes menos o creme de leite depois de cozido bater no liquidificador e pôr o creme de leite."
+    ],
+    "notas": []
+  },
+  {
+    "id": "121-sonho-moni",
+    "chave": "p70-800",
+    "titulo": "Sonho (Moni)",
+    "tituloBase": "Sonho (Moni)",
+    "paginas": [
+      70
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/121-sonho-moni",
+    "imagem": "/receitas/121-sonho-moni/imagem.jpg",
+    "ingredientes": [
+      "1 ovo",
+      "3 colheres de açúcar",
+      "3 colheres de óleo (azeite)",
+      "1 colher de fermento",
+      "1 pitada de sal",
+      "1 copo de água",
+      "Farinha"
+    ],
+    "preparo": [],
+    "notas": [
+      "(25 sonhos pequenos)"
+    ]
+  },
+  {
+    "id": "122-manjar-branco",
+    "chave": "p71-50",
+    "titulo": "Manjar Branco",
+    "tituloBase": "Manjar Branco",
+    "paginas": [
+      71
+    ],
+    "largura": 1653,
+    "altura": 857,
+    "pasta": "receitas/122-manjar-branco",
+    "imagem": "/receitas/122-manjar-branco/imagem.jpg",
+    "ingredientes": [
+      "1 lata de creme de leite",
+      "1 vidro de leite de coco",
+      "1 lata de leite condensado",
+      "1 gelatina sem sabor",
+      "5 colheres de água morna para desmanchar a gelatina"
+    ],
+    "preparo": [
+      "(Calda de ameixa, pêssego...)",
+      "- Bater 5 minutos liquidificador"
+    ],
+    "notas": []
+  },
+  {
+    "id": "123-pastel-palmito",
+    "chave": "p71-640",
+    "titulo": "Pastel Palmito",
+    "tituloBase": "Pastel Palmito",
+    "paginas": [
+      71,
+      72
+    ],
+    "largura": 1653,
+    "altura": 1653,
+    "pasta": "receitas/123-pastel-palmito",
+    "imagem": "/receitas/123-pastel-palmito/imagem.jpg",
+    "ingredientes": [
+      "Massa → 1 Kg e ¼ trigo",
+      "1 ovo",
+      "3 colheres de sopa de margarina",
+      "1 colher de sopa de sal",
+      "½ colher de sopa glutamato monossódico",
+      "Recheio - 300g de gordura",
+      "7 dentes de alho",
+      "6 cebolas, 6 tomates",
+      "1 copo de extrato de tomate",
+      "4 colheres de sopa de sal",
+      "1 e ½ colher de sopa de glutamato monossódico",
+      "9 colheres de sopa de farinha de trigo",
+      "1 litro de leite",
+      "3Kg de palmito"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "124-pudim-de-laranja",
+    "chave": "p72-480",
+    "titulo": "Pudim de laranja",
+    "tituloBase": "Pudim de laranja",
+    "paginas": [
+      72
+    ],
+    "largura": 1653,
+    "altura": 1473,
+    "pasta": "receitas/124-pudim-de-laranja",
+    "imagem": "/receitas/124-pudim-de-laranja/imagem.jpg",
+    "ingredientes": [
+      "2 copos de suco de laranja",
+      "½ copo de leite.",
+      "2 copos de açúcar",
+      "2 colheres de trigo",
+      "6 ovos, raspa de casca de laranja",
+      "Calda.",
+      "1 copo de açúcar",
+      "1 copo de suco de laranja",
+      "1 colher de farinha de trigo"
+    ],
+    "preparo": [
+      "- Bater no liquidificador.",
+      "Fazer uma calda na forma e colocar o pudim 1 hora em banho maria.",
+      "1 hora fogo."
+    ],
+    "notas": []
+  },
+  {
+    "id": "125-ovos-mole-recheio",
+    "chave": "p73-150",
+    "titulo": "Ovos Mole (Recheio)",
+    "tituloBase": "Ovos Mole (Recheio)",
+    "paginas": [
+      73
+    ],
+    "largura": 1653,
+    "altura": 1049,
+    "pasta": "receitas/125-ovos-mole-recheio",
+    "imagem": "/receitas/125-ovos-mole-recheio/imagem.jpg",
+    "ingredientes": [
+      "10 gemas",
+      "2 xícaras de açúcar",
+      "1 colher de sopa de farinha de trigo",
+      "1 colher de sopa de margarina",
+      "1 xícara de água"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador pôr na panela em fogo baixo quando ferver desligar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "126-negrinho-ou-de-leite",
+    "chave": "p73-850",
+    "titulo": "Negrinho (ou de leite)",
+    "tituloBase": "Negrinho (ou de leite)",
+    "paginas": [
+      73
+    ],
+    "largura": 1653,
+    "altura": 436,
+    "pasta": "receitas/126-negrinho-ou-de-leite",
+    "imagem": "/receitas/126-negrinho-ou-de-leite/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "4 colheres de Nescau (se for de leite 4 colheres de leite)",
+      "2 colheres de margarina"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "127-bolacha-de-mel",
+    "chave": "p74-140",
+    "titulo": "Bolacha de mel",
+    "tituloBase": "Bolacha de mel",
+    "paginas": [
+      74
+    ],
+    "largura": 1653,
+    "altura": 1203,
+    "pasta": "receitas/127-bolacha-de-mel",
+    "imagem": "/receitas/127-bolacha-de-mel/imagem.jpg",
+    "ingredientes": [
+      "1 Kg e 250g de farinha de trigo",
+      "1 copo e meio de mel.",
+      "250g de açúcar cristal",
+      "75g de manteiga",
+      "1 colher de sopa de nós-moscada",
+      "1 colher de sopa de canela moída",
+      "1 colher de sopa de cravo",
+      "2 ovos",
+      "1 colher de sopa de sal-amoníaco",
+      "100 ml de leite."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "128-pudim-de-bombom",
+    "chave": "p75-130",
+    "titulo": "Pudim de Bombom",
+    "tituloBase": "Pudim de Bombom",
+    "paginas": [
+      75
+    ],
+    "largura": 1653,
+    "altura": 1939,
+    "pasta": "receitas/128-pudim-de-bombom",
+    "imagem": "/receitas/128-pudim-de-bombom/imagem.jpg",
+    "ingredientes": [
+      "2 latas de leite condensado",
+      "1 lata de leite",
+      "1 e meia lata de creme de leite",
+      "6 gemas",
+      "6 colheres de sopa de rum",
+      "10 colheres de sopa de chocolate",
+      "1 xícara de leite",
+      "10 bombons picados",
+      "6 claras em neve",
+      "4 colheres de sopa de suco de limão",
+      "½ lata de creme de leite"
+    ],
+    "preparo": [
+      "10 minutos de fogo",
+      "Misturar o leite com o chocolate.",
+      "Colocar o creme os bombons, o leite com chocolate, final clara com creme de leite e açúcar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "129-brigadeirao-micro-ondas",
+    "chave": "p76-130",
+    "titulo": "Brigadeirão (micro ondas)",
+    "tituloBase": "Brigadeirão (micro ondas)",
+    "paginas": [
+      76
+    ],
+    "largura": 1653,
+    "altura": 1210,
+    "pasta": "receitas/129-brigadeirao-micro-ondas",
+    "imagem": "/receitas/129-brigadeirao-micro-ondas/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "1 lata de creme de leite",
+      "3 ovos",
+      "4 colheres de açúcar",
+      "1 xícara de chocolate",
+      "1 colher de margarina",
+      "Chocolate granulado para enfeitar"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador, colocar na forma para microondas e levar ao forno 10 minutos"
+    ],
+    "notas": []
+  },
+  {
+    "id": "130-pudim-sem-leite-condensado",
+    "chave": "p76-940",
+    "titulo": "Pudim sem leite condensado",
+    "tituloBase": "Pudim sem leite condensado",
+    "paginas": [
+      76
+    ],
+    "largura": 1653,
+    "altura": 616,
+    "pasta": "receitas/130-pudim-sem-leite-condensado",
+    "imagem": "/receitas/130-pudim-sem-leite-condensado/imagem.jpg",
+    "ingredientes": [
+      "5 ovos, 3 xícaras de leite",
+      "09 bolachas maisena",
+      "10 colheres de açúcar",
+      "1 xícara de açúcar"
+    ],
+    "preparo": [
+      "Bater no liquidificador",
+      "- fazer uma calda com 1 xícara de açúcar, banho maria"
+    ],
+    "notas": []
+  },
+  {
+    "id": "131-bolo-de-fuba-dulce",
+    "chave": "p77-130",
+    "titulo": "Bolo de fubá (Dulce)",
+    "tituloBase": "Bolo de fubá (Dulce)",
+    "paginas": [
+      77
+    ],
+    "largura": 1653,
+    "altura": 962,
+    "pasta": "receitas/131-bolo-de-fuba-dulce",
+    "imagem": "/receitas/131-bolo-de-fuba-dulce/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "2 xícaras de açúcar",
+      "1 xícara de óleo",
+      "2 xícaras de fubá",
+      "2 xícaras de trigo",
+      "1 pitada de sal",
+      "1 colher de pó royal",
+      "1 copo de leite"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "132-bolo-fuba-cremoso-dulce",
+    "chave": "p77-790",
+    "titulo": "Bolo fubá cremoso (Dulce)",
+    "tituloBase": "Bolo fubá cremoso (Dulce)",
+    "paginas": [
+      77
+    ],
+    "largura": 1653,
+    "altura": 857,
+    "pasta": "receitas/132-bolo-fuba-cremoso-dulce",
+    "imagem": "/receitas/132-bolo-fuba-cremoso-dulce/imagem.jpg",
+    "ingredientes": [
+      "3 ovos, 2 xícaras de açúcar",
+      "2 xícaras de fubá",
+      "2 colheres de farinha de trigo",
+      "1 colher de royal",
+      "1 pacote de coco",
+      "1 litro de leite"
+    ],
+    "preparo": [
+      "Bater tudo no liquidificador."
+    ],
+    "notas": []
+  },
+  {
+    "id": "133-bolo-de-coco-com-chocolate-1",
+    "chave": "p78-140",
+    "titulo": "Bolo de coco com chocolate (1)",
+    "tituloBase": "Bolo de coco com chocolate",
+    "paginas": [
+      78
+    ],
+    "largura": 1653,
+    "altura": 1278,
+    "pasta": "receitas/133-bolo-de-coco-com-chocolate-1",
+    "imagem": "/receitas/133-bolo-de-coco-com-chocolate-1/imagem.jpg",
+    "ingredientes": [
+      "3 ovos (neve)",
+      "2 colheres de sopa de margarina",
+      "1 pitada de sal",
+      "1 xícara grande de açúcar",
+      "1 xícara grande de leite",
+      "1 pacote de coco",
+      "Farinha até o ponto",
+      "1 colher de sopa de fermento",
+      "Calda- 1 xícara de água, 3 colheres de sopa de achocolatado, 1 colher de sopa de óleo."
+    ],
+    "preparo": [
+      "Tirar um pouco da massa e colocar chocolate"
+    ],
+    "notas": []
+  },
+  {
+    "id": "134-cachorro-de-forno",
+    "chave": "p78-1000",
+    "titulo": "Cachorro de forno",
+    "tituloBase": "Cachorro de forno",
+    "paginas": [
+      78
+    ],
+    "largura": 1653,
+    "altura": 706,
+    "pasta": "receitas/134-cachorro-de-forno",
+    "imagem": "/receitas/134-cachorro-de-forno/imagem.jpg",
+    "ingredientes": [
+      "2 ovos, 1 copo de leite, 1 copo de trigo, 1 colher de fermento, ¼ de azeite.",
+      "Recheio: molho de salsicha e queijo."
+    ],
+    "preparo": [
+      "Bater no liquidificador"
+    ],
+    "notas": []
+  },
+  {
+    "id": "135-paozinho-de-queijo",
+    "chave": "p79-60",
+    "titulo": "Pãozinho de queijo",
+    "tituloBase": "Pãozinho de queijo",
+    "paginas": [
+      79
+    ],
+    "largura": 1653,
+    "altura": 1323,
+    "pasta": "receitas/135-paozinho-de-queijo",
+    "imagem": "/receitas/135-paozinho-de-queijo/imagem.jpg",
+    "ingredientes": [
+      "500g de polvilho doce",
+      "3 ovos",
+      "1 xícara de leite",
+      "1 xícara de água",
+      "½ xícara de azeite",
+      "1 colher de sopa de sal",
+      "150g de queijo ralado"
+    ],
+    "preparo": [
+      "Ferver os ingredientes e escaldar o polvilho, depois colocar os ovos o queijo fazer bolas e colocar no forno 30 minutos 200ºC"
+    ],
+    "notas": [
+      "Na margem: \"ferver\", ao lado do leite, da água e do azeite."
+    ]
+  },
+  {
+    "id": "136-pudim-pao",
+    "chave": "p79-950",
+    "titulo": "Pudim pão",
+    "tituloBase": "Pudim pão",
+    "paginas": [
+      79
+    ],
+    "largura": 1653,
+    "altura": 706,
+    "pasta": "receitas/136-pudim-pao",
+    "imagem": "/receitas/136-pudim-pao/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "500 ml de leite",
+      "7 colheres de açúcar",
+      "1 pão d'água"
+    ],
+    "preparo": [
+      "Banho Maria"
+    ],
+    "notas": []
+  },
+  {
+    "id": "137-bolo-de-milho-com-goiabada",
+    "chave": "p80-140",
+    "titulo": "Bolo de milho com Goiabada",
+    "tituloBase": "Bolo de milho com Goiabada",
+    "paginas": [
+      80
+    ],
+    "largura": 1653,
+    "altura": 1225,
+    "pasta": "receitas/137-bolo-de-milho-com-goiabada",
+    "imagem": "/receitas/137-bolo-de-milho-com-goiabada/imagem.jpg",
+    "ingredientes": [
+      "3 ovos inteiros",
+      "1 lata de milho com água",
+      "½ lata de azeite",
+      "1 lata de açúcar",
+      "½ lata de leite",
+      "1 lata de farinha de milho + 1 colher de sopa",
+      "1 colher de sopa de fermento",
+      "Pedaços de goiabada"
+    ],
+    "preparo": [
+      "Bater tudo no liquidificador colocar 1 lata de farinha de milho + 1 colher de sopa, 1 colher de sopa de fermento",
+      "Colocar na forma, e pôr pedaços de goiabada"
+    ],
+    "notas": []
+  },
+  {
+    "id": "138-docinhos-de-batata-doce",
+    "chave": "p80-960",
+    "titulo": "Docinhos de batata doce",
+    "tituloBase": "Docinhos de batata doce",
+    "paginas": [
+      80,
+      81
+    ],
+    "largura": 1653,
+    "altura": 1307,
+    "pasta": "receitas/138-docinhos-de-batata-doce",
+    "imagem": "/receitas/138-docinhos-de-batata-doce/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de batata, 1 vidro de leite de coco (200ml)",
+      "1 Kg de açúcar, 2 pacotes de gelatina sem sabor"
+    ],
+    "preparo": [
+      "- Cozinhar a batata esmagar colocar em 1 panela com os outros ingredientes, levar ao fogo até desprender do fundo da panela, colocar em um refratário molhado com água deixar esfriar até outro dia, cortar e passar no açúcar cristal."
+    ],
+    "notas": []
+  },
+  {
+    "id": "139-pao-liquidificador",
+    "chave": "p81-530",
+    "titulo": "Pão liquidificador",
+    "tituloBase": "Pão liquidificador",
+    "paginas": [
+      81
+    ],
+    "largura": 1653,
+    "altura": 1203,
+    "pasta": "receitas/139-pao-liquidificador",
+    "imagem": "/receitas/139-pao-liquidificador/imagem.jpg",
+    "ingredientes": [
+      "1 xícara de leite morno.",
+      "1 xícara de óleo",
+      "1 colher de sopa de açúcar",
+      "1 pitada de sal",
+      "1 colher de sopa de fermento de pão",
+      "1 ovo",
+      "2 xícaras de farinha de trigo"
+    ],
+    "preparo": [
+      "- desmanchar o fermento no leite morno, bater os ingredientes no liquidificador menos a farinha"
+    ],
+    "notas": []
+  },
+  {
+    "id": "140-bolo-laranja-1",
+    "chave": "p82-140",
+    "titulo": "Bolo laranja (1)",
+    "tituloBase": "Bolo laranja",
+    "paginas": [
+      82
+    ],
+    "largura": 1653,
+    "altura": 729,
+    "pasta": "receitas/140-bolo-laranja-1",
+    "imagem": "/receitas/140-bolo-laranja-1/imagem.jpg",
+    "ingredientes": [
+      "1 laranja inteira",
+      "4 ovos",
+      "1 xícara de óleo",
+      "2 xícaras de açúcar",
+      "2 colheres de sopa de fermento",
+      "2½ xícaras de trigo",
+      "1 xícara de caldo para cobertura"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "141-pudim-chuchu",
+    "chave": "p82-640",
+    "titulo": "Pudim chuchu",
+    "tituloBase": "Pudim chuchu",
+    "paginas": [
+      82
+    ],
+    "largura": 1653,
+    "altura": 841,
+    "pasta": "receitas/141-pudim-chuchu",
+    "imagem": "/receitas/141-pudim-chuchu/imagem.jpg",
+    "ingredientes": [
+      "2 chuchus cozido sem casca",
+      "2 xícaras de açúcar",
+      "2 xícaras de leite",
+      "5 ovos",
+      "2 colheres de sopa de farinha de trigo",
+      "1 pacote de coco"
+    ],
+    "preparo": [
+      "(banho maria)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "142-creme-chocolate-dona-judit-1",
+    "chave": "p83-130",
+    "titulo": "Creme chocolate (Dona Judit) (1)",
+    "tituloBase": "Creme chocolate (Dona Judit)",
+    "paginas": [
+      83
+    ],
+    "largura": 1653,
+    "altura": 692,
+    "pasta": "receitas/142-creme-chocolate-dona-judit-1",
+    "imagem": "/receitas/142-creme-chocolate-dona-judit-1/imagem.jpg",
+    "ingredientes": [
+      "2 ovos inteiros",
+      "500 ml de leite",
+      "1 e ½ colheres de maisena (não muito cheia)",
+      "2 colheres de chocolate",
+      "6 colheres de açúcar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "143-torta-salgada-1",
+    "chave": "p83-600",
+    "titulo": "Torta salgada (1)",
+    "tituloBase": "Torta salgada",
+    "paginas": [
+      83
+    ],
+    "largura": 1653,
+    "altura": 871,
+    "pasta": "receitas/143-torta-salgada-1",
+    "imagem": "/receitas/143-torta-salgada-1/imagem.jpg",
+    "ingredientes": [
+      "5 ovos",
+      "1½ xícara de óleo",
+      "1½ xícara de leite",
+      "1 xícara de farinha",
+      "1 colher de fermento",
+      "1 caldo de galinha",
+      "Recheio a gosto"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "144-rapadura-de-leite",
+    "chave": "p84-140",
+    "titulo": "Rapadura de leite",
+    "tituloBase": "Rapadura de leite",
+    "paginas": [
+      84
+    ],
+    "largura": 1653,
+    "altura": 789,
+    "pasta": "receitas/144-rapadura-de-leite",
+    "imagem": "/receitas/144-rapadura-de-leite/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de açúcar",
+      "½ copo de leite",
+      "1 saquinho de leite em pó",
+      "1 saquinho de amendoim"
+    ],
+    "preparo": [
+      "Colocar na panela até levantar fervura",
+      "Colocar na forma untada"
+    ],
+    "notas": []
+  },
+  {
+    "id": "145-bolo-aipim-ralado-1",
+    "chave": "p84-670",
+    "titulo": "Bolo Aipim Ralado (1)",
+    "tituloBase": "Bolo Aipim Ralado",
+    "paginas": [
+      84
+    ],
+    "largura": 1653,
+    "altura": 901,
+    "pasta": "receitas/145-bolo-aipim-ralado-1",
+    "imagem": "/receitas/145-bolo-aipim-ralado-1/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de aipim ralado",
+      "2 xícaras de açúcar",
+      "1 xícara de leite",
+      "3 ovos",
+      "2 colheres de margarina",
+      "1 pacote de coco em flocos"
+    ],
+    "preparo": [
+      "* Caramelizar a forma."
+    ],
+    "notas": []
+  },
+  {
+    "id": "146-bolo-bem-casado-sobremesa",
+    "chave": "p85-140",
+    "titulo": "Bolo Bem casado (sobremesa)",
+    "tituloBase": "Bolo Bem casado (sobremesa)",
+    "paginas": [
+      85
+    ],
+    "largura": 1653,
+    "altura": 1744,
+    "pasta": "receitas/146-bolo-bem-casado-sobremesa",
+    "imagem": "/receitas/146-bolo-bem-casado-sobremesa/imagem.jpg",
+    "ingredientes": [
+      "Massa: 5 ovos",
+      "1 xícara e ½ trigo",
+      "1 pitada de fermento (se quiser)",
+      "Calda:",
+      "1 lata de leite condensado.",
+      "2 latas de leite",
+      "1 creme de leite sem soro",
+      "½ xícara de açúcar caramelizado"
+    ],
+    "preparo": [
+      "(clara em neve depois o açúcar depois as gemas, colocar o trigo aos poucos para não baixar",
+      "Depois de assado e quente cortar em pedaços e colocar a calda) (colocar na geladeira)",
+      "(colocar toda calda no açúcar caramelizado até desmanchar)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "147-torta-preguicosa-vera",
+    "chave": "p86-130",
+    "titulo": "Torta preguiçosa (Vera)",
+    "tituloBase": "Torta preguiçosa (Vera)",
+    "paginas": [
+      86
+    ],
+    "largura": 1653,
+    "altura": 1368,
+    "pasta": "receitas/147-torta-preguicosa-vera",
+    "imagem": "/receitas/147-torta-preguicosa-vera/imagem.jpg",
+    "ingredientes": [
+      "5 colheres de azeite",
+      "1 xícara de farinha de trigo",
+      "1 xícara de açúcar",
+      "1 colher de fermento",
+      "(mais ou menos 3 bananas)",
+      "2 ovos inteiros",
+      "2 colheres de leite",
+      "2 colheres de açúcar",
+      "Um pouco de canela"
+    ],
+    "preparo": [
+      "- Fazer uma farofa e reserve",
+      "- Colocar um pouco da farofa colocar banana picada, colocar o resto da farofa.",
+      "- Bater 2 ovos inteiros 2 colheres de leite 2 colheres de açúcar um pouco de canela, bater bem e colocar em cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "148-bolo-de-milho-com-coco",
+    "chave": "p87-140",
+    "titulo": "Bolo de milho com coco",
+    "tituloBase": "Bolo de milho com coco",
+    "paginas": [
+      87
+    ],
+    "largura": 1653,
+    "altura": 1263,
+    "pasta": "receitas/148-bolo-de-milho-com-coco",
+    "imagem": "/receitas/148-bolo-de-milho-com-coco/imagem.jpg",
+    "ingredientes": [
+      "1 litro de leite",
+      "2 latas de milho",
+      "3 ovos",
+      "2 latas de açúcar",
+      "2 latas de farinha de milho",
+      "1 lata de óleo",
+      "1 colher de fermento",
+      "100g de coco"
+    ],
+    "preparo": [
+      "Bater no liquidificador colocar na forma e pôr coco por cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "149-bolo-de-amendoim-bijagica",
+    "chave": "p88-130",
+    "titulo": "Bolo de amendoim (Bijagica)",
+    "tituloBase": "Bolo de amendoim (Bijagica)",
+    "paginas": [
+      88
+    ],
+    "largura": 1653,
+    "altura": 1608,
+    "pasta": "receitas/149-bolo-de-amendoim-bijagica",
+    "imagem": "/receitas/149-bolo-de-amendoim-bijagica/imagem.jpg",
+    "ingredientes": [
+      "500g de amendoim",
+      "500g de açúcar",
+      "750 ml de leite",
+      "5 ovos",
+      "200 ml de óleo",
+      "500g de farinha de mandioca",
+      "1 E. fermento",
+      "100g de margarina",
+      "200 ml de água",
+      "5 cravos",
+      "½ colher de erva doce"
+    ],
+    "preparo": [
+      "- fazer um chá com a água, o cravo e a canela Bater tudo no liquidificador."
+    ],
+    "notas": []
+  },
+  {
+    "id": "150-bolo-de-batata-doce",
+    "chave": "p89-90",
+    "titulo": "Bolo de batata doce",
+    "tituloBase": "Bolo de batata doce",
+    "paginas": [
+      89
+    ],
+    "largura": 1653,
+    "altura": 1060,
+    "pasta": "receitas/150-bolo-de-batata-doce",
+    "imagem": "/receitas/150-bolo-de-batata-doce/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 xícara de leite",
+      "2 xícaras de açúcar",
+      "1 pacote de coco",
+      "1 colher de fermento",
+      "2 colheres de margarina",
+      "2 colheres de azeite",
+      "2 xícaras de trigo",
+      "3 batatas amassadas."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "151-pao-de-lo-leite-condensado",
+    "chave": "p89-815",
+    "titulo": "Pão de ló leite condensado",
+    "tituloBase": "Pão de ló leite condensado",
+    "paginas": [
+      89
+    ],
+    "largura": 1653,
+    "altura": 879,
+    "pasta": "receitas/151-pao-de-lo-leite-condensado",
+    "imagem": "/receitas/151-pao-de-lo-leite-condensado/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "2 xícaras de farinha de trigo",
+      "1 pacote de fermento",
+      "2 xícaras de açúcar",
+      "10 colheres de leite morno"
+    ],
+    "preparo": [
+      "- Depois de assado colocar leite condensado em cima e coco ralado."
+    ],
+    "notas": []
+  },
+  {
+    "id": "152-sorvete-calda-chocolate",
+    "chave": "p90-110",
+    "titulo": "Sorvete (calda chocolate)",
+    "tituloBase": "Sorvete (calda chocolate)",
+    "paginas": [
+      90
+    ],
+    "largura": 1653,
+    "altura": 1819,
+    "pasta": "receitas/152-sorvete-calda-chocolate",
+    "imagem": "/receitas/152-sorvete-calda-chocolate/imagem.jpg",
+    "ingredientes": [
+      "1 lata Leite condensado",
+      "2 latas Leite",
+      "4 ovos (claras separadas)",
+      "6 colheres de açúcar para as claras"
+    ],
+    "preparo": [
+      "- fazer um creme.",
+      "- Caramelizar 1 xícara de açúcar em uma panela, colocar ½ xícara de água e deixar engrossar.",
+      "- Colocar na forma desmanchar 3 colheres de chocolate em 3 colheres de água e derramar sobre o caramelo",
+      "- Bater as claras, o açúcar o creme de leite colocar no creme frio, colocar na forma e congelar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "153-bolo-de-fuba-cremoso",
+    "chave": "p91-120",
+    "titulo": "Bolo de fubá (cremoso)",
+    "tituloBase": "Bolo de fubá (cremoso)",
+    "paginas": [
+      91
+    ],
+    "largura": 1653,
+    "altura": 1007,
+    "pasta": "receitas/153-bolo-de-fuba-cremoso",
+    "imagem": "/receitas/153-bolo-de-fuba-cremoso/imagem.jpg",
+    "ingredientes": [
+      "3 xícaras de leite",
+      "3 xícaras de açúcar",
+      "1 xícara de fubá + 3 colheres de trigo",
+      "3 ovos",
+      "2 colheres de manteiga",
+      "1 colher de fermento",
+      "50g de queijo",
+      "1 pitada de sal"
+    ],
+    "preparo": [
+      "- Bater tudo liquidificador"
+    ],
+    "notas": []
+  },
+  {
+    "id": "154-bolo-laranja-2",
+    "chave": "p91-805",
+    "titulo": "Bolo laranja (2)",
+    "tituloBase": "Bolo laranja",
+    "paginas": [
+      91
+    ],
+    "largura": 1653,
+    "altura": 804,
+    "pasta": "receitas/154-bolo-laranja-2",
+    "imagem": "/receitas/154-bolo-laranja-2/imagem.jpg",
+    "ingredientes": [
+      "3 ovos (clara em neve)",
+      "1 xícara e meia açúcar",
+      "1 colher de margarina",
+      "1 xícara de suco de laranja",
+      "1 colher de fermento",
+      "Farinha."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "155-rosca-de-manteiga-claudia",
+    "chave": "p92-140",
+    "titulo": "Rosca de manteiga (Claudia)",
+    "tituloBase": "Rosca de manteiga (Claudia)",
+    "paginas": [
+      92
+    ],
+    "largura": 1653,
+    "altura": 1638,
+    "pasta": "receitas/155-rosca-de-manteiga-claudia",
+    "imagem": "/receitas/155-rosca-de-manteiga-claudia/imagem.jpg",
+    "ingredientes": [
+      "8 ovos (só gemas)",
+      "1 Kg de açúcar",
+      "3 colheres de royal",
+      "300g de manteiga",
+      "1 garrafa de leite (mais ou menos) 3 xícaras",
+      "Farinha até o ponto de colocar na máquina",
+      "Merengue: 1 copo de clara",
+      "3 copos de açúcar"
+    ],
+    "preparo": [
+      "Fazer rosquinhas e colocar para assar, depois de assar passar a clara (merengue) por cima.",
+      "Merengue: 1 copo de clara e 3 copos de açúcar, esquentar as claras com o açúcar em banho maria depois bater bem."
+    ],
+    "notas": []
+  },
+  {
+    "id": "156-biscoito-tres-farinhas-milho",
+    "chave": "p93-140",
+    "titulo": "Biscoito três farinhas milho",
+    "tituloBase": "Biscoito três farinhas milho",
+    "paginas": [
+      93
+    ],
+    "largura": 1653,
+    "altura": 1045,
+    "pasta": "receitas/156-biscoito-tres-farinhas-milho",
+    "imagem": "/receitas/156-biscoito-tres-farinhas-milho/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de açúcar",
+      "1 dúzia de ovos",
+      "1 Kg de manteiga",
+      "1 lata de royal pequena",
+      "1 Kg de farinha de milho",
+      "1 Kg de polvilho doce"
+    ],
+    "preparo": [
+      "Completar com farinha de trigo até o ponto de passar na máquina"
+    ],
+    "notas": []
+  },
+  {
+    "id": "157-biscoito-maisena",
+    "chave": "p93-850",
+    "titulo": "Biscoito Maisena",
+    "tituloBase": "Biscoito Maisena",
+    "paginas": [
+      93
+    ],
+    "largura": 1653,
+    "altura": 857,
+    "pasta": "receitas/157-biscoito-maisena",
+    "imagem": "/receitas/157-biscoito-maisena/imagem.jpg",
+    "ingredientes": [
+      "½ Kg maisena",
+      "Meio de açúcar",
+      "Meio de manteiga",
+      "6 ovos",
+      "2 colheres de royal",
+      "Farinha até o ponto de passar na máquina"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "158-bolo-laranja-jane",
+    "chave": "p94-110",
+    "titulo": "Bolo laranja (Jane)",
+    "tituloBase": "Bolo laranja (Jane)",
+    "paginas": [
+      94
+    ],
+    "largura": 1653,
+    "altura": 1638,
+    "pasta": "receitas/158-bolo-laranja-jane",
+    "imagem": "/receitas/158-bolo-laranja-jane/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "2 xícaras de açúcar",
+      "½ xícara de óleo",
+      "2 xícaras de suco de laranja",
+      "2 xícaras e ½ de farinha",
+      "1 colher de sopa de fermento",
+      "Cobertura",
+      "Raspa de 1 laranja",
+      "1 lata de creme de leite",
+      "Meia lata de leite",
+      "1 colher de sopa de margarina",
+      "3 colheres de sopa de açúcar"
+    ],
+    "preparo": [
+      "Bater tudo liquidificador",
+      "- Cobertura: ferver até engrossar, colocar frio no bolo."
+    ],
+    "notas": []
+  },
+  {
+    "id": "159-bolo-de-limao-jane-1",
+    "chave": "p95-80",
+    "titulo": "Bolo de limão (Jane) (1)",
+    "tituloBase": "Bolo de limão (Jane)",
+    "paginas": [
+      95
+    ],
+    "largura": 1653,
+    "altura": 1773,
+    "pasta": "receitas/159-bolo-de-limao-jane-1",
+    "imagem": "/receitas/159-bolo-de-limao-jane-1/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 iogurte natural",
+      "½ xícara de óleo",
+      "1 xícara e ½ de açúcar",
+      "1 colher de sopa de fermento",
+      "2 xícaras e ½ de trigo",
+      "Suco de um limão",
+      "Raspa de um limão"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador, a raspa e o fermento por último",
+      "Cobertura: 1 leite condensado suco de 2 limões, bater com um garfo na mão. colocar em cima depois de frio."
+    ],
+    "notas": []
+  },
+  {
+    "id": "160-bolo-de-limao-jane-2",
+    "chave": "p96-100",
+    "titulo": "Bolo de limão (Jane) (2)",
+    "tituloBase": "Bolo de limão (Jane)",
+    "paginas": [
+      96
+    ],
+    "largura": 1653,
+    "altura": 1743,
+    "pasta": "receitas/160-bolo-de-limao-jane-2",
+    "imagem": "/receitas/160-bolo-de-limao-jane-2/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 iogurte natural",
+      "½ xícara de óleo",
+      "1 xícara e ½ de açúcar",
+      "1 colher de sopa de fermento",
+      "2 xícaras e ½ de trigo",
+      "Suco de um limão",
+      "Raspa de um limão"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador, a raspa e o fermento por último",
+      "Cobertura: 1 leite condensado suco de 2 limões, bater com um garfo na mão. colocar em cima depois de frio."
+    ],
+    "notas": [
+      "A página 96 é uma segunda foto da mesma folha da página 95."
+    ]
+  },
+  {
+    "id": "161-pizza-liquidificador-1",
+    "chave": "p97-140",
+    "titulo": "Pizza Liquidificador (1)",
+    "tituloBase": "Pizza Liquidificador",
+    "paginas": [
+      97
+    ],
+    "largura": 1653,
+    "altura": 1203,
+    "pasta": "receitas/161-pizza-liquidificador-1",
+    "imagem": "/receitas/161-pizza-liquidificador-1/imagem.jpg",
+    "ingredientes": [
+      "1 xícara de chá de leite",
+      "1 ovo",
+      "1 colher de chá de sal",
+      "1 colher de chá de açúcar",
+      "1 colher de sopa de margarina",
+      "1 e ½ xícara de chá de farinha de trigo",
+      "1 colher de sobremesa de fermento em pó"
+    ],
+    "preparo": [
+      "Bater tudo no liquidificador",
+      "Leve ao forno 20 minutos tirar e colocar o molho e o recheio."
+    ],
+    "notas": []
+  },
+  {
+    "id": "162-bolinho-de-leite-condensado-chuva",
+    "chave": "p98-70",
+    "titulo": "Bolinho de leite condensado (chuva)",
+    "tituloBase": "Bolinho de leite condensado (chuva)",
+    "paginas": [
+      98
+    ],
+    "largura": 1653,
+    "altura": 767,
+    "pasta": "receitas/162-bolinho-de-leite-condensado-chuva",
+    "imagem": "/receitas/162-bolinho-de-leite-condensado-chuva/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "4 ovos",
+      "1 colher de sopa de fermento",
+      "1 colher de sopa de nata",
+      "Trigo até o ponto"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "163-bolo-de-milho-2",
+    "chave": "p98-595",
+    "titulo": "Bolo de milho (2)",
+    "tituloBase": "Bolo de milho",
+    "paginas": [
+      98
+    ],
+    "largura": 1653,
+    "altura": 909,
+    "pasta": "receitas/163-bolo-de-milho-2",
+    "imagem": "/receitas/163-bolo-de-milho-2/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "200 ml de leite",
+      "2 latas de milho",
+      "2 xícaras de açúcar",
+      "2 xícaras de farinha",
+      "1 colher de sopa de fermento",
+      "1 colher de sopa de margarina."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "164-bolo-de-milho-sem-gluten",
+    "chave": "p99-150",
+    "titulo": "Bolo de milho sem glúten",
+    "tituloBase": "Bolo de milho sem glúten",
+    "paginas": [
+      99
+    ],
+    "largura": 1653,
+    "altura": 872,
+    "pasta": "receitas/164-bolo-de-milho-sem-gluten",
+    "imagem": "/receitas/164-bolo-de-milho-sem-gluten/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "½ xícara de óleo",
+      "1 xícara bem cheia de açúcar",
+      "1 xícara de leite",
+      "1 xícara de farinha de arroz",
+      "2 xícaras de farinha de milho",
+      "1 colher de fermento."
+    ],
+    "preparo": [
+      "(liquidificador)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "165-bolo-de-banana-sem-gluten",
+    "chave": "p99-745",
+    "titulo": "Bolo de banana sem glúten",
+    "tituloBase": "Bolo de banana sem glúten",
+    "paginas": [
+      99
+    ],
+    "largura": 1653,
+    "altura": 1097,
+    "pasta": "receitas/165-bolo-de-banana-sem-gluten",
+    "imagem": "/receitas/165-bolo-de-banana-sem-gluten/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de açúcar (mascavo ou demerara)",
+      "3 bananas",
+      "1 colher de chá de canela",
+      "½ xícara de leite",
+      "½ xícara de óleo",
+      "2 xícaras de farinha de arroz",
+      "1 colher de sopa de fermento",
+      "1 pitada de sal."
+    ],
+    "preparo": [
+      "(liquidificador)"
+    ],
+    "notas": []
+  },
+  {
+    "id": "166-nego-deitado",
+    "chave": "p100-110",
+    "titulo": "Nego Deitado",
+    "tituloBase": "Nego Deitado",
+    "paginas": [
+      100
+    ],
+    "largura": 1653,
+    "altura": 887,
+    "pasta": "receitas/166-nego-deitado",
+    "imagem": "/receitas/166-nego-deitado/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "2 colheres de sopa bem cheia de açúcar",
+      "1 colher de sopa de margarina",
+      "Metade de trigo e metade de farinha de milho",
+      "(mais ou menos 8) colheres de sopa de leite",
+      "Meia colher de sopa de fermento"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "167-bolo-de-aipim",
+    "chave": "p100-710",
+    "titulo": "Bolo de aipim",
+    "tituloBase": "Bolo de aipim",
+    "paginas": [
+      100
+    ],
+    "largura": 1653,
+    "altura": 1097,
+    "pasta": "receitas/167-bolo-de-aipim",
+    "imagem": "/receitas/167-bolo-de-aipim/imagem.jpg",
+    "ingredientes": [
+      "3 xícaras de aipim ralado",
+      "4 ovos",
+      "1 xícara e ½ de açúcar",
+      "1 xícara e ½ farinha de trigo",
+      "50g de coco ralado",
+      "1 xícara de queijo ralado",
+      "1 colher de sopa de fermento",
+      "1 colher de sopa de margarina",
+      "2 colheres de sopa de azeite"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "168-bolo-de-polentina",
+    "chave": "p101-130",
+    "titulo": "Bolo de Polentina",
+    "tituloBase": "Bolo de Polentina",
+    "paginas": [
+      101
+    ],
+    "largura": 1653,
+    "altura": 1097,
+    "pasta": "receitas/168-bolo-de-polentina",
+    "imagem": "/receitas/168-bolo-de-polentina/imagem.jpg",
+    "ingredientes": [
+      "1 lata de milho com água",
+      "3 ovos",
+      "Meia lata de azeite",
+      "1 lata de açúcar",
+      "1 lata de polentina",
+      "Meia lata de farinha de milho",
+      "1 colher de fermento",
+      "Meia lata de leite"
+    ],
+    "preparo": [
+      "Bater no Liquidificador",
+      "Forma com furo no meio"
+    ],
+    "notas": []
+  },
+  {
+    "id": "169-pao-de-queijo-mineiro",
+    "chave": "p102-130",
+    "titulo": "Pão de queijo (mineiro)",
+    "tituloBase": "Pão de queijo (mineiro)",
+    "paginas": [
+      102
+    ],
+    "largura": 1653,
+    "altura": 1698,
+    "pasta": "receitas/169-pao-de-queijo-mineiro",
+    "imagem": "/receitas/169-pao-de-queijo-mineiro/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de polvilho Azedo",
+      "½ copo de água",
+      "2 copos de queijo ralado",
+      "1 colher de sopa de sal",
+      "1 copo e meio de leite",
+      "1 copo de óleo",
+      "5 ovos"
+    ],
+    "preparo": [
+      "- Ferver o leite o óleo e o sal, colocar o polvilho em uma bacia e umedecer com a água, em seguida escaldar o polvilho com os ingredientes fervidos",
+      "Acrescente o queijo e os ovos, fazer bolinhas e assar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "170-rosquinha-polvilho-azedo",
+    "chave": "p103-130",
+    "titulo": "Rosquinha polvilho azedo",
+    "tituloBase": "Rosquinha polvilho azedo",
+    "paginas": [
+      103
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/170-rosquinha-polvilho-azedo",
+    "imagem": "/receitas/170-rosquinha-polvilho-azedo/imagem.jpg",
+    "ingredientes": [
+      "2 ovos, ½ xícara de leite",
+      "1 xícara de açúcar",
+      "1 colher de sopa de margarina ou manteiga",
+      "1 pitada de sal",
+      "1 colher de sopa de fermento",
+      "(mais ou menos) 500g de polvilho azedo",
+      "(mais ou menos) 1 xícara de farinha de trigo"
+    ],
+    "preparo": [
+      "- fazer rosquinhas e fritar."
+    ],
+    "notas": [
+      "(mais ou menos 2 pratos de rosquinhas)"
+    ]
+  },
+  {
+    "id": "171-pao-de-arroz-1",
+    "chave": "p104-80",
+    "titulo": "Pão de arroz (1)",
+    "tituloBase": "Pão de arroz",
+    "paginas": [
+      104
+    ],
+    "largura": 1653,
+    "altura": 1007,
+    "pasta": "receitas/171-pao-de-arroz-1",
+    "imagem": "/receitas/171-pao-de-arroz-1/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de arroz",
+      "1 colher de sopa de açúcar",
+      "1 colher de café de sal",
+      "Meia xícara de leite",
+      "Meia xícara de azeite",
+      "1 colher de sopa de chia",
+      "1 colher de sopa de farinha de linhaça",
+      "1 colher de sopa de fermento de bolo"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "172-cuca-3",
+    "chave": "p104-765",
+    "titulo": "Cuca (3)",
+    "tituloBase": "Cuca",
+    "paginas": [
+      104
+    ],
+    "largura": 1653,
+    "altura": 864,
+    "pasta": "receitas/172-cuca-3",
+    "imagem": "/receitas/172-cuca-3/imagem.jpg",
+    "ingredientes": [
+      "2 ovos, 1 colher de manteiga",
+      "1 banha, 1 xícara de açúcar,",
+      "1 colher de café de sal, 1 xícara de leite morno, 1 colher de fermento biológico, 2 xícaras e meia de trigo, 10 gotas de essência de baunilha."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "173-panqueca-sem-gluten",
+    "chave": "p105-90",
+    "titulo": "Panqueca sem glúten",
+    "tituloBase": "Panqueca sem glúten",
+    "paginas": [
+      105
+    ],
+    "largura": 1653,
+    "altura": 887,
+    "pasta": "receitas/173-panqueca-sem-gluten",
+    "imagem": "/receitas/173-panqueca-sem-gluten/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "1 colher de sopa de farinha de arroz",
+      "3 colheres de sopa de polvilho doce",
+      "2 colheres de sopa de azeite",
+      "1 pitada de sal",
+      "1 xícara de chá de leite."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "174-cuca-mais-ou-menos-2-cucas-pequena",
+    "chave": "p106-85",
+    "titulo": "Cuca (mais ou menos 2 cucas pequena)",
+    "tituloBase": "Cuca (mais ou menos 2 cucas pequena)",
+    "paginas": [
+      106
+    ],
+    "largura": 1653,
+    "altura": 1360,
+    "pasta": "receitas/174-cuca-mais-ou-menos-2-cucas-pequena",
+    "imagem": "/receitas/174-cuca-mais-ou-menos-2-cucas-pequena/imagem.jpg",
+    "ingredientes": [
+      "1 colher de sopa de manteiga",
+      "1 colher de sopa de margarina",
+      "1 colher de sopa de nata.",
+      "1 ovo, 10 gotas de baunilha.",
+      "6 colheres de sopa de açúcar",
+      "1 xícara grande de água morna",
+      "1 colher de sopa rasa de fermento de pão",
+      "1 pitada de sal",
+      "1 colher de chá de vinagre de maçã",
+      "½ colher de chá de fermento de bolo",
+      "Farinha de trigo"
+    ],
+    "preparo": [
+      "Colocar em 2 formas e colocar o recheio, deixar crescer e pôr a farofa."
+    ],
+    "notas": []
+  },
+  {
+    "id": "175-rosca",
+    "chave": "p107-32",
+    "titulo": "Rosca",
+    "tituloBase": "Rosca",
+    "paginas": [
+      107
+    ],
+    "largura": 1499,
+    "altura": 1605,
+    "pasta": "receitas/175-rosca",
+    "imagem": "/receitas/175-rosca/imagem.jpg",
+    "ingredientes": [
+      "1 Kg Polvilho azedo",
+      "3 a 4 colheres de sopa de açúcar",
+      "1 colher rasa de café de sal",
+      "2 ovos",
+      "10 colheres de sopa de azeite",
+      "1 copo de água fervendo",
+      "(mais ou menos) 1 copo de água morna."
+    ],
+    "preparo": [
+      "* Colocar o polvilho na bacia, em um canto colocar os ovos, sal, açúcar, azeite.",
+      "* No outro lado colocar a água fervendo",
+      "* Misturar tudo (fica uma farofa)",
+      "* Colocar água morna até dar o ponto de fazer as roscas.",
+      "- Forno alto até começar a crescer, depois abaixar até ficar firme."
+    ],
+    "notas": []
+  },
+  {
+    "id": "176-pao-de-arroz-2",
+    "chave": "p108-20",
+    "titulo": "Pão de arroz (2)",
+    "tituloBase": "Pão de arroz",
+    "paginas": [
+      108
+    ],
+    "largura": 1653,
+    "altura": 2014,
+    "pasta": "receitas/176-pao-de-arroz-2",
+    "imagem": "/receitas/176-pao-de-arroz-2/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de arroz",
+      "1 colher de sopa de açúcar",
+      "1 colher de café de sal",
+      "Meia xícara de leite sem lactose",
+      "Meia xícara de azeite de oliva",
+      "1 colher de chia",
+      "1 colher de farinha de linhaça",
+      "1 colher de fermento de bolo"
+    ],
+    "preparo": [
+      "- Deixar o arroz 4 horas de molho na água, escorrer colocar no liquidificador com os outros ingredientes"
+    ],
+    "notas": [
+      "Foto desfocada da mesma folha da página 109."
+    ]
+  },
+  {
+    "id": "177-pao-de-arroz-3",
+    "chave": "p109-10",
+    "titulo": "Pão de arroz (3)",
+    "tituloBase": "Pão de arroz",
+    "paginas": [
+      109
+    ],
+    "largura": 1653,
+    "altura": 2036,
+    "pasta": "receitas/177-pao-de-arroz-3",
+    "imagem": "/receitas/177-pao-de-arroz-3/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 xícara de arroz",
+      "1 colher de sopa de açúcar",
+      "1 colher de café de sal",
+      "Meia xícara de leite sem lactose",
+      "Meia xícara de azeite de oliva",
+      "1 colher de chia",
+      "1 colher de farinha de linhaça",
+      "1 colher de fermento de bolo"
+    ],
+    "preparo": [
+      "- Deixar o arroz 4 horas de molho na água, escorrer colocar no liquidificador com os outros ingredientes"
+    ],
+    "notas": []
+  },
+  {
+    "id": "178-sabao-de-alcool",
+    "chave": "p110-140",
+    "titulo": "Sabão de álcool",
+    "tituloBase": "Sabão de álcool",
+    "paginas": [
+      110
+    ],
+    "largura": 1653,
+    "altura": 1991,
+    "pasta": "receitas/178-sabao-de-alcool",
+    "imagem": "/receitas/178-sabao-de-alcool/imagem.jpg",
+    "ingredientes": [
+      "2 colheres de açúcar",
+      "250g de soda 99%",
+      "1,5 litros de óleo",
+      "500 ml de água",
+      "Meio copo de sabão em pó",
+      "1 copo de álcool 92 ou 96%"
+    ],
+    "preparo": [
+      "- Desmanchar a soda em 1 copo (250 ml) de água; o outro desmanchar o sabão em pó.",
+      "Colocar o óleo na soda desmanchada, mexer bastante, depois colocar o sabão em pó desmanchado na água, mexer e por último o copo de álcool devagar.",
+      "Vai virar sabão rápido.",
+      "- Colocar 2 colheres de açúcar com o sabão em pó"
+    ],
+    "notas": []
+  },
+  {
+    "id": "179-sabao-vinagre-branco",
+    "chave": "p111-110",
+    "titulo": "Sabão Vinagre branco",
+    "tituloBase": "Sabão Vinagre branco",
+    "paginas": [
+      111
+    ],
+    "largura": 1653,
+    "altura": 1218,
+    "pasta": "receitas/179-sabao-vinagre-branco",
+    "imagem": "/receitas/179-sabao-vinagre-branco/imagem.jpg",
+    "ingredientes": [
+      "1,5 litros de óleo morno",
+      "250g de soda 99%",
+      "100g de sabão em pó",
+      "500ml de água",
+      "1 copo Vinagre branco"
+    ],
+    "preparo": [
+      "- Desmanchar a soda na água colocar o óleo bater uns 20 minutos colocar o sabão em pó e o vinagre, bater até engrossar igual doce de leite"
+    ],
+    "notas": []
+  },
+  {
+    "id": "180-sabao-mae",
+    "chave": "p112-90",
+    "titulo": "Sabão (mãe)",
+    "tituloBase": "Sabão (mãe)",
+    "paginas": [
+      112
+    ],
+    "largura": 1653,
+    "altura": 1195,
+    "pasta": "receitas/180-sabao-mae",
+    "imagem": "/receitas/180-sabao-mae/imagem.jpg",
+    "ingredientes": [
+      "3 Kg de gordura",
+      "2 litros de álcool",
+      "1 litro de água",
+      "500g de soda. (desmanchar na água)"
+    ],
+    "preparo": [
+      "- Colocar a gordura morna depois o álcool, água com a soda desmanchada, mexer até sair bastante fumaça e fazer fio."
+    ],
+    "notas": []
+  },
+  {
+    "id": "181-polenta-temperada",
+    "chave": "p112-880",
+    "titulo": "Polenta temperada",
+    "tituloBase": "Polenta temperada",
+    "paginas": [
+      112
+    ],
+    "largura": 1653,
+    "altura": 632,
+    "pasta": "receitas/181-polenta-temperada",
+    "imagem": "/receitas/181-polenta-temperada/imagem.jpg",
+    "ingredientes": [
+      "Cebola, alho (fritar tudo)",
+      "1 caldo de galinha",
+      "2 copos de água",
+      "3 colheres de farinha de milho."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "182-suco-emagrecedor",
+    "chave": "p113-130",
+    "titulo": "Suco - emagrecedor",
+    "tituloBase": "Suco - emagrecedor",
+    "paginas": [
+      113
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/182-suco-emagrecedor",
+    "imagem": "/receitas/182-suco-emagrecedor/imagem.jpg",
+    "ingredientes": [
+      "6 grãos - uva rubi",
+      "2 folhas médias - couve (1)",
+      "1 ramo com talo - agrião",
+      "4 folhas espinafre",
+      "1 punhado - alfafa",
+      "1 copo - água",
+      "1 colher de sopa - linhaça dourada do Canadá ou linhaça normal."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "183-sabao-limao",
+    "chave": "p113-790",
+    "titulo": "Sabão limão",
+    "tituloBase": "Sabão limão",
+    "paginas": [
+      113
+    ],
+    "largura": 1653,
+    "altura": 797,
+    "pasta": "receitas/183-sabao-limao",
+    "imagem": "/receitas/183-sabao-limao/imagem.jpg",
+    "ingredientes": [
+      "1 litro de limão",
+      "3 óleo",
+      "500g de soda"
+    ],
+    "preparo": [
+      "Mexer mais ou menos 30 minutos até esfriar"
+    ],
+    "notas": []
+  },
+  {
+    "id": "184-refri-limao",
+    "chave": "p114-70",
+    "titulo": "Refri limão",
+    "tituloBase": "Refri limão",
+    "paginas": [
+      114
+    ],
+    "largura": 1653,
+    "altura": 744,
+    "pasta": "receitas/184-refri-limao",
+    "imagem": "/receitas/184-refri-limao/imagem.jpg",
+    "ingredientes": [
+      "2 Kg de açúcar ou mais se preferir",
+      "3 copos de limão",
+      "20 litros de água"
+    ],
+    "preparo": [
+      "48 horas dentro do balde colocar nas garrafas",
+      "Em 1 semana tem gás",
+      "Dura 3 anos"
+    ],
+    "notas": []
+  },
+  {
+    "id": "185-pao-caseiro-1",
+    "chave": "p115-404",
+    "titulo": "Pão Caseiro (1)",
+    "tituloBase": "Pão Caseiro",
+    "paginas": [
+      115
+    ],
+    "largura": 2339,
+    "altura": 957,
+    "pasta": "receitas/185-pao-caseiro-1",
+    "imagem": "/receitas/185-pao-caseiro-1/imagem.jpg",
+    "ingredientes": [
+      "1 ovo, 4 colheres de sopa cheia de açúcar",
+      "1 colher de sopa de margarina, 4 colheres de sopa de azeite",
+      "½ colher de chá de sal, 1 xícara grande",
+      "Leite morno, farinha"
+    ],
+    "preparo": [],
+    "notas": [
+      "Foto desfocada do mesmo papel da página 116."
+    ]
+  },
+  {
+    "id": "186-pao-caseiro-2",
+    "chave": "p116-489",
+    "titulo": "Pão Caseiro (2)",
+    "tituloBase": "Pão Caseiro",
+    "paginas": [
+      116
+    ],
+    "largura": 2339,
+    "altura": 914,
+    "pasta": "receitas/186-pao-caseiro-2",
+    "imagem": "/receitas/186-pao-caseiro-2/imagem.jpg",
+    "ingredientes": [
+      "1 ovo, 4 colheres de sopa cheia de açúcar",
+      "1 colher de sopa de margarina, 4 colheres de sopa de azeite",
+      "½ colher de chá de sal, 1 xícara grande",
+      "Leite morno, farinha"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "187-panquecas-2",
+    "chave": "p117-85",
+    "titulo": "Panquecas (2)",
+    "tituloBase": "Panquecas",
+    "paginas": [
+      117
+    ],
+    "largura": 1653,
+    "altura": 563,
+    "pasta": "receitas/187-panquecas-2",
+    "imagem": "/receitas/187-panquecas-2/imagem.jpg",
+    "ingredientes": [
+      "1 copo de leite",
+      "1 copo de trigo",
+      "2 ovos",
+      "1 pitada de sal"
+    ],
+    "preparo": [
+      "- Bater no liquidificador"
+    ],
+    "notas": []
+  },
+  {
+    "id": "188-cuca-de-azeite",
+    "chave": "p117-465",
+    "titulo": "Cuca de azeite",
+    "tituloBase": "Cuca de azeite",
+    "paginas": [
+      117
+    ],
+    "largura": 1653,
+    "altura": 894,
+    "pasta": "receitas/188-cuca-de-azeite",
+    "imagem": "/receitas/188-cuca-de-azeite/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "3 xícaras de açúcar",
+      "2 xícaras de leite",
+      "3 xícaras de trigo",
+      "5 colheres de azeite",
+      "2 colheres de sopa de fermento",
+      "1 pitada de sal."
+    ],
+    "preparo": [
+      "- fazer uma farofa e colocar em cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "189-bolo-de-fuba-cremoso",
+    "chave": "p118-110",
+    "titulo": "Bolo de fubá cremoso",
+    "tituloBase": "Bolo de fubá cremoso",
+    "paginas": [
+      118
+    ],
+    "largura": 1653,
+    "altura": 857,
+    "pasta": "receitas/189-bolo-de-fuba-cremoso",
+    "imagem": "/receitas/189-bolo-de-fuba-cremoso/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "2 xícaras de açúcar",
+      "2 xícaras de fubá",
+      "2 colheres de trigo",
+      "1 pacote de coco",
+      "1 colher de royal",
+      "1 litro de leite"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador."
+    ],
+    "notas": []
+  },
+  {
+    "id": "190-bolo-de-coco-com-chocolate-2",
+    "chave": "p118-685",
+    "titulo": "Bolo de coco com chocolate (2)",
+    "tituloBase": "Bolo de coco com chocolate",
+    "paginas": [
+      118
+    ],
+    "largura": 1653,
+    "altura": 955,
+    "pasta": "receitas/190-bolo-de-coco-com-chocolate-2",
+    "imagem": "/receitas/190-bolo-de-coco-com-chocolate-2/imagem.jpg",
+    "ingredientes": [
+      "3 ovos (neve)",
+      "2 colheres de sopa de margarina",
+      "1 pitada de sal",
+      "1 xícara grande de açúcar",
+      "1 xícara de leite",
+      "1 pacote de coco",
+      "1 colher de fermento - farinha"
+    ],
+    "preparo": [
+      "- tirar um pouco da massa colocar chocolate e fazer camadas."
+    ],
+    "notas": []
+  },
+  {
+    "id": "191-pudim-de-pao-1",
+    "chave": "p119-130",
+    "titulo": "Pudim de pão (1)",
+    "tituloBase": "Pudim de pão",
+    "paginas": [
+      119
+    ],
+    "largura": 1653,
+    "altura": 624,
+    "pasta": "receitas/191-pudim-de-pao-1",
+    "imagem": "/receitas/191-pudim-de-pao-1/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "500 ml de leite",
+      "7 colheres de açúcar",
+      "1 pão d'água."
+    ],
+    "preparo": [
+      "(Bater no liquidificador)",
+      "- Banho maria."
+    ],
+    "notas": [
+      "Foto fraca da mesma folha da página 120."
+    ]
+  },
+  {
+    "id": "192-torta-salgada-2",
+    "chave": "p119-540",
+    "titulo": "Torta salgada (2)",
+    "tituloBase": "Torta salgada",
+    "paginas": [
+      119
+    ],
+    "largura": 1653,
+    "altura": 759,
+    "pasta": "receitas/192-torta-salgada-2",
+    "imagem": "/receitas/192-torta-salgada-2/imagem.jpg",
+    "ingredientes": [
+      "5 ovos",
+      "1 e ½ xícara de óleo",
+      "1 e ½ xícara de leite",
+      "3 xícaras de farinha",
+      "1 colher de sopa de fermento",
+      "1 caldo de galinha"
+    ],
+    "preparo": [
+      "- Recheio a gosto."
+    ],
+    "notas": [
+      "Foto fraca da mesma folha da página 120."
+    ]
+  },
+  {
+    "id": "193-pudim-de-pao-2",
+    "chave": "p120-130",
+    "titulo": "Pudim de pão (2)",
+    "tituloBase": "Pudim de pão",
+    "paginas": [
+      120
+    ],
+    "largura": 1653,
+    "altura": 647,
+    "pasta": "receitas/193-pudim-de-pao-2",
+    "imagem": "/receitas/193-pudim-de-pao-2/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "500 ml de leite",
+      "7 colheres de açúcar",
+      "1 pão d'água."
+    ],
+    "preparo": [
+      "(Bater no liquidificador)",
+      "- Banho maria."
+    ],
+    "notas": []
+  },
+  {
+    "id": "194-torta-salgada-3",
+    "chave": "p120-555",
+    "titulo": "Torta salgada (3)",
+    "tituloBase": "Torta salgada",
+    "paginas": [
+      120
+    ],
+    "largura": 1653,
+    "altura": 759,
+    "pasta": "receitas/194-torta-salgada-3",
+    "imagem": "/receitas/194-torta-salgada-3/imagem.jpg",
+    "ingredientes": [
+      "5 ovos",
+      "1 e ½ xícara de óleo",
+      "1 e ½ xícara de leite",
+      "3 xícaras de farinha",
+      "1 colher de sopa de fermento",
+      "1 caldo de galinha"
+    ],
+    "preparo": [
+      "- Recheio a gosto."
+    ],
+    "notas": []
+  },
+  {
+    "id": "195-creme-chocolate-dona-judit-2",
+    "chave": "p121-110",
+    "titulo": "Creme Chocolate (Dona Judit) (2)",
+    "tituloBase": "Creme Chocolate (Dona Judit)",
+    "paginas": [
+      121
+    ],
+    "largura": 1653,
+    "altura": 646,
+    "pasta": "receitas/195-creme-chocolate-dona-judit-2",
+    "imagem": "/receitas/195-creme-chocolate-dona-judit-2/imagem.jpg",
+    "ingredientes": [
+      "2 ovos inteiros",
+      "500 ml de leite",
+      "1 e meia de colheres de maisena (não muito cheia)",
+      "2 colheres de chocolate",
+      "6 colheres de açúcar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "196-rapadura-leite",
+    "chave": "p121-575",
+    "titulo": "Rapadura leite",
+    "tituloBase": "Rapadura leite",
+    "paginas": [
+      121
+    ],
+    "largura": 1653,
+    "altura": 729,
+    "pasta": "receitas/196-rapadura-leite",
+    "imagem": "/receitas/196-rapadura-leite/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de açúcar",
+      "½ copo de leite",
+      "1 saquinho de leite em pó",
+      "500g de amendoim torrado e triturado."
+    ],
+    "preparo": [
+      "Colocar na panela até levantar fervura",
+      "Colocar na forma untada"
+    ],
+    "notas": []
+  },
+  {
+    "id": "197-torta-preguicosa-de-banana",
+    "chave": "p122-140",
+    "titulo": "Torta preguiçosa de Banana",
+    "tituloBase": "Torta preguiçosa de Banana",
+    "paginas": [
+      122
+    ],
+    "largura": 1653,
+    "altura": 1180,
+    "pasta": "receitas/197-torta-preguicosa-de-banana",
+    "imagem": "/receitas/197-torta-preguicosa-de-banana/imagem.jpg",
+    "ingredientes": [
+      "5 colheres de azeite",
+      "1 xícara de trigo",
+      "1 xícara de açúcar",
+      "1 colher de sopa de fermento.",
+      "(mais ou menos 3 bananas)"
+    ],
+    "preparo": [
+      "- fazer uma farofa colocar a metade na forma colocar as bananas picadas e o resto da farofa",
+      "- Bater: 2 ovos inteiros 2 colheres de leite 2 colheres de açúcar colocar em cima, e canela moída."
+    ],
+    "notas": []
+  },
+  {
+    "id": "198-pizza-liquidificador-2",
+    "chave": "p123-120",
+    "titulo": "Pizza liquidificador (2)",
+    "tituloBase": "Pizza liquidificador",
+    "paginas": [
+      123
+    ],
+    "largura": 1653,
+    "altura": 955,
+    "pasta": "receitas/198-pizza-liquidificador-2",
+    "imagem": "/receitas/198-pizza-liquidificador-2/imagem.jpg",
+    "ingredientes": [
+      "1 xícara de chá de leite",
+      "1 ovo",
+      "1 colher de chá de sal",
+      "1 colher de chá de açúcar",
+      "1 colher de sopa de margarina",
+      "1 e ½ xícara de chá de trigo",
+      "1 colher de sobremesa de fermento"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador levar ao forno 20 minutos desfriar e colocar molho e recheio."
+    ],
+    "notas": []
+  },
+  {
+    "id": "199-bolo-de-limao",
+    "chave": "p123-765",
+    "titulo": "Bolo de limão",
+    "tituloBase": "Bolo de limão",
+    "paginas": [
+      123
+    ],
+    "largura": 1653,
+    "altura": 1051,
+    "pasta": "receitas/199-bolo-de-limao",
+    "imagem": "/receitas/199-bolo-de-limao/imagem.jpg",
+    "ingredientes": [
+      "3 ovos",
+      "1 iogurte natural",
+      "½ xícara de óleo",
+      "1 xícara e meia de açúcar",
+      "1 colher de sopa de fermento",
+      "2 xícaras e meia trigo",
+      "Suco de 1 limão",
+      "Raspa de um limão"
+    ],
+    "preparo": [
+      "- Bater tudo no liquidificador",
+      "Cobertura: 1 leite condensado Suco de 2 limões, bater com garfo e colocar em cima."
+    ],
+    "notas": []
+  },
+  {
+    "id": "200-rosca-coruja",
+    "chave": "p124-110",
+    "titulo": "Rosca Coruja",
+    "tituloBase": "Rosca Coruja",
+    "paginas": [
+      124
+    ],
+    "largura": 1653,
+    "altura": 677,
+    "pasta": "receitas/200-rosca-coruja",
+    "imagem": "/receitas/200-rosca-coruja/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de polvilho",
+      "4 colheres de açúcar",
+      "1 pitada de sal (½ colher)",
+      "2 ovos",
+      "10 colheres de sopa de azeite",
+      "(mais ou menos) 1 copo e meio de água fervendo."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "201-bolinho-chuva-de-leite-condensado",
+    "chave": "p124-560",
+    "titulo": "Bolinho chuva de leite condensado",
+    "tituloBase": "Bolinho chuva de leite condensado",
+    "paginas": [
+      124
+    ],
+    "largura": 1653,
+    "altura": 608,
+    "pasta": "receitas/201-bolinho-chuva-de-leite-condensado",
+    "imagem": "/receitas/201-bolinho-chuva-de-leite-condensado/imagem.jpg",
+    "ingredientes": [
+      "1 lata de leite condensado",
+      "4 ovos",
+      "1 colher de sopa de fermento",
+      "1 colher de sopa de nata.",
+      "Trigo até o ponto."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "202-bolo-de-milho-3",
+    "chave": "p124-970",
+    "titulo": "Bolo de milho (3)",
+    "tituloBase": "Bolo de milho",
+    "paginas": [
+      124
+    ],
+    "largura": 1653,
+    "altura": 601,
+    "pasta": "receitas/202-bolo-de-milho-3",
+    "imagem": "/receitas/202-bolo-de-milho-3/imagem.jpg",
+    "ingredientes": [
+      "3 ovos, 1 lata de milho com água.",
+      "1 xícara de açúcar, ½ xícara de óleo",
+      "1 pitada de sal, farinha de milho ao ponto.",
+      "1 colher de sopa de fermento"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "203-bolo-da-vo-judit",
+    "chave": "p125-155",
+    "titulo": "Bolo da Vó Judit",
+    "tituloBase": "Bolo da Vó Judit",
+    "paginas": [
+      125
+    ],
+    "largura": 1653,
+    "altura": 751,
+    "pasta": "receitas/203-bolo-da-vo-judit",
+    "imagem": "/receitas/203-bolo-da-vo-judit/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "12 colheres de açúcar",
+      "10 colheres de azeite",
+      "1 xícara de água",
+      "18 colheres de trigo",
+      "1 pitada de sal",
+      "1 colher de fermento"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "204-cueca-virada-mae",
+    "chave": "p125-660",
+    "titulo": "Cueca Virada (mãe)",
+    "tituloBase": "Cueca Virada (mãe)",
+    "paginas": [
+      125
+    ],
+    "largura": 1653,
+    "altura": 1225,
+    "pasta": "receitas/204-cueca-virada-mae",
+    "imagem": "/receitas/204-cueca-virada-mae/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "6 colheres de sopa de açúcar bem cheia",
+      "1 colher de sopa de margarina",
+      "1 pitada de sal",
+      "1 colher de sopa de vinagre",
+      "1 xícara (branca grande) leite",
+      "1 colher de sopa de fermento",
+      "20 gotas de baunilha.",
+      "Farinha ..."
+    ],
+    "preparo": [
+      "Bater bem os ovos, açúcar, margarina e sal, depois acrescentar o restante.",
+      "Deixar descansar 1 hora para depois esticar e fazer as cuecas viradas."
+    ],
+    "notas": [
+      "(mais ou menos 50 cuecas Viradas)"
+    ]
+  },
+  {
+    "id": "205-pao-de-beijo",
+    "chave": "p126-100",
+    "titulo": "Pão de Beijo",
+    "tituloBase": "Pão de Beijo",
+    "paginas": [
+      126
+    ],
+    "largura": 1653,
+    "altura": 1157,
+    "pasta": "receitas/205-pao-de-beijo",
+    "imagem": "/receitas/205-pao-de-beijo/imagem.jpg",
+    "ingredientes": [
+      "4 batatas pequenas cozidas",
+      "1 ovo grande",
+      "70ml de óleo",
+      "2 xícaras de polvilho azedo",
+      "Água do cozimento das batatas",
+      "1 colherinha de sal e 1 de açúcar"
+    ],
+    "preparo": [
+      "Escorra e amasse as batatas ainda quentes (Reserve a água do cozimento.)",
+      "Coloque o ovo na batata e mexa, coloque o óleo o polvilho e coloque a água (quente) aos poucos",
+      "- fazer bolinhas e assar."
+    ],
+    "notas": []
+  },
+  {
+    "id": "206-paezinhos-sem-gluten",
+    "chave": "p127-135",
+    "titulo": "Pãezinhos sem glúten",
+    "tituloBase": "Pãezinhos sem glúten",
+    "paginas": [
+      127
+    ],
+    "largura": 1653,
+    "altura": 1360,
+    "pasta": "receitas/206-paezinhos-sem-gluten",
+    "imagem": "/receitas/206-paezinhos-sem-gluten/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "2 colheres de sopa de azeite de oliva",
+      "3 colheres de sopa de açúcar",
+      "1 colher de café de sal",
+      "1 colher de sopa de margarina",
+      "1 xícara de leite (zero lactose) ou água (morna)",
+      "1 colher de sopa rasa de fermento biológico",
+      "½ colher de café de goma xantana",
+      "2 colheres de sopa de farinha de linhaça",
+      "2 colheres de sopa de linhaça",
+      "2 colheres de sopa de semente girassol",
+      "1 colher de sopa de chia",
+      "2 colheres de sopa de Quinoa.",
+      "1 colher de sopa de fermento de bolo (químico)"
+    ],
+    "preparo": [
+      "(farinha de arroz, polvilho, amido de milho, aveia) misturar tudo."
+    ],
+    "notas": []
+  },
+  {
+    "id": "207-cuca-4",
+    "chave": "p127-1090",
+    "titulo": "Cuca (4)",
+    "tituloBase": "Cuca",
+    "paginas": [
+      127
+    ],
+    "largura": 1653,
+    "altura": 579,
+    "pasta": "receitas/207-cuca-4",
+    "imagem": "/receitas/207-cuca-4/imagem.jpg",
+    "ingredientes": [
+      "1 ovo, 7 colheres de sopa de açúcar",
+      "2 colheres de sopa de margarina, 1 xícara grande de Leite (Leite e água)",
+      "10 gotas de baunilha, 1 colher de sopa de fermento de pão. farinha."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "208-cacarola-italiana-mae",
+    "chave": "p128-150",
+    "titulo": "Caçarola Italiana (mãe)",
+    "tituloBase": "Caçarola Italiana (mãe)",
+    "paginas": [
+      128
+    ],
+    "largura": 1653,
+    "altura": 1248,
+    "pasta": "receitas/208-cacarola-italiana-mae",
+    "imagem": "/receitas/208-cacarola-italiana-mae/imagem.jpg",
+    "ingredientes": [
+      "4 ovos",
+      "3 colheres de açúcar",
+      "½ xícara grande de coco ralado",
+      "½ xícara grande de queijo ralado",
+      "1 colher de sopa de maisena.",
+      "1 colher de café fermento",
+      "1000 ml de leite (1 litro)",
+      "Meia xícara de açúcar caramelizada"
+    ],
+    "preparo": [
+      "Bater bem.",
+      "Colocar 1000 ml. de leite aos poucos.",
+      "Untar uma travessa com meia xícara de açúcar caramelizada, depois colocar a caçarola para assar."
+    ],
+    "notas": [
+      "(mais ou menos 30 minutos forno)"
+    ]
+  },
+  {
+    "id": "209-broa-de-fuba",
+    "chave": "p129-170",
+    "titulo": "Broa de fubá",
+    "tituloBase": "Broa de fubá",
+    "paginas": [
+      129
+    ],
+    "largura": 1653,
+    "altura": 970,
+    "pasta": "receitas/209-broa-de-fuba",
+    "imagem": "/receitas/209-broa-de-fuba/imagem.jpg",
+    "ingredientes": [
+      "2 ovos",
+      "½ xícara grande de açúcar",
+      "1 pitada de sal",
+      "½ xícara de leite bem quente",
+      "1 xícara grande de farinha de milho",
+      "½ xícara grande de polvilho doce",
+      "½ colher de fermento químico",
+      "1 colher cheia de chia",
+      "1 colher cheia de Linhaça",
+      "1 colher cheia de gergelim",
+      "3 colheres de azeite de oliva"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "210-bolinho-de-polenta",
+    "chave": "p130-100",
+    "titulo": "Bolinho de Polenta",
+    "tituloBase": "Bolinho de Polenta",
+    "paginas": [
+      130
+    ],
+    "largura": 1653,
+    "altura": 1263,
+    "pasta": "receitas/210-bolinho-de-polenta",
+    "imagem": "/receitas/210-bolinho-de-polenta/imagem.jpg",
+    "ingredientes": [
+      "1 xícara grande de água (não muito cheia)",
+      "Meia xícara grande de farinha de milho",
+      "2 colheres de açúcar bem cheia",
+      "1 colherinha de café de sal, e o azeite mais ou menos 3 colheres",
+      "1 xícara grande de polvilho",
+      "2 ovos",
+      "10 colheres de azeite",
+      "1 xícara grande de água fria",
+      "Polvilho azedo até o ponto"
+    ],
+    "preparo": [
+      "* fazer uma polenta",
+      "Ainda quente acrescentar 1 xícara grande de polvilho, depois: 2 ovos, 10 colheres de azeite, 1 xícara grande de água fria, mexer tudo e completar com polvilho azedo até o ponto",
+      "- Colocar na forma em forma de bolinhas."
+    ],
+    "notas": []
+  },
+  {
+    "id": "211-biroro",
+    "chave": "p131-130",
+    "titulo": "Birorô",
+    "tituloBase": "Birorô",
+    "paginas": [
+      131
+    ],
+    "largura": 1653,
+    "altura": 977,
+    "pasta": "receitas/211-biroro",
+    "imagem": "/receitas/211-biroro/imagem.jpg",
+    "ingredientes": [
+      "½ Kg polvilho ou mais1 xícara",
+      "3 ovos",
+      "1 colher de café de sal",
+      "1 colher de café de açúcar",
+      "½ xícara de azeite",
+      "1 xícara de leite",
+      "½ xícara de água"
+    ],
+    "preparo": [
+      "- Colocar tudo na bacia, o polvilho por último até dar o ponto, colocar em sacos plásticos e fazer os birorô."
+    ],
+    "notas": []
+  },
+  {
+    "id": "212-cuca-5",
+    "chave": "p131-815",
+    "titulo": "Cuca (5)",
+    "tituloBase": "Cuca",
+    "paginas": [
+      131
+    ],
+    "largura": 1653,
+    "altura": 849,
+    "pasta": "receitas/212-cuca-5",
+    "imagem": "/receitas/212-cuca-5/imagem.jpg",
+    "ingredientes": [
+      "1 ovo.",
+      "1 colher de sopa de banha",
+      "1 colher de sopa de margarina",
+      "3 colheres de sopa de açúcar",
+      "1 colher de sopa de fermento",
+      "½ xícara grande de leite",
+      "½ xícara grande de água",
+      "½ colher de café de sal",
+      "Farinha."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "213-toalha-felpuda",
+    "chave": "p132-40",
+    "titulo": "Toalha felpuda",
+    "tituloBase": "Toalha felpuda",
+    "paginas": [
+      132
+    ],
+    "largura": 1653,
+    "altura": 1608,
+    "pasta": "receitas/213-toalha-felpuda",
+    "imagem": "/receitas/213-toalha-felpuda/imagem.jpg",
+    "ingredientes": [
+      "6 ovos",
+      "500g de trigo",
+      "500g de açúcar",
+      "1 tablete de margarina sem sal",
+      "200 ml de leite de coco",
+      "200 ml de leite",
+      "2 colheres de fermento",
+      "Cobertura",
+      "100g de coco ralado",
+      "300 ml de água",
+      "300g de açúcar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "214-bolo-aipim-ralado-2",
+    "chave": "p133-202",
+    "titulo": "Bolo Aipim Ralado (2)",
+    "tituloBase": "Bolo Aipim Ralado",
+    "paginas": [
+      133
+    ],
+    "largura": 1244,
+    "altura": 1180,
+    "pasta": "receitas/214-bolo-aipim-ralado-2",
+    "imagem": "/receitas/214-bolo-aipim-ralado-2/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de aipim ralado",
+      "2 copos de açúcar",
+      "1 copo de leite",
+      "3 ovos",
+      "1 pitada de sal",
+      "2 colheres de margarina",
+      "1 pacote de coco em flocos"
+    ],
+    "preparo": [
+      "* Caramelizar a forma."
+    ],
+    "notas": []
+  },
+  {
+    "id": "215-bolo-milho",
+    "chave": "p133-204",
+    "titulo": "Bolo milho",
+    "tituloBase": "Bolo milho",
+    "paginas": [
+      133
+    ],
+    "largura": 1159,
+    "altura": 1178,
+    "pasta": "receitas/215-bolo-milho",
+    "imagem": "/receitas/215-bolo-milho/imagem.jpg",
+    "ingredientes": [
+      "1 lata de milho verde sem água",
+      "4 ovos",
+      "1 lata de leite condensado",
+      "1 colher de manteiga",
+      "1 colher de fermento em pó",
+      "100g de coco ralado."
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "216-rosca-de-manteiga",
+    "chave": "p134-90",
+    "titulo": "Rosca de manteiga",
+    "tituloBase": "Rosca de manteiga",
+    "paginas": [
+      134
+    ],
+    "largura": 1653,
+    "altura": 932,
+    "pasta": "receitas/216-rosca-de-manteiga",
+    "imagem": "/receitas/216-rosca-de-manteiga/imagem.jpg",
+    "ingredientes": [
+      "8 ovos (só gemas)",
+      "1 Kg de açúcar",
+      "3 colheres de royal",
+      "300 g de manteiga",
+      "1 garrafa de leite (mais ou menos 3 xícaras)",
+      "Farinha",
+      "Merengue",
+      "1 copo de clara 3 copos de açúcar"
+    ],
+    "preparo": [],
+    "notas": []
+  },
+  {
+    "id": "217-biscoito-de-milho-tres-farinha",
+    "chave": "p134-730",
+    "titulo": "Biscoito de milho três farinha",
+    "tituloBase": "Biscoito de milho três farinha",
+    "paginas": [
+      134
+    ],
+    "largura": 1653,
+    "altura": 842,
+    "pasta": "receitas/217-biscoito-de-milho-tres-farinha",
+    "imagem": "/receitas/217-biscoito-de-milho-tres-farinha/imagem.jpg",
+    "ingredientes": [
+      "1 Kg de açúcar",
+      "1 dúzia de ovos",
+      "1 Kg de manteiga",
+      "1 lata de royal pequena",
+      "1 Kg de farinha de milho",
+      "1 Kg de polvilho doce"
+    ],
+    "preparo": [
+      "Completar com farinha de trigo"
+    ],
+    "notas": []
+  }
+]

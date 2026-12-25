@@ -1,0 +1,19 @@
+{
+  "name": "receitas-da-moni",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gerar": "node scripts/gerar.mjs",
+    "dev": "next dev",
+    "build": "next build"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "mupdf": "^1.28.6",
+    "sharp": "^0.35.6"
+  }
+}

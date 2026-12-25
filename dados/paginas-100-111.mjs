@@ -1,0 +1,19 @@
+import { r, d } from './util.mjs';
+export const paginasLidas = [100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111];
+const arroz = ['3 ovos|1 xícara de arroz|1 colher de sopa de açúcar|1 colher de café sal|Meia xicara de leite sem lactose|Meia xicara de azeite de oliva|1 colher de chia|1 colher de farinha de linhaça|1 colher de fermento de bolo', '- Deixar o arroz 4 hs de molho na água, escorrer colocar no liquidificador com os outros ingredientes'];
+export default [
+  r('Nego Deitado', [[100, 110, 700]], '2 ovos|2 c/s bem cheia açúcar|1 c/s margarina|metade de trigo e metade de f. milho|(±8) colheres de sopa leite|meia c/s fermento'),
+  r('Bolo de aipim', [[100, 710, 1440]], '3 x aipim ralado|4 ovos|1 x e ½ de açúcar|1 x e ½ farinha trigo|50g coco ralado|1 x de queijo ralado|1 c/s fermento|1 c/s margarina|2 c/s de azeite'),
+  r('Bolo de Polentina', [[101, 130, 860]], '1 lata milho c/ água|3 ovos|meia lata de azeite|1 lata de açúcar|1 lata de polentina|meia lata de f. milho|1 colher fermento|meia lata leite', 'Bater no Liquidificador|forma com furo no meio'),
+  r('Pão de queijo (mineiro)', [[102, 130, 1260]], '1K polvilho Azedo|½ copo de água|2 copos queijo ralado|1 c/s sal|1 copo e meio de leite|1 copo de óleo|5 ovos', '- Ferver o leite o óleo e o sal, colocar o polvilho em uma bacia e umidecer com a água, em seguida escaldar o polvilho com os ingredientes fervidos|Acrecente o queijo e os ovos, fazer bolinhas e assar.'),
+  r('Rosquinha polvilho azedo', [[103, 130, 780]], '2 ovos, ½ x leite|1 x açúcar|1 c/s margarina ou manteiga|1 pitada sal|1 c/s fermento|(+-) 500g polvilho azedo|(+-) 1 x farinha trigo', '- fazer rosquinhas e fritar.', '(+- 2 pratos de rosquinhas)'),
+  r('Pão de arroz', [[104, 80, 750]], '3 ovos|1 x de arroz|1 c/s açúcar|1 c/café sal|meia x. leite|meia x. azeite|1 c/s chia|1 c/s farinha linhaça|1 c/s fermento de bolo'),
+  r('Cuca', [[104, 765, 1340]], '2 ovos, 1 colher manteiga|1 banha, 1 x açucar,|1 colher café sal, 1 x leite morno, 1 colher fermento biologico, 2 x. e meia de trigo, 10 gotas essencia de baunilha.'),
+  r('Panqueca s/ glutem', [[105, 90, 680]], '2 ovos|1 c/s farinha arroz|3 c/s polvilho doce|2 c/s azeite|1 pitada sal|1 xic. chá leite.'),
+  r('Cuca (+- 2 cuca pequena)', [[106, 85, 990]], '1 c/s manteiga|1 c/s margarina|1 c/s nata.|1 ovo, 10 gotas baunilha.|6 c/s açúcar|1 x/grande água morna|1 c/s rasa fermento pão|1 pitada sal|1 c/chá vinagre maçã|½ c/chá fermento bolo|farinha de trigo', 'Colocar em 2 forma e colocar o recheio, deixar creber e por a farofa.'),
+  { ...r('Rosca', [d(107, 300, 15, 1055, 720)], '1 Kg Polvilho azedo|3 a 4 colheres sopa açúcar|1 colher rasa de café de sal|2 ovos|10 colheres sopa de azeite|1 copo de água fervendo|(+-) 1 copo de água morna.', '* Colocar o polvilho na bacia, em um canto colocar os ovos, sal, açúcar, azeite.|* No outro lado colocar a água fervendo|* Misturar tudo (fica uma farofa)|* Colocar água morna até dar o ponto de fazer as roscas.|- Forno alto até começar a crescer, depois abaixar até ficar firme.'), giro: 270 },
+  r('Pão de arroz', [[108, 20, 1360]], ...arroz, 'Foto desfocada da mesma folha da página 109.'),
+  r('Pão de arroz', [[109, 10, 1365]], ...arroz),
+  r('Sabão de alcool', [[110, 140, 1465]], '2 colheres açúcar|250g soda 99%|1,5 litros de óleo|500 ml água|meio copo sabão em pó|1 copo alcool 92 ou 96%', '- Desmanchar a soda em 1 copo (250 ml) de água; o outro desmanchar o sabão em pó.|Colocar o óleo na soda desmanchada, mexer bastante, depois colocar o sabão em pó desmanchado na água, mexer e por último o copo de alcool devagar.|Vai virar Sabão rapido.|- Colocar 2 colheres de açúcar com o sabão em pó'),
+  r('Sabão Vinagre branco', [[111, 110, 920]], '1,5 litros óleo morno|250g soda 99%|100g sabão pó|500ml agua|1 copo Vinagre branco', '- Desmanchar a soda na água colocar o óleo bater uns 20 min. colocar o sabão em pó e o vinagre, bater até engrossar igual doce de leite'),
+];

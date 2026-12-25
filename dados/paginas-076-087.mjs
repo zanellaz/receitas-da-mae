@@ -1,0 +1,24 @@
+import { r } from './util.mjs';
+export const paginasLidas = [76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87];
+export default [
+  r('Brigadeirão (micro ondas)', [[76, 130, 935]], '1 lata leite cond.|1 lata creme leite|3 ovos|4 colheres açúcar|1 x. chocolate|1 c/ margarina|chocolate granulado p/ enfeitar', '- Bater tudo no liquidificador, colocar na forma p/ microondas e levar ao forno 10 minutos'),
+  r('Pudim sem leite cond.', [[76, 940, 1350]], '5 ovos, 3 x. leite|09 bolachas maizena|10 c/ açucar|1 x açucar', 'bater no liquid.|- fazer uma calda com 1 x açucar, banho maria'),
+  r('Bolo de fubá (Dulce)', [[77, 130, 770]], '4 ovos|2 x. açúcar|1 x. óleo|2 x. fubá|2 x. trigo|1 pitada sal|1 colher pó royal|1 copo leite'),
+  r('Bolo fubá cremoso (Dulce)', [[77, 790, 1360]], '3 ovos, 2 x açúcar|2 x fubá|2 colheres f. trigo|1 colher royal|1 pacote côco|1 litro leite', 'Bater tudo no liquidificador.'),
+  r('Bolo de coco com choc.', [[78, 140, 990]], '3 ovos (neve)|2 c/s marg.|1 pitada sal|1 x grande açúcar|1 x grande leite|1 pacote coco|farinha até o ponto|1 c/s fermento|Calda- 1 x água, 3 c/s achocolatado, 1 c/s óleo.', 'tirar um pouco da massa e colocar chocolate'),
+  r('Cachorro de forno', [[78, 1000, 1470]], '2 ovos, 1 copo leite, 1 copo de trigo, 1 colher fermento, ¼ de azeite.|Recheio: molho de salsicha e queijo.', 'bater no liquidificador'),
+  r('Pãozinho de queijo', [[79, 60, 940]], '500g polvilho doce|3 ovos|1 x. leite|1 x. água|½ x. azeite|1 c/s sal|150g queijo ralado', 'ferver os ingredientes e escaldar o polvilho, depois colocar os ovos o queijo fazer bolas e colocar no forno 30 min. 200ºC', 'Na margem: "ferver", ao lado do leite, da água e do azeite.'),
+  r('Pudim pão', [[79, 950, 1420]], '4 ovos|500 ml leite|7 colheres açúcar|1 pão d\'água', 'Banho Maria'),
+  r('Bolo de milho com Goiabada', [[80, 140, 955]], '3 ovos inteiros|1 lata de milho c/ água|½ lata azeite|1 lata açúcar|½ lata leite|1 lata de farinha de milho + 1 colher de sopa|1 colher de sopa de fermento|pedaços de goiabada', 'Bater tudo no liquidificador colocar 1 lata de farinha de milho + 1 colher de sopa, 1 colher de sopa de fermento|Colocar na forma, e por pedaços de goiabada'),
+  r('Docinhos de batata doce', [[80, 960, 1420], [81, 110, 520]], '1K batata, 1 vidro leite coco (200ml)|1K açúcar, 2 pacote gelatina s/ sabor', '- Cozinhar a batata esmagar colocar em 1 panela com os outros ingredientes, levar ao fogo até desprender do fundo da panela, colocar em um refratário molhado c/ água deixar esfriar até outro dia, cortar e passar no açúcar cristal.'),
+  r('Pão liquidificador', [[81, 530, 1330]], '1 x leite morno.|1 x óleo|1 c/s açúcar|1 pitada sal|1 c/s fermento pão|1 ovo|2 x f. trigo', '- desmanchar o fermento no leite morno, bater os ingredientes no liq. menos a farinha'),
+  r('Bolo laranja', [[82, 140, 625]], '1 laranja inteira|4 ovos|1 x óleo|2 x açúcar|2 c/s fermento|2½ x trigo|1 x. caldo p/ cobertura'),
+  r('Pudim chuchu', [[82, 640, 1200]], '2 chuchu cozido s/ casca|2 x. açucar|2 x leite|5 ovos|2 c/s f. trigo|1 pacote coco', '(banho maria)'),
+  r('Creme chocolate (D. Judit)', [[83, 130, 590]], '2 ovos inteiros|500 ml leite|1 e ½ colheres maizena (ñ muito cheia)|2 colheres chocolate|6 colheres açúcar'),
+  r('Torta salgada', [[83, 600, 1180]], '5 ovos|1½ xicara óleo|1½ xic. leite|1 xicara farinha|1 colher fermento|1 caldo galinha|recheio a gosto'),
+  r('Rapadura de leite', [[84, 140, 665]], '1 Kg açúcar|½ copo leite|1 saquinho leite em pó|1 saquinho de amendoim', 'colocar na panela até levantar fervura|colocar na forma untada'),
+  r('Bolo Aipim Ralado', [[84, 670, 1270]], '1 Kg aipim ralado|2 x. açúcar|1 x. leite|3 ovos|2 colheres margarina|1 pacote côco em flocos', '* Caramelizar a forma.'),
+  r('Bolo Bem casado (sobremesa)', [[85, 140, 1300]], 'massa: 5 ovos|1 x e ½ trigo|1 pitada fermento (se quizer)|Calda:|1 lata leite condensado.|2 lata leite|1 creme leite s/soro|½ x açúcar caramelizado', '(clara em neve depois o açúcar depois as gemas, colocar o trigo aos poucos p/ na baixar|Depois de assado e quente cortar em pedaços e colocar a calda) (colocar na geladeira)|(colocar toda calda no açúcar caramelizado até desmanchar)'),
+  r('Torta preguiçosa (vera)', [[86, 130, 1040]], '5 c. azeite|1 x f. trigo|1 x açúcar|1 c. fermento|(+- 3 bananas)|2 ovos inteiros|2 colheres leite|2 c. açúcar|um pouco de canela', '- Fazer uma farofa e reserve|- Colocar um pouco da farofa colocar banana picada, colocar o resto da farofa.|- Bater 2 ovos inteiros 2 colheres leite 2 c. açúcar um pouco de canela, bater bem e colocar em cima.'),
+  r('Bolo de milho c/ coco', [[87, 140, 980]], '1 litro de leite|2 latas de milho|3 ovos|2 latas de açúcar|2 latas f. milho|1 lata oleo|1 c. fermento|100g coco', 'Bater no liquidificador colocar na forma e por coco por cima.'),
+];
